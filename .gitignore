@@ -1,0 +1,23 @@
+# OS and editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.vscode/
+.idea/
+# Python bytecode from build scripts in backstock/history
+__pycache__/
+*.pyc
+
+# Verbatim conversations: kept in the project folder, left out of the
+# public repository at Jon's request (2026-12-14).
+backstock/history/reconciliation-package-2026-12-10/03-reconciliation-2026-12-10/evidence/conversations/
+backstock/history/share-recovery-2026-12-11/TRANSCRIPT-share-6b1b774a.md
+backstock/history/share-recovery-2026-12-11/original/
+backstock/history/share-recovery-2026-12-11/code-cells/
+# Archives that bundle the transcripts above
+backstock/history/zip-upload-2026-12-11/TurboGoost-zip-upload-2026-12-11.zip
+backstock/history/reconciliation-package-2026-12-10/04-upload-ready/TurboGoost-reconciled-2026-12-10.zip
+# Raw upload copies (system-managed; include transcripts and chat exports)
+uploads/

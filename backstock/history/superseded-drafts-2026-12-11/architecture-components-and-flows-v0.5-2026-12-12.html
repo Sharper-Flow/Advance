@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>TurboGoost architecture: components and flows v0.5</title>
+<style>
+:root{--A:#1b7f4b;--N:#0b6e99;--H:#b26a00;--O:#b3261e}
+body{font:14px/1.45 system-ui,sans-serif;margin:0 auto;padding:22px;background:#fafafa;color:#1a1a1a;max-width:1180px}
+h1{margin:0 0 4px}h2{margin:26px 0 6px}.sub{color:#555;margin-bottom:12px}
+.t{display:inline-block;padding:1px 7px;border-radius:9px;font-size:11px;font-weight:600;color:#fff;margin:1px 2px}
+.A{background:var(--A)}.N{background:var(--N)}.H{background:var(--H)}.O{background:var(--O)}.E{background:#666}
+svg{width:100%;height:auto;background:#fff;border:1px solid #ccc;border-radius:6px}
+svg text{font-family:system-ui,sans-serif}
+.cap{font-size:12px;color:#555;margin:4px 0 10px}
+table{border-collapse:collapse;width:100%;background:#fff;margin:6px 0}td,th{border:1px solid #ccc;padding:4px 8px;text-align:left;vertical-align:top;font-size:13px}th{background:#eee}
+.flow{display:flex;gap:4px;flex-wrap:wrap;margin:8px 0}
+.flow div{flex:1;min-width:104px;background:#fff;border:1px solid #bbb;border-radius:6px;padding:6px;font-size:12px;text-align:center}
+.flow b{display:block;font-size:13px}
+.loops{font-size:13px;background:#fff;border:1px dashed #999;border-radius:6px;padding:8px 12px}
+</style></head><body>
+<h1>TurboGoost architecture: components and flows</h1>
+<div class="sub">v0.5 of this document, 2026-12-11. Theoretical; mechanisms provisional. Components are harness-neutral; section 7 maps them to omp.sh, Jon's working assumption (not a commitment). Text: <code>architecture-components-and-flows.md</code>. Layer-and-tag index: <code>architecture-map.md</code>.</div>
+<p><span class="t A">A</span> agreed (skeleton, merge model, section 9 and 10 approvals) · <span class="t N">N</span> new in this document, a proposal for Jon, not approved · <span class="t H">H</span> hypothesis · <span class="t O">O</span> open · <span class="t E">E</span> external evidence. Green boxes hold approved skeleton pieces; their grouping and names are <span class="t N">N</span>. Red numbered circles mark joins that are not yet specified.</p>
+
+<div class="loops" style="margin:10px 0"><b>Design drivers <span class="t A">A §11</span>:</b> (1) <b>minimum context load is the leading measure of success</b> (Jon: "a spectacularly minified amount ... an absolute minimum context load"); (2) <b>omp.sh is the working assumption</b>, not a commitment; (3) the Intent Contract matters; (4) <b>who decides depends on who owns the domain</b> (Jon): when the Contract is silent, resolve the owning domain by lookup first, then the owner decides; (5) <b>extensive up-front elicitation</b> of everything in Jon's ownership domains is part of the goal (Jon pointed to Sharper-Flow/Charcoal; findings <b>pending</b>, join J24); (6) <b>context load = size of what a model sees at once</b>, not total tokens (Jon: "correct, the first"). Proposal: <code>core/proposals/reserved-class-7-contract-silent-decisions.md</code> (v2).</div>
+<h2>1. Components and the flows between them</h2>
+<svg viewBox="0 0 1120 785" role="img" aria-label="Component and flow diagram">
+<defs>
+<marker id="ar" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#345"/></marker>
+<marker id="ard" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#b3261e"/></marker>
+<marker id="arg" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#777"/></marker>
+</defs>
+<!-- Jon -->
+<rect x="370" y="8" width="380" height="40" rx="8" fill="#fff" stroke="#345" stroke-width="2"/>
+<text x="560" y="26" text-anchor="middle" font-size="14" font-weight="700">Jon: owns the Intent Contract, reserved decisions</text>
+<text x="560" y="42" text-anchor="middle" font-size="11" fill="#555">acts through C3 and owner acceptance in C8</text>
+<!-- C3 -->
+<rect x="370" y="78" width="380" height="62" rx="8" fill="#eef8f1" stroke="#1b7f4b" stroke-width="2"/>
+<text x="560" y="98" text-anchor="middle" font-size="14" font-weight="700">C3 Authority and Escalation</text>
+<text x="560" y="114" text-anchor="middle" font-size="11">classify from observable facts · reserved list · park · waive/stop</text>
+<text x="560" y="130" text-anchor="middle" font-size="11" fill="#555">D7, D13 predicates · P1 P3 P4</text>
+<line x1="560" y1="48" x2="560" y2="78" stroke="#345" stroke-width="2" marker-end="url(#ar)"/>
+<!-- C1 -->
+<rect x="30" y="172" width="1060" height="112" rx="8" fill="#eef8f1" stroke="#1b7f4b" stroke-width="2"/>
+<text x="46" y="192" font-size="14" font-weight="700">C1 Record Store</text>
+<text x="170" y="192" font-size="11" fill="#555">versioned records: owner, scope, strength, status, supersedes, provenance, stamp · durability derived · semantic + tier organization · D1 D2 D11</text>
+<g font-size="11" text-anchor="middle">
+<rect x="46" y="204" width="136" height="66" rx="5" fill="#fff" stroke="#1b7f4b"/><text x="114" y="224" font-weight="700">S1 Intent</text><text x="114" y="240">protected</text><text x="114" y="254" fill="#555">long-term</text>
+<rect x="192" y="204" width="136" height="66" rx="5" fill="#fff" stroke="#1b7f4b"/><text x="260" y="224" font-weight="700">S2 Rules, decisions</text><text x="260" y="240">waivers</text><text x="260" y="254" fill="#555">long-term</text>
+<rect x="338" y="204" width="136" height="66" rx="5" fill="#fff" stroke="#1b7f4b"/><text x="406" y="224" font-weight="700">S3 Plan</text><text x="406" y="240">current truth</text><text x="406" y="254" fill="#555">long-term</text>
+<rect x="484" y="204" width="136" height="66" rx="5" fill="#fff" stroke="#1b7f4b" stroke-dasharray="4 3"/><text x="552" y="224" font-weight="700">S4 Task-carried</text><text x="552" y="240">proposals, evidence</text><text x="552" y="254" fill="#555">ephemeral</text>
+<rect x="630" y="204" width="136" height="66" rx="5" fill="#fff" stroke="#1b7f4b" stroke-dasharray="4 3"/><text x="698" y="224" font-weight="700">S5 Run state</text><text x="698" y="240">queue, parked Qs</text><text x="698" y="254" fill="#555">operational</text>
+<rect x="776" y="204" width="136" height="66" rx="5" fill="#fff" stroke="#1b7f4b" stroke-dasharray="4 3"/><text x="844" y="224" font-weight="700">S6 Event log</text><text x="844" y="240">instrumentation</text><text x="844" y="254" fill="#555">retention open</text>
+<rect x="922" y="204" width="156" height="66" rx="5" fill="#fff" stroke="#777"/><text x="1000" y="224" font-weight="700">S7 Back-stock</text><text x="1000" y="240">research, history</text><text x="1000" y="254" fill="#555">not loaded by default</text>
+</g>
+<line x1="560" y1="140" x2="560" y2="172" stroke="#345" stroke-width="2" marker-end="url(#ar)"/>
+<text x="568" y="160" font-size="10" fill="#345">accepted records / decisions</text>
+<!-- Row 3 -->
+<rect x="30" y="336" width="230" height="96" rx="8" fill="#eef8f1" stroke="#1b7f4b" stroke-width="2"/>
+<text x="145" y="358" text-anchor="middle" font-size="14" font-weight="700">C4 Orchestrator</text>
+<text x="145" y="376" text-anchor="middle" font-size="11">lifecycle · architect loops</text>
+<text x="145" y="391" text-anchor="middle" font-size="11">admission · workspaces · cap</text>
+<text x="145" y="408" text-anchor="middle" font-size="10" fill="#555">D14 · mutable layer</text>
+<text x="145" y="423" text-anchor="middle" font-size="10" fill="#555">budgets/stopping owner? (J9)</text>
+<rect x="320" y="336" width="230" height="96" rx="8" fill="#eef8f1" stroke="#1b7f4b" stroke-width="2"/>
+<text x="435" y="358" text-anchor="middle" font-size="14" font-weight="700">C2 Scope and Delivery</text>
+<text x="435" y="376" text-anchor="middle" font-size="11">working set → mandatory set</text>
+<text x="435" y="391" text-anchor="middle" font-size="11">fresh brief · manifest</text>
+<text x="435" y="408" text-anchor="middle" font-size="11">withhold stale · on-demand tier</text>
+<text x="435" y="423" text-anchor="middle" font-size="10" fill="#555">D3 D4 D6 D12</text>
+<rect x="590" y="326" width="260" height="116" rx="10" fill="none" stroke="#777" stroke-dasharray="6 4"/>
+<text x="598" y="339" font-size="10" fill="#555">base-harness port: requirements only, harness-neutral (N2)</text>
+<rect x="604" y="346" width="232" height="86" rx="8" fill="#eef8f1" stroke="#1b7f4b" stroke-width="2"/>
+<text x="720" y="368" text-anchor="middle" font-size="14" font-weight="700">C5 Agent Runtime</text>
+<text x="720" y="386" text-anchor="middle" font-size="11">one agent, fresh context, small</text>
+<text x="720" y="401" text-anchor="middle" font-size="11">cheap early lookups · isolated workspace</text>
+<text x="720" y="418" text-anchor="middle" font-size="10" fill="#555">floor ~1.9k tokens (omp, measured)</text>
+<!-- C9 -->
+<rect x="880" y="326" width="210" height="286" rx="8" fill="#fff4f3" stroke="#1b7f4b" stroke-width="2"/>
+<text x="985" y="348" text-anchor="middle" font-size="14" font-weight="700">C9 Enforcement Perimeter</text>
+<text x="985" y="368" text-anchor="middle" font-size="11">outside the model</text>
+<text x="985" y="392" text-anchor="middle" font-size="11">E1 host rules, CODEOWNERS, CI</text>
+<text x="985" y="410" text-anchor="middle" font-size="11">E2 OS permissions, isolation</text>
+<text x="985" y="428" text-anchor="middle" font-size="11">E3 role / capability ceilings</text>
+<text x="985" y="446" text-anchor="middle" font-size="11">E4 harness hooks (defence in depth)</text>
+<text x="985" y="464" text-anchor="middle" font-size="11">E5 delivery + denial feedback</text>
+<text x="985" y="532" text-anchor="middle" font-size="10" fill="#555">model compliance is never relied on</text>
+<text x="985" y="548" text-anchor="middle" font-size="10" fill="#555">D5 D16 · P10</text>
+<text x="985" y="572" text-anchor="middle" font-size="10" fill="#b3261e">who supplies E2 isolation? (J13)</text>
+<!-- Row 4 -->
+<rect x="590" y="520" width="260" height="92" rx="8" fill="#eef8f1" stroke="#1b7f4b" stroke-width="2"/>
+<text x="720" y="542" text-anchor="middle" font-size="14" font-weight="700">C6 Verification</text>
+<text x="720" y="560" text-anchor="middle" font-size="11">fresh-context author, not the builder</text>
+<text x="720" y="575" text-anchor="middle" font-size="11">acceptance from the Intent Contract</text>
+<text x="720" y="592" text-anchor="middle" font-size="10" fill="#555">deterministic gates · D8</text>
+<rect x="310" y="520" width="240" height="92" rx="8" fill="#eef8f1" stroke="#1b7f4b" stroke-width="2"/>
+<text x="430" y="542" text-anchor="middle" font-size="14" font-weight="700">C7 Integration Queue</text>
+<text x="430" y="560" text-anchor="middle" font-size="11">serialized, test-gated, plain code</text>
+<text x="430" y="575" text-anchor="middle" font-size="11">trial merge on main + queued · stamp check</text>
+<text x="430" y="592" text-anchor="middle" font-size="10" fill="#555">not an agent · approved merge model</text>
+<rect x="30" y="520" width="240" height="92" rx="8" fill="#eef8f1" stroke="#1b7f4b" stroke-width="2"/>
+<text x="150" y="542" text-anchor="middle" font-size="14" font-weight="700">C8 Promotion Gate</text>
+<text x="150" y="560" text-anchor="middle" font-size="11">3 stages · supersede / rollback</text>
+<text x="150" y="575" text-anchor="middle" font-size="11">conflicts routed to owner · lazy stamps</text>
+<text x="150" y="592" text-anchor="middle" font-size="10" fill="#555">gate outside proposer · D9 D10</text>
+<!-- C10 -->
+<rect x="30" y="660" width="1060" height="52" rx="8" fill="#eef8f1" stroke="#1b7f4b" stroke-width="2"/>
+<text x="560" y="682" text-anchor="middle" font-size="14" font-weight="700">C10 Instrumentation and Reporting</text>
+<text x="560" y="700" text-anchor="middle" font-size="11">events captured by the harness, not narrated · cost of correct context per accepted outcome · end-of-work decision report to Jon (format open, A8)</text>
+<!-- arrows -->
+<line x1="435" y1="284" x2="435" y2="336" stroke="#345" stroke-width="2" marker-end="url(#ar)"/><text x="443" y="316" font-size="10" fill="#345">records by scope</text>
+<line x1="260" y1="384" x2="320" y2="384" stroke="#345" stroke-width="2" marker-end="url(#ar)"/><text x="262" y="376" font-size="9" fill="#345">task + set</text>
+<line x1="550" y1="384" x2="604" y2="384" stroke="#345" stroke-width="2" marker-end="url(#ar)"/><text x="552" y="376" font-size="9" fill="#345">brief + manifest</text>
+<line x1="720" y1="432" x2="720" y2="520" stroke="#345" stroke-width="2" marker-end="url(#ar)"/><text x="728" y="458" font-size="10" fill="#345">increment + evidence</text>
+<line x1="590" y1="566" x2="550" y2="566" stroke="#345" stroke-width="2" marker-end="url(#ar)"/><text x="558" y="558" font-size="9" fill="#345">verified</text>
+<line x1="310" y1="566" x2="270" y2="566" stroke="#345" stroke-width="2" marker-end="url(#ar)"/><text x="276" y="558" font-size="9" fill="#345">merged</text>
+<line x1="290" y1="520" x2="290" y2="284" stroke="#345" stroke-width="2" marker-end="url(#ar)"/><text x="298" y="300" font-size="10" fill="#345">stage change, supersede</text>
+<path d="M 340 520 L 200 432" stroke="#b3261e" stroke-width="2" fill="none" marker-end="url(#ard)"/><text x="40" y="470" font-size="10" fill="#b3261e">rejection payload (fresh-context repair)</text>
+<path d="M 30 366 L 16 366 L 16 109 L 370 109" stroke="#345" stroke-width="2" fill="none" marker-end="url(#ar)"/><text x="12" y="240" font-size="10" fill="#345" transform="rotate(-90 12 240)">decisions to classify</text>
+<line x1="880" y1="384" x2="850" y2="384" stroke="#777" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#arg)"/><text x="852" y="402" font-size="9" fill="#555">denials</text>
+<line x1="880" y1="566" x2="850" y2="566" stroke="#777" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#arg)"/>
+<line x1="880" y1="512" x2="550" y2="536" stroke="#777" stroke-width="1.5" stroke-dasharray="5 3" marker-end="url(#arg)"/><text x="742" y="498" font-size="9" fill="#555">merge preconditions in CI</text>
+<g stroke="#777" stroke-width="1.5" marker-end="url(#arg)"><line x1="150" y1="612" x2="150" y2="660"/><line x1="430" y1="612" x2="430" y2="660"/><line x1="720" y1="612" x2="720" y2="660"/><line x1="985" y1="612" x2="985" y2="660"/></g>
+<text x="160" y="638" font-size="9" fill="#555">events</text>
+<!-- verifier to architect loop -->
+<path d="M 770 478 L 770 452 L 400 452 L 400 442 " stroke="none" fill="none"/>
+<text x="30" y="742" font-size="11" fill="#555">Loops: verifier finds a plan flaw → back to Architect (channel undefined, B7) · rejection → fresh-context repair · reserved decision → parked, independent work continues · amendment proposal → Jon via C3</text>
+<text x="30" y="760" font-size="11" fill="#555">Orchestration (C4) is the mutable layer; C6 to C9 sit outside it so a changed orchestration cannot authorize its own protected edits (D14, H02).</text>
+<!-- joins -->
+<g font-size="10" font-weight="700" text-anchor="middle" fill="#fff">
+<circle cx="276" cy="350" r="9" fill="#b3261e"/><text x="276" y="354">J1</text>
+<circle cx="578" cy="394" r="9" fill="#b3261e"/><text x="578" y="398">J12</text>
+<circle cx="16" cy="330" r="9" fill="#b3261e"/><text x="16" y="334">J2</text>
+<circle cx="800" cy="542" r="9" fill="#b3261e"/><text x="800" y="546">J3</text>
+<circle cx="290" cy="470" r="9" fill="#b3261e"/><text x="290" y="474">J4</text>
+<circle cx="236" cy="346" r="9" fill="#b3261e"/><text x="236" y="350">J9</text>
+<circle cx="1062" cy="596" r="9" fill="#b3261e"/><text x="1062" y="600">J13</text>
+<circle cx="1062" cy="672" r="9" fill="#b3261e"/><text x="1062" y="676">J14</text>
+<circle cx="1062" cy="186" r="9" fill="#b3261e"/><text x="1062" y="190">J16</text>
+<circle cx="250" cy="542" r="9" fill="#b3261e"/><text x="250" y="546">J8</text>
+</g>
+</svg>
+<div class="cap">Diagram shows the main flows only. Full interface list, with the rule on each crossing, is in section 3 of the text. Joins J1 to J24 are listed below.</div>
+
+<h2>2. Lifecycle of one work item <span class="t N">N</span> (loops and gates <span class="t A">A</span>)</h2>
+<div class="flow">
+<div><b>1 Intent</b>ownership pass, then extensive up-front elicitation in short fresh contexts; answers become records<br><span class="t A">A §5, §11</span> <span class="t N">N</span></div>
+<div><b>2 Investigate</b>cheap, early lookups; findings not code<br><span class="t A">A §3, P5</span></div>
+<div><b>3 Architect</b>increment, not a big spec<br><span class="t A">A §3</span></div>
+<div><b>4 Admit</b>working set, classify (owner first), overlap, cap<br><span class="t A">P1 P3 P10</span></div>
+<div><b>5 Build context</b>brief + mandatory set + manifest<br><span class="t A">D4 D6</span></div>
+<div><b>6 Execute</b>isolated workspace<br><span class="t A">A</span></div>
+<div><b>7 Verify</b>fresh context, from the Contract<br><span class="t A">P2 P8</span></div>
+<div><b>8 Merge</b>serialized test-gated queue<br><span class="t A">A merge</span></div>
+<div><b>9 Promote</b>3 stages; owner acceptance<br><span class="t A">P8</span></div>
+<div><b>10 Report</b>from harness records<br><span class="t A">A §3</span> <span class="t O">A8</span></div>
+</div>
+<div class="loops">Loops: 7 finds a plan flaw → 3 (<span class="t O">B7</span> channel) · 8 rejects → 6 in a fresh context · 9 done, more to build → 3 · reserved decision parks dependent work only (<span class="t A">P3</span>) · amendment proposal → Jon (<span class="t A">P8</span>). Not a mandatory sequence <span class="t A">A §3</span>.</div>
+
+<h2>3. Where enforcement sits</h2>
+<table><tr><th>Layer</th><th>Stops</th><th>Cannot see</th><th>Status</th></tr>
+<tr><td>E1 Repo host + CI</td><td>Unreviewed or failing merge; edits to protected set</td><td>Effects that never reach the repo</td><td><span class="t A">A §9 P8</span></td></tr>
+<tr><td>E2 OS / environment permissions</td><td>Access outside the working set</td><td>Several candidate harnesses ship no sandbox</td><td><span class="t A">D5</span> <span class="t O">J13</span></td></tr>
+<tr><td>E3 Operator config, role ceilings</td><td>Tools beyond a role's ceiling</td><td>Tampering with that config, untested</td><td><span class="t A">P10</span> <span class="t O">O</span></td></tr>
+<tr><td>E4 Harness hooks</td><td>Calls violating a rule</td><td>Shell effects; some harnesses fail open</td><td>defence in depth <span class="t E">E</span></td></tr>
+<tr><td>E5 Delivery + denial feedback</td><td>Informs only</td><td>Anything ignored</td><td><span class="t A">A</span></td></tr>
+<tr><td>Model compliance</td><td colspan="2">never relied on</td><td><span class="t A">§8 #14</span></td></tr></table>
+
+<h2>4. Parallel agents</h2>
+<p>Isolation per agent <span class="t A">A merge</span> · one deterministic, test-gated integration point, not an agent <span class="t A">A merge</span> · admission checks declared working sets, including non-file resources <span class="t A">P10</span> · awareness only on events (admission overlap, a merge touching a declared set, a rejection) <span class="t A">A §10</span> · instrumentation from day one to measure real overlap <span class="t A">A merge</span> · cap is a measured parameter <span class="t E">E L-M</span>. Open: increment size and unfinished-but-valid increments on main <span class="t O">A4</span>.</p>
+
+<h2>5. Durability tier and retrieval</h2>
+<p>Semantic organization of harness and output, plus long-term vs back-stock tier <span class="t A">A §10</span>. Graph retrieval stays <span class="t H">H12</span>, on reviewed links only in the mandatory path <span class="t A">P8</span>. <b>Tier line, round-8 proposal:</b> two derived fields, <i>retention</i> (long-term or back-stock) and <i>load</i> (always, task, on-demand); labelled non-authoritative synthesis counts as long-term only if rebuildable <span class="t N">N</span>. Replaces my earlier N6 (tier from promotion status alone). Q23 stays <span class="t O">open</span> until Jon decides.</p>
+
+<h2>6. Where cost lands</h2>
+<table><tr><th>Component</th><th>Standing context</th><th>Per event</th></tr>
+<tr><td>C1, C9, C10</td><td>none</td><td>review/maintenance; denial feedback only on violation; storage, no model tokens</td></tr>
+<tr><td>C2</td><td>mandatory set + brief, kept small</td><td>manifest negligible; on-demand retrieval paid per use</td></tr>
+<tr><td>C3</td><td>none</td><td>one approval card per reserved event; zero tokens to classify from diffs</td></tr>
+<tr><td>C4, C7</td><td>none for in-run coordination code</td><td>repair after rejection; machine time</td></tr>
+<tr><td>C5</td><td>floor: omp default about 7.9k tokens; four tools plus replaced prompt about 1.9k; Pi default about 1.2k <span class="t E">E MEASURED</span> (6a)</td><td>the work; lookups deliberately generous <span class="t A">A §3</span></td></tr>
+<tr><td>C6, C8</td><td>none</td><td>one fresh-context review pass per increment; promotion review only for promoted items; lazy invalidation (eager about 2.3x in one study)</td></tr></table>
+<p class="cap">No TurboGoost figure is measured. Evidence is from adjacent systems (<span class="t E">E</span> L to M).</p>
+
+<h2>6a. Context budget: the leading measure <span class="t N">N</span></h2>
+<p><b>Measure <span class="t A">A §11</span>:</b> context load is the size of what a model sees at once; total tokens are secondary. <b>Breakdown <span class="t N">N</span>:</b> M1 floor, M2 peak, M3 mean, M4 total. An increment counts only if delivered: acceptance and independent verification pass, delivery manifest equals the computed mandatory set, no unparked reserved decision. Result: minimum M2/M3 subject to that gate, with rule-miss and stale-leak as guard rails. Elicitation contexts count under the same measure; they are short and fresh, so they add human time and total tokens, not peak context.</p>
+<table><tr><th>omp.sh configuration (model-free, first request, empty project) <span class="t E">E MEASURED</span></th><th>Chars</th><th>About tokens</th></tr>
+<tr><td>Default</td><td>31,531</td><td>7.9k</td></tr>
+<tr><td>Four tools (read, edit, write, bash), built-in prompt</td><td>17,336</td><td>4.3k</td></tr>
+<tr><td>Four tools plus a replaced 1,200-char prompt</td><td>7,587</td><td><b>1.9k</b></td></tr>
+<tr><td>Two tools (read, bash) plus the same prompt (verifier-like)</td><td>5,200</td><td>1.3k</td></tr>
+<tr><td>Pi default, for scale</td><td>about 5.0k</td><td>about 1.2k</td></tr></table>
+<table><tr><th>In the agent's context</th><th>Stays in records and code</th></tr>
+<tr><td>Floor; applicable mandatory rules (one line each); a bounded brief; its own tool outputs (capped); one-line assumption records</td><td>The lifecycle and queue rules (agent is never told the process); enforceable rules as denial feedback only; manifest, events, evidence; other agents' state; raw lookups (done in throwaway investigator contexts that return a bounded finding record <span class="t N">N</span>); promotion records</td></tr></table>
+<table><tr><th>Step</th><th>Agent context holds</th><th>Illustrative cap <span class="t N">placeholder</span></th></tr>
+<tr><td>2 Investigate</td><td>Throwaway investigator context; returns one finding record</td><td>Floor + finding</td></tr>
+<tr><td>3 Architect</td><td>Intent excerpt, plan increment, relevant decisions</td><td>Brief cap</td></tr>
+<tr><td>4, 5, 8, 10</td><td>Nothing (harness code); rejection payload bounded, pointers not diffs</td><td>0 / payload cap</td></tr>
+<tr><td>6 Execute</td><td>Floor, brief, mandatory set, tool outputs; context-length cap per increment, then end and rebuild (no compaction)</td><td>about 1.9k + 1.5k + 0.5k to start</td></tr>
+<tr><td>7 Verify</td><td>Two-tool floor, Intent excerpt, acceptance suite, diff pointer; never the implementer's reasoning</td><td>Brief cap</td></tr></table>
+<p><b>Avoidable spend today:</b> default harness prompt and tool breadth; an unbounded brief; Concord's inherited sizes (65,536-byte boot packet, about 16k tokens estimated); process explained in prompts; rules in prose that could be gates (largest lever after the floor); resident lookups; full-diff rejection payloads; floor multiplied per concurrent agent; omp's agent-callable context tools (allowlisting removes them, measured). Guard: minimum context must not drop mandatory constraints, exceptions or dependencies <span class="t A">A §7</span>.</p>
+
+<h2>6b. Concrete against omp.sh <span class="t A">working assumption, A §11</span></h2>
+<table><tr><th>Need</th><th>omp.sh mechanism</th><th>Gap or unknown</th></tr>
+<tr><td>Small floor, roles</td><td><code>toolNames</code> allowlist, fixed <code>systemPrompt</code>, agent frontmatter narrowing, discovery off <span class="t E">SOURCE, MEASURED</span></td><td>Real prompt and brief unmeasured</td></tr>
+<tr><td>Orchestration as code</td><td>Programmatic session SDK; <code>session_stop</code>, <code>before_subagent_spawn</code> <span class="t E">SOURCE, DOCS</span></td><td>No API stability policy; wrap behind a thin port</td></tr>
+<tr><td>Delivery, manifest check</td><td><code>context</code> event, rules with globs, <code>before_provider_request</code> candidate <span class="t E">DOCS</span></td><td>Manifest hook unverified (J23)</td></tr>
+<tr><td>Blocking hooks</td><td><code>tool_call</code> block, fail closed, rebound into subagents <span class="t E">DOCS, SOURCE</span></td><td>Nested/eval and MCP calls unknown</td></tr>
+<tr><td>Permissions</td><td>Approval tiers, bash patterns, restrictedFolders <span class="t E">DOCS</span></td><td><b>Default is yolo</b>: override in operator config</td></tr>
+<tr><td>Isolation</td><td><b>None</b>; runs inside an external sandbox</td><td>Host or container supplies it (J13)</td></tr>
+<tr><td>Trust of project code</td><td><b>No trust gate</b>; project extensions auto-load</td><td>Keep enforcement code in operator-level locations the agent cannot write; tamper test (S9)</td></tr>
+<tr><td>Instrumentation</td><td>JSONL session tree, usage, approvals, OTLP, file journal <span class="t E">DOCS, SOURCE</span></td><td>Sufficiency unknown</td></tr></table>
+<p>Under another base only C5 and parts of C9 change; C1 to C4, C6 to C8, C10 stay. No recommendation of a harness is made.</p>
+
+<h2>7. Where the pieces do not yet join up</h2>
+<table><tr><th>Join</th><th>Mismatch</th><th>Gap id</th></tr>
+<tr><td>J1</td><td>Working set to mandatory set: declared by the agent is not independent; inferred must be defined</td><td>A5, C3</td></tr>
+<tr><td>J2</td><td>Reserved class 7 reframed by ownership: look up which domain owns the choice, then the owner decides (agent-owned: proceed and report; user-owned: Jon; constraints as written). Residue: unowned, straddling, conflicting or uncertain scope. Proposal v2 in <code>reserved-class-7-contract-silent-decisions.md</code> (not approved)</td><td>new, B1</td></tr>
+<tr><td>J24</td><td>Extensive up-front elicitation versus minimum context: untested reconciliation (short fresh single-area contexts, answers as records); question generation, batching, stopping and storage undefined; Charcoal findings pending</td><td>B1</td></tr>
+<tr><td>J3</td><td>Independent acceptance assumes a testable Intent Contract</td><td>B1</td></tr>
+<tr><td>J4</td><td>Lazy stamps catch stale results at gates, not which downstream work a revision invalidates beforehand</td><td>B2</td></tr>
+<tr><td>J5</td><td>In-flight work while an amendment is pending: unspecified (proposal: re-check at the queue)</td><td>B2, D</td></tr>
+<tr><td>J6</td><td>What counts as an independently valid increment; main may hold unfinished ones</td><td>A4</td></tr>
+<tr><td>J7</td><td>Verifier-to-architect return path has no record type</td><td>B7</td></tr>
+<tr><td>J8</td><td>Result synthesis (concern 09) has no owning component</td><td>B6</td></tr>
+<tr><td>J9</td><td>Budgets and stopping (concern 12) have no owner; Orchestrator is the natural one</td><td>B5</td></tr>
+<tr><td>J10</td><td>Conflict detection for free-text rules needs subject keys</td><td>B3</td></tr>
+<tr><td>J11</td><td>Poisoning of discoveries flowing toward promotion</td><td>B4</td></tr>
+<tr><td>J12</td><td>Manifest check needs a pre-call point on the serialized prompt; otherwise audit-only</td><td>D2</td></tr>
+<tr><td>J13</td><td>OS-level isolation has no owner</td><td>D1</td></tr>
+<tr><td>J14</td><td>Event log storage and retention unspecified</td><td>new</td></tr>
+<tr><td>J15</td><td>End-of-work report format</td><td>A8</td></tr>
+<tr><td>J16</td><td>Tier line vs promotion stages</td><td>Q23</td></tr>
+<tr><td>J17</td><td>Concord's folder-is-authority vs P10: reshape, don't copy</td><td>A6</td></tr>
+<tr><td>J18</td><td>Who may create each record class</td><td>D4</td></tr>
+<tr><td>J19</td><td>Decision model (Q18) undecided; grey-zone slots defer to it</td><td>A9</td></tr>
+<tr><td>J20</td><td>Real parallel overlap rates unmeasured</td><td>C8</td></tr>
+<tr><td>J21</td><td>Context budget caps (brief, tool output, context length) have no owning component <span class="t N">new</span></td><td>new</td></tr>
+<tr><td>J22</td><td>Investigator contexts and a bounded finding record are not in the catalogue <span class="t N">new</span></td><td>new</td></tr>
+<tr><td>J23</td><td>omp pre-call hook for the manifest is documented, not verified</td><td>D2</td></tr></table>
+
+<h2>7a. Proposals that now fill joins <span class="t N">N, none approved</span></h2>
+<p class="cap">From the Charcoal elicitation proposal and the round-8 gap proposals; external reads were summaries, so grades are cautious. Detail in the text version, section 10a.</p>
+<table><tr><th>Join</th><th>Proposed fill</th></tr>
+<tr><td>J24</td><td>Draft-first Contract with marked gaps; recommendation and consequence on each question; user-domain catalogue where every item ends decided, delegated, declined or not applicable; dependency-first ordering, only independent questions batched; sufficiency conditions plus an independent fresh-context challenge; decision-rights entry per domain; Contract-only scope; miss count as the success measure. Charcoal's loop is "a synthesis, not a validated protocol"</td></tr>
+<tr><td>J4, J5</td><td>Clause-granular stamps from the delivery manifest; early cutoff for non-semantic amendments; pending amendment invalidates nothing; approved amendment parks affected work and resumes it fresh from the clause diff</td></tr>
+<tr><td>J7, J8</td><td>Verifier findings as one bounded brief item routed by class, capped at K returns; C4 owns result synthesis with fresh-context C6 adjudicating</td></tr>
+<tr><td>J9</td><td>Jon owns the ceiling; C9 enforces, C10 counts; only C6 and C7 issue "done verified"; eight termination outcomes</td></tr>
+<tr><td>J10, J11</td><td>Slot keys and deterministic overlap check at the promotion gate; harness-set origin taint, quarantined investigators, two independent origins for promotion</td></tr>
+<tr><td>J13</td><td>Isolation is the host's job; TurboGoost keeps a profile record and a fail-closed startup self-test</td></tr>
+<tr><td>J16</td><td>Retention class and load class as two derived fields</td></tr></table>
+<p class="cap"><b>Evidence corrections (round 8):</b> CAID gains were one-model (about +6 on Sonnet 4.5); fresh-context versus different-model verifier is now a hypothesis; rule-count decay is model-dependent; four-beat-eight is low evidence; METR only as measured. No approved piece is reversed.</p>
+
+<h2>7b. Separately shippable pieces <span class="t N">N proposal</span> <span class="t A">direction A §12</span></h2>
+<p class="cap">Jon: "We can ship in pieces as microservices that work together." One reading of the cut, by responsibility only; process model, protocol and language are not chosen. Records are the only coupling; no interface may enlarge an agent's context.</p>
+<table><tr><th>Piece</th><th>Components</th><th>Can ship alone because</th></tr>
+<tr><td>Records</td><td>C1</td><td>Everything else is a client; useful to humans with no agents</td></tr>
+<tr><td>Delivery</td><td>C2</td><td>Deterministic; testable on fixed records</td></tr>
+<tr><td>Authority</td><td>C3</td><td>Pure predicates over records and facts</td></tr>
+<tr><td>Elicitation</td><td>step 1</td><td>Needs only Records and a question/ask channel; grill-me: batched for the agent, one at a time for Jon, no limit on early questions</td></tr>
+<tr><td>Gap analysis</td><td>new, optional</td><td>Advisory; Jon's vector-analysis inclination, research pending</td></tr>
+<tr><td>Enforcement, Integration, Verification, Promotion, Instrumentation</td><td>C9, C7, C6, C8, C10</td><td>Host, CI and gate pieces outside the editable orchestration layer</td></tr>
+<tr><td>Run</td><td>C4, C5</td><td>The only piece that touches the base harness</td></tr></table>
+<p class="cap">Candidate first slice: Records with Elicitation, then Delivery with Enforcement, then Run, Integration and Verification. Ordering by dependency and value, not a plan.</p>
+
+<h2>8. Status</h2>
+<p><span class="t A">Agreed since v0.1 (A §11)</span> minimum context load is the leading measure (size seen at once); omp.sh is the working assumption; ownership decides who decides; extensive up-front elicitation is part of the goal, asked one at a time but batched for the agent, with no limit on early questions; take elements from Concord and Charcoal, not their practice. Vector analysis for finding gaps is a strong inclination, not a decision.</p>
+<p><span class="t A">Agreed</span> the shape, the sixteen pieces, merge model, Concord parts, P1 to P10, semantic plus tier organization. <span class="t N">New, not approved</span> N1 component grouping, N2 harness-neutral requirements, N3 record catalogue, N4 lifecycle naming, N5 enforcement placement, N6 tier derivation, N7 join list, N8 context budget and measure, N9 omp.sh working configuration, N10 reserved class 7 ownership-first answer, N11 ownership records and the elicitor pattern (see <code>core/proposals/architecture-additions-proposals-2026-12-11.md</code>). <span class="t H">Hypotheses</span> H01 to H12, none promoted. <span class="t O">Open</span> Q19, base harness final choice (omp.sh is a working assumption, not a commitment), Q23, folder manifests and strict vs inferred working set, the joins above.</p>
+</body></html>

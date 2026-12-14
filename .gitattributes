@@ -1,0 +1,4 @@
+# Store every file byte-for-byte. Several folders in backstock/history carry
+# SHA-256 manifests, so line-ending normalization would break verification.
+* -text
+*.md diff=markdown

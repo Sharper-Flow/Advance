@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-10",
+  "timezone": "America/New_York",
+  "scope": "Inventoried accessible material; missing originals and shared Project Sources explicitly excluded from completeness claim",
+  "shared_project_sources": "not_modified_not_live_verified",
+  "files": 209,
+  "unique_sha256": 141,
+  "manifest_excludes": [
+    "03-reconciliation-2026-12-10/MANIFEST.csv",
+    "03-reconciliation-2026-12-10/MANIFEST.json",
+    "03-reconciliation-2026-12-10/SHA256SUMS.txt",
+    "04-upload-ready/DELIVERY-RECEIPT.json",
+    "04-upload-ready/TurboGoost-reconciled-2026-12-10.zip",
+    "04-upload-ready/TurboGoost-reconciled-2026-12-10.zip.sha256"
+  ],
+  "files_manifest": "MANIFEST.csv",
+  "checksum_file": "SHA256SUMS.txt",
+  "baseline_preserved": 103,
+  "conversations": [
+    {
+      "conversation_id": "01a258d4-b650-78e2-9a5d-b37ca2b83e6b",
+      "title": "Package TurboGoost conversation files",
+      "pages": 1,
+      "turns": 1,
+      "last_page_has_more": false
+    },
+    {
+      "conversation_id": "6b180718-01dc-83ea-88fd-75aab0401111",
+      "title": "Next Gen Agentic Engineering",
+      "pages": 33,
+      "turns": 322,
+      "last_page_has_more": false
+    },
+    {
+      "conversation_id": "6b18c8ff-d92c-83ea-ae2c-ba689c75962f",
+      "title": "Research Document Updates",
+      "pages": 1,
+      "turns": 1,
+      "last_page_has_more": false
+    },
+    {
+      "conversation_id": "6b18c925-83a0-83e8-aba2-a0ee43f2213e",
+      "title": "Organize project files",
+      "pages": 1,
+      "turns": 2,
+      "last_page_has_more": false
+    },
+    {
+      "conversation_id": "6b18cb22-0398-83ea-945f-b3a8e1da366f",
+      "title": "Add Zip To Project",
+      "pages": 1,
+      "turns": 9,
+      "last_page_has_more": false
+    },
+    {
+      "conversation_id": "6b19f282-ac0c-83ea-8b44-8da4c3eea298",
+      "title": "Retrieve Conversation Contents",
+      "pages": 1,
+      "turns": 1,
+      "last_page_has_more": false
+    }
+  ]
+}

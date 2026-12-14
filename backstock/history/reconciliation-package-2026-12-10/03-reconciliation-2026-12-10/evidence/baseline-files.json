@@ -1,0 +1,517 @@
+[
+  {
+    "path": "01-research-and-history/01-current-project-sources/agentic-engineering-living-notes.md",
+    "bytes": 24927,
+    "sha256": "ce26804af5411b618268fe925776d8c815ebe134fef4f09888e612bf3302d029"
+  },
+  {
+    "path": "01-research-and-history/01-current-project-sources/agentic-engineering-research-notes-2026-12-08.md",
+    "bytes": 94419,
+    "sha256": "c24ab4dd40369089cd5876c07f4ee8435bef15311c2a1adf46ef985a4e5b200b"
+  },
+  {
+    "path": "01-research-and-history/01-current-project-sources/turbogoost-deep-research-round-imported-text.md",
+    "bytes": 18379,
+    "sha256": "81e02e61d8960f68b5914d3ddf0b0e8f038334e3d37f56e937b78ec55df697af"
+  },
+  {
+    "path": "01-research-and-history/02-original-research-corpus/turbogoost-research/00-INDEX.md",
+    "bytes": 2916,
+    "sha256": "d70eb494d6d08631d96a3cb8d0ea1c5a62989fb1a7d9a2d685c1e903bc1ec675"
+  },
+  {
+    "path": "01-research-and-history/02-original-research-corpus/turbogoost-research/01-recursive-decomposition.html",
+    "bytes": 50846,
+    "sha256": "ec549e3f32fc1ee67c7122e2cd25a114cb12f32fb406ee083619c42a1de194c3"
+  },
+  {
+    "path": "01-research-and-history/02-original-research-corpus/turbogoost-research/01-recursive-decomposition.md",
+    "bytes": 42551,
+    "sha256": "b0094ac4df8ee3b8670fe0a9a1157c2dd5298d47b11c48ca4c912617f482a96f"
+  },
+  {
+    "path": "01-research-and-history/02-original-research-corpus/turbogoost-research/02-context-isolation.html",
+    "bytes": 62623,
+    "sha256": "5580663947faacabff37e4084dae78d64813ffde4b0917b2956e64276185013e"
+  },
+  {
+    "path": "01-research-and-history/02-original-research-corpus/turbogoost-research/02-context-isolation.md",
+    "bytes": 52755,
+    "sha256": "1c7fdc580fa2f718bd9369df77be557e02c246fd8ccb5394c76e4b9794ae079d"
+  },
+  {
+    "path": "01-research-and-history/02-original-research-corpus/turbogoost-research/03-adaptive-orchestration.html",
+    "bytes": 40744,
+    "sha256": "41dd494e67b346292e9a1052c524ce646d2564f25c92d9b27b85292806acdcb1"
+  },
+  {
+    "path": "01-research-and-history/02-original-research-corpus/turbogoost-research/03-adaptive-orchestration.md",
+    "bytes": 59636,
+    "sha256": "7e662c211bbe98a7becc2297543e7ed62d5b546bc2cb8292d10f9714ace5bde8"
+  },
+  {
+    "path": "01-research-and-history/02-original-research-corpus/turbogoost-research/04-dynamic-delegation.html",
+    "bytes": 55728,
+    "sha256": "888dd4a58ea084b78d7129a328c5d071513de242e65ae6dc09cc7340711aa340"
+  },
+  {
+    "path": "01-research-and-history/02-original-research-corpus/turbogoost-research/04-dynamic-delegation.md",
+    "bytes": 46592,
+    "sha256": "70c0a793fa7a72311d722b48bd1786c1fcb1644ba3ca23d8bee6cccebb24826f"
+  },
+  {
+    "path": "01-research-and-history/02-original-research-corpus/turbogoost-research/05-evidence-driven-replanning.html",
+    "bytes": 62890,
+    "sha256": "6a87c63e40342aebecea1f05a01141308942ead6c6532208590a55a99ad8faa8"
+  },
+  {
+    "path": "01-research-and-history/02-original-research-corpus/turbogoost-research/05-evidence-driven-replanning.md",
+    "bytes": 52828,
+    "sha256": "b56762f136edad9db5fdbbb0e18701ebaed02c09e049933ef97b71785f59b6bc"
+  },
+  {
+    "path": "01-research-and-history/02-original-research-corpus/turbogoost-research/06-harness-model-interaction.html",
+    "bytes": 55271,
+    "sha256": "47fdbe7c835d5ef2f00f929ec276d150ca581ca0a5a74808700eb93fe9714f40"
+  },
+  {
+    "path": "01-research-and-history/02-original-research-corpus/turbogoost-research/06-harness-model-interaction.md",
+    "bytes": 47697,
+    "sha256": "30131f28c95d57fee836d57aa60545794dacac50aa82a83aa8667ff6cde22aae"
+  },
+  {
+    "path": "01-research-and-history/02-original-research-corpus/turbogoost-research/07-verification-and-escalation.html",
+    "bytes": 55739,
+    "sha256": "596f9f0d2f45b1994b85da655af830fdbc7c1dd404eade14e1bb846f32eaee78"
+  },
+  {
+    "path": "01-research-and-history/02-original-research-corpus/turbogoost-research/07-verification-and-escalation.md",
+    "bytes": 47816,
+    "sha256": "65a116f1fb9a60cc72ce43f10de7d60b30b2fc8b2a5d3173b79af0e777781085"
+  },
+  {
+    "path": "01-research-and-history/02-original-research-corpus/turbogoost-research/08-intent-preservation.html",
+    "bytes": 55274,
+    "sha256": "d2101cf24e011e9c7334255cd0b63b0f8d29ff78dfe7538a4d982a75d6f86f49"
+  },
+  {
+    "path": "01-research-and-history/02-original-research-corpus/turbogoost-research/08-intent-preservation.md",
+    "bytes": 46548,
+    "sha256": "26810553d179cf96a79bc3881d53892d3e268b6cf5f3f4ef9bdcc3c82020c467"
+  },
+  {
+    "path": "01-research-and-history/02-original-research-corpus/turbogoost-research/09-result-synthesis.md",
+    "bytes": 33379,
+    "sha256": "d10fcfe62d68fee46d487408ed68e599a41345350df4e686cf63402e4ad29e10"
+  },
+  {
+    "path": "01-research-and-history/02-original-research-corpus/turbogoost-research/09-result-synthesis.pdf",
+    "bytes": 461922,
+    "sha256": "16a22115239f33effa90e4a3c8dcb69112f3052974353d408b902d31aa900a85"
+  },
+  {
+    "path": "01-research-and-history/02-original-research-corpus/turbogoost-research/10-durable-state-and-memory.md",
+    "bytes": 30023,
+    "sha256": "a8d1a047b69223970c2085c9ff0e7d37c83e00ede9c03ee5668d5bab006d24c0"
+  },
+  {
+    "path": "01-research-and-history/02-original-research-corpus/turbogoost-research/10-durable-state-and-memory.pdf",
+    "bytes": 455416,
+    "sha256": "64919828512decec17cce40faec16cbecc8b1455eaf52345ece6b2c7a040ab1d"
+  },
+  {
+    "path": "01-research-and-history/02-original-research-corpus/turbogoost-research/11-concurrency-and-coordination.html",
+    "bytes": 43131,
+    "sha256": "24ab66d1530066252618959018dbc6b8cc06573727031e7aadb91e4cae61e9aa"
+  },
+  {
+    "path": "01-research-and-history/02-original-research-corpus/turbogoost-research/11-concurrency-and-coordination.md",
+    "bytes": 36758,
+    "sha256": "8fd49c98c08373703c86c42b06de2a39826e252c26eb3ed769de55f3a024cb51"
+  },
+  {
+    "path": "01-research-and-history/02-original-research-corpus/turbogoost-research/12-budgets-and-stopping.html",
+    "bytes": 44123,
+    "sha256": "406398eb6aa0b48ca1e3d5e6f897acd66176c9de0629a0e94150a25c726090f2"
+  },
+  {
+    "path": "01-research-and-history/02-original-research-corpus/turbogoost-research/12-budgets-and-stopping.md",
+    "bytes": 37234,
+    "sha256": "97c92f821ab962cbe00544d833858f092dfd5d903d93aa8b4cb819fd6a088d20"
+  },
+  {
+    "path": "01-research-and-history/02-original-research-corpus/turbogoost-research/13-observability-and-evaluation.html",
+    "bytes": 37038,
+    "sha256": "30bb35b0f653ebf67a4bcf9275ca2c24a6c54838441280390c8257cacd2b3008"
+  },
+  {
+    "path": "01-research-and-history/02-original-research-corpus/turbogoost-research/13-observability-and-evaluation.md",
+    "bytes": 48208,
+    "sha256": "39299fa3be2206c25cfc3521f41babe467d7700733df4b2175919a216388f9dd"
+  },
+  {
+    "path": "01-research-and-history/02-original-research-corpus/turbogoost-research/14-security-and-trust-boundaries.md",
+    "bytes": 37580,
+    "sha256": "9421d84304c7f108a7506f647b48a5a2ced80e15ee0dc094f0546f3e1f8686fd"
+  },
+  {
+    "path": "01-research-and-history/02-original-research-corpus/turbogoost-research/14-security-and-trust-boundaries.pdf",
+    "bytes": 505532,
+    "sha256": "84a24326cc60f7dfef874c49d7de4927f9d42b1a2f6aa3ad6aa0a6fb2f9a72b4"
+  },
+  {
+    "path": "01-research-and-history/03-history/20261208T232510Z_agentic-engineering-living-notes.md",
+    "bytes": 9782,
+    "sha256": "12bcbb9782ad853010e6c49700d38109836235ba9bd43e04f80cc0aefe200d7b"
+  },
+  {
+    "path": "01-research-and-history/03-history/20261209T001102Z_agentic-engineering-research-notes-2026-12-08.md",
+    "bytes": 7566,
+    "sha256": "b4ade4e6c6dc91a6dfd8f62cdda4a8b0922393577418d5744b3bac0d18e8886b"
+  },
+  {
+    "path": "01-research-and-history/03-history/20261209T001145Z_agentic-engineering-research-notes-2026-12-08.md",
+    "bytes": 10386,
+    "sha256": "c2b7db3cbd104e70bacd92c7f499630eb6a688ff95c62bcab8c5cc32c6a5976f"
+  },
+  {
+    "path": "01-research-and-history/03-history/20261209T001507Z_agentic-engineering-research-notes-2026-12-08.md",
+    "bytes": 11981,
+    "sha256": "642e26dc04d5848dd7ca0f8e11e819750ae60dd3910fdc6d47b492c297a1de39"
+  },
+  {
+    "path": "01-research-and-history/03-history/20261209T001622Z_agentic-engineering-research-notes-2026-12-08.md",
+    "bytes": 14279,
+    "sha256": "4f0ae9849f3b5a26a40c14c3fe962ee0cbb84162589cafc92cfe06e9b1c178f6"
+  },
+  {
+    "path": "01-research-and-history/03-history/20261209T002056Z_agentic-engineering-living-notes.md",
+    "bytes": 13355,
+    "sha256": "b2da4d46b4b38655e3c9033da389036e9fb8b97c4901fd9988f23d8581c40066"
+  },
+  {
+    "path": "01-research-and-history/03-history/20261209T002450Z_agentic-engineering-research-notes-2026-12-08.md",
+    "bytes": 47978,
+    "sha256": "c86543c53034145c62bbe3cbdd4b67f2c40b812316b80dbee9532b5f6168c6a5"
+  },
+  {
+    "path": "01-research-and-history/03-history/20261209T022825Z_agentic-engineering-living-notes.md",
+    "bytes": 22526,
+    "sha256": "fb1748ef90ee56afd3a48cd80067e698738bca90693f2aff7c4096330158e8ea"
+  },
+  {
+    "path": "01-research-and-history/03-history/20261209T022825Z_agentic-engineering-research-notes-2026-12-08.md",
+    "bytes": 59352,
+    "sha256": "0691f920475b9bd8dec80907c2b696411a20655ce820b15571f0cb6b4609d7ef"
+  },
+  {
+    "path": "01-research-and-history/03-history/20261209T024345Z_agentic-engineering-living-notes.md",
+    "bytes": 24188,
+    "sha256": "b17a5a6652fb79df1e20159d9ee0ece398b86e96865880a2539f175b4a9b2401"
+  },
+  {
+    "path": "01-research-and-history/03-history/20261209T024345Z_agentic-engineering-research-notes-2026-12-08.md",
+    "bytes": 86689,
+    "sha256": "c2c05841b5b1ac38910fdb9b9392b6757ea55a5fafb752b48c533f4f9f1c3d5d"
+  },
+  {
+    "path": "01-research-and-history/04-original-archive/turbogoost-research-docs.zip",
+    "bytes": 1090396,
+    "sha256": "d451bc80ccb821ed590c80acaf7a9ff7a5b1b32e8d4bcf92e1e03cfe2592737a"
+  },
+  {
+    "path": "01-research-and-history/MANIFEST.csv",
+    "bytes": 16280,
+    "sha256": "8fcd6066dd621e66446ae5e71a97e01de1fb420b22bc1520d16e1b57120d8fc9"
+  },
+  {
+    "path": "01-research-and-history/README.md",
+    "bytes": 2288,
+    "sha256": "a98d5bdd67297c47a00f1d0eb403da408e712960d6e5313bf911801fb4fca635"
+  },
+  {
+    "path": "02-recovery-records/ATTACHMENT-INVENTORY.csv",
+    "bytes": 658,
+    "sha256": "c7cac14804619f679914aaafe520902a424f69f71cb6d1b2bb1738b9653a1cb4"
+  },
+  {
+    "path": "02-recovery-records/build_recovery.py",
+    "bytes": 14545,
+    "sha256": "42b25190a03d9472622a679c8e70fbcc5c28f8b2fef60263075506bb0dad347b"
+  },
+  {
+    "path": "02-recovery-records/current-for-project-upload/deep-research-round__recovered-v001.md",
+    "bytes": 29897,
+    "sha256": "044e6081775a4c8bd993b08377b055622429cc845ccc621b0cddfce7e4159345"
+  },
+  {
+    "path": "02-recovery-records/current-for-project-upload/research/00-INDEX.md",
+    "bytes": 2916,
+    "sha256": "d70eb494d6d08631d96a3cb8d0ea1c5a62989fb1a7d9a2d685c1e903bc1ec675"
+  },
+  {
+    "path": "02-recovery-records/current-for-project-upload/research/01-recursive-decomposition.md",
+    "bytes": 42551,
+    "sha256": "b0094ac4df8ee3b8670fe0a9a1157c2dd5298d47b11c48ca4c912617f482a96f"
+  },
+  {
+    "path": "02-recovery-records/current-for-project-upload/research/02-context-isolation.md",
+    "bytes": 52755,
+    "sha256": "1c7fdc580fa2f718bd9369df77be557e02c246fd8ccb5394c76e4b9794ae079d"
+  },
+  {
+    "path": "02-recovery-records/current-for-project-upload/research/03-adaptive-orchestration.md",
+    "bytes": 59636,
+    "sha256": "7e662c211bbe98a7becc2297543e7ed62d5b546bc2cb8292d10f9714ace5bde8"
+  },
+  {
+    "path": "02-recovery-records/current-for-project-upload/research/04-dynamic-delegation.md",
+    "bytes": 46592,
+    "sha256": "70c0a793fa7a72311d722b48bd1786c1fcb1644ba3ca23d8bee6cccebb24826f"
+  },
+  {
+    "path": "02-recovery-records/current-for-project-upload/research/05-evidence-driven-replanning.md",
+    "bytes": 52828,
+    "sha256": "b56762f136edad9db5fdbbb0e18701ebaed02c09e049933ef97b71785f59b6bc"
+  },
+  {
+    "path": "02-recovery-records/current-for-project-upload/research/06-harness-model-interaction.md",
+    "bytes": 47697,
+    "sha256": "30131f28c95d57fee836d57aa60545794dacac50aa82a83aa8667ff6cde22aae"
+  },
+  {
+    "path": "02-recovery-records/current-for-project-upload/research/07-verification-and-escalation.md",
+    "bytes": 47816,
+    "sha256": "65a116f1fb9a60cc72ce43f10de7d60b30b2fc8b2a5d3173b79af0e777781085"
+  },
+  {
+    "path": "02-recovery-records/current-for-project-upload/research/08-intent-preservation.md",
+    "bytes": 46548,
+    "sha256": "26810553d179cf96a79bc3881d53892d3e268b6cf5f3f4ef9bdcc3c82020c467"
+  },
+  {
+    "path": "02-recovery-records/current-for-project-upload/research/09-result-synthesis.md",
+    "bytes": 33379,
+    "sha256": "d10fcfe62d68fee46d487408ed68e599a41345350df4e686cf63402e4ad29e10"
+  },
+  {
+    "path": "02-recovery-records/current-for-project-upload/research/10-durable-state-and-memory.md",
+    "bytes": 30023,
+    "sha256": "a8d1a047b69223970c2085c9ff0e7d37c83e00ede9c03ee5668d5bab006d24c0"
+  },
+  {
+    "path": "02-recovery-records/current-for-project-upload/research/11-concurrency-and-coordination.md",
+    "bytes": 36758,
+    "sha256": "8fd49c98c08373703c86c42b06de2a39826e252c26eb3ed769de55f3a024cb51"
+  },
+  {
+    "path": "02-recovery-records/current-for-project-upload/research/12-budgets-and-stopping.md",
+    "bytes": 37234,
+    "sha256": "97c92f821ab962cbe00544d833858f092dfd5d903d93aa8b4cb819fd6a088d20"
+  },
+  {
+    "path": "02-recovery-records/current-for-project-upload/research/13-observability-and-evaluation.md",
+    "bytes": 48208,
+    "sha256": "39299fa3be2206c25cfc3521f41babe467d7700733df4b2175919a216388f9dd"
+  },
+  {
+    "path": "02-recovery-records/current-for-project-upload/research/14-security-and-trust-boundaries.md",
+    "bytes": 37580,
+    "sha256": "9421d84304c7f108a7506f647b48a5a2ced80e15ee0dc094f0546f3e1f8686fd"
+  },
+  {
+    "path": "02-recovery-records/exports/report-v001-a2ee78c63009/citation-metadata.json",
+    "bytes": 99338,
+    "sha256": "fccf55762fe734e5dd715ca46a8f8683a0552c1b0667908e5d405b78eca0af34"
+  },
+  {
+    "path": "02-recovery-records/exports/report-v001-a2ee78c63009/report-verbatim.md",
+    "bytes": 20356,
+    "sha256": "078bc3acce8be39a2acf3f3f0e000d0a25f76a18ea061e46c31e4d4a5cd01290"
+  },
+  {
+    "path": "02-recovery-records/exports/report-v001-a2ee78c63009/source-searches.json",
+    "bytes": 180456,
+    "sha256": "6b71d4e99918572e8058bc7082f0a760ff13367f52d7a4dd593f49eb6b8c208c"
+  },
+  {
+    "path": "02-recovery-records/MANIFEST.json",
+    "bytes": 33204,
+    "sha256": "76bcfbf7a796180fdc01fc9201f29ad6cab8dd95430eda8e9af20623f39bc4b8"
+  },
+  {
+    "path": "02-recovery-records/originals/bundle-v001-d451bc80ccb8/turbogoost-research-docs.zip",
+    "bytes": 1090396,
+    "sha256": "d451bc80ccb821ed590c80acaf7a9ff7a5b1b32e8d4bcf92e1e03cfe2592737a"
+  },
+  {
+    "path": "02-recovery-records/originals/report-v001-a2ee78c63009/deep-research-attachment.json",
+    "bytes": 357936,
+    "sha256": "a2ee78c630092610b07edb1dedf91c1736cf2efb0c6991ad8841369768e85388"
+  },
+  {
+    "path": "02-recovery-records/preserved/bundle-v001-d451bc80ccb8/turbogoost-research/00-INDEX.md",
+    "bytes": 2916,
+    "sha256": "d70eb494d6d08631d96a3cb8d0ea1c5a62989fb1a7d9a2d685c1e903bc1ec675"
+  },
+  {
+    "path": "02-recovery-records/preserved/bundle-v001-d451bc80ccb8/turbogoost-research/01-recursive-decomposition.html",
+    "bytes": 50846,
+    "sha256": "ec549e3f32fc1ee67c7122e2cd25a114cb12f32fb406ee083619c42a1de194c3"
+  },
+  {
+    "path": "02-recovery-records/preserved/bundle-v001-d451bc80ccb8/turbogoost-research/01-recursive-decomposition.md",
+    "bytes": 42551,
+    "sha256": "b0094ac4df8ee3b8670fe0a9a1157c2dd5298d47b11c48ca4c912617f482a96f"
+  },
+  {
+    "path": "02-recovery-records/preserved/bundle-v001-d451bc80ccb8/turbogoost-research/02-context-isolation.html",
+    "bytes": 62623,
+    "sha256": "5580663947faacabff37e4084dae78d64813ffde4b0917b2956e64276185013e"
+  },
+  {
+    "path": "02-recovery-records/preserved/bundle-v001-d451bc80ccb8/turbogoost-research/02-context-isolation.md",
+    "bytes": 52755,
+    "sha256": "1c7fdc580fa2f718bd9369df77be557e02c246fd8ccb5394c76e4b9794ae079d"
+  },
+  {
+    "path": "02-recovery-records/preserved/bundle-v001-d451bc80ccb8/turbogoost-research/03-adaptive-orchestration.html",
+    "bytes": 40744,
+    "sha256": "41dd494e67b346292e9a1052c524ce646d2564f25c92d9b27b85292806acdcb1"
+  },
+  {
+    "path": "02-recovery-records/preserved/bundle-v001-d451bc80ccb8/turbogoost-research/03-adaptive-orchestration.md",
+    "bytes": 59636,
+    "sha256": "7e662c211bbe98a7becc2297543e7ed62d5b546bc2cb8292d10f9714ace5bde8"
+  },
+  {
+    "path": "02-recovery-records/preserved/bundle-v001-d451bc80ccb8/turbogoost-research/04-dynamic-delegation.html",
+    "bytes": 55728,
+    "sha256": "888dd4a58ea084b78d7129a328c5d071513de242e65ae6dc09cc7340711aa340"
+  },
+  {
+    "path": "02-recovery-records/preserved/bundle-v001-d451bc80ccb8/turbogoost-research/04-dynamic-delegation.md",
+    "bytes": 46592,
+    "sha256": "70c0a793fa7a72311d722b48bd1786c1fcb1644ba3ca23d8bee6cccebb24826f"
+  },
+  {
+    "path": "02-recovery-records/preserved/bundle-v001-d451bc80ccb8/turbogoost-research/05-evidence-driven-replanning.html",
+    "bytes": 62890,
+    "sha256": "6a87c63e40342aebecea1f05a01141308942ead6c6532208590a55a99ad8faa8"
+  },
+  {
+    "path": "02-recovery-records/preserved/bundle-v001-d451bc80ccb8/turbogoost-research/05-evidence-driven-replanning.md",
+    "bytes": 52828,
+    "sha256": "b56762f136edad9db5fdbbb0e18701ebaed02c09e049933ef97b71785f59b6bc"
+  },
+  {
+    "path": "02-recovery-records/preserved/bundle-v001-d451bc80ccb8/turbogoost-research/06-harness-model-interaction.html",
+    "bytes": 55271,
+    "sha256": "47fdbe7c835d5ef2f00f929ec276d150ca581ca0a5a74808700eb93fe9714f40"
+  },
+  {
+    "path": "02-recovery-records/preserved/bundle-v001-d451bc80ccb8/turbogoost-research/06-harness-model-interaction.md",
+    "bytes": 47697,
+    "sha256": "30131f28c95d57fee836d57aa60545794dacac50aa82a83aa8667ff6cde22aae"
+  },
+  {
+    "path": "02-recovery-records/preserved/bundle-v001-d451bc80ccb8/turbogoost-research/07-verification-and-escalation.html",
+    "bytes": 55739,
+    "sha256": "596f9f0d2f45b1994b85da655af830fdbc7c1dd404eade14e1bb846f32eaee78"
+  },
+  {
+    "path": "02-recovery-records/preserved/bundle-v001-d451bc80ccb8/turbogoost-research/07-verification-and-escalation.md",
+    "bytes": 47816,
+    "sha256": "65a116f1fb9a60cc72ce43f10de7d60b30b2fc8b2a5d3173b79af0e777781085"
+  },
+  {
+    "path": "02-recovery-records/preserved/bundle-v001-d451bc80ccb8/turbogoost-research/08-intent-preservation.html",
+    "bytes": 55274,
+    "sha256": "d2101cf24e011e9c7334255cd0b63b0f8d29ff78dfe7538a4d982a75d6f86f49"
+  },
+  {
+    "path": "02-recovery-records/preserved/bundle-v001-d451bc80ccb8/turbogoost-research/08-intent-preservation.md",
+    "bytes": 46548,
+    "sha256": "26810553d179cf96a79bc3881d53892d3e268b6cf5f3f4ef9bdcc3c82020c467"
+  },
+  {
+    "path": "02-recovery-records/preserved/bundle-v001-d451bc80ccb8/turbogoost-research/09-result-synthesis.md",
+    "bytes": 33379,
+    "sha256": "d10fcfe62d68fee46d487408ed68e599a41345350df4e686cf63402e4ad29e10"
+  },
+  {
+    "path": "02-recovery-records/preserved/bundle-v001-d451bc80ccb8/turbogoost-research/09-result-synthesis.pdf",
+    "bytes": 461922,
+    "sha256": "16a22115239f33effa90e4a3c8dcb69112f3052974353d408b902d31aa900a85"
+  },
+  {
+    "path": "02-recovery-records/preserved/bundle-v001-d451bc80ccb8/turbogoost-research/10-durable-state-and-memory.md",
+    "bytes": 30023,
+    "sha256": "a8d1a047b69223970c2085c9ff0e7d37c83e00ede9c03ee5668d5bab006d24c0"
+  },
+  {
+    "path": "02-recovery-records/preserved/bundle-v001-d451bc80ccb8/turbogoost-research/10-durable-state-and-memory.pdf",
+    "bytes": 455416,
+    "sha256": "64919828512decec17cce40faec16cbecc8b1455eaf52345ece6b2c7a040ab1d"
+  },
+  {
+    "path": "02-recovery-records/preserved/bundle-v001-d451bc80ccb8/turbogoost-research/11-concurrency-and-coordination.html",
+    "bytes": 43131,
+    "sha256": "24ab66d1530066252618959018dbc6b8cc06573727031e7aadb91e4cae61e9aa"
+  },
+  {
+    "path": "02-recovery-records/preserved/bundle-v001-d451bc80ccb8/turbogoost-research/11-concurrency-and-coordination.md",
+    "bytes": 36758,
+    "sha256": "8fd49c98c08373703c86c42b06de2a39826e252c26eb3ed769de55f3a024cb51"
+  },
+  {
+    "path": "02-recovery-records/preserved/bundle-v001-d451bc80ccb8/turbogoost-research/12-budgets-and-stopping.html",
+    "bytes": 44123,
+    "sha256": "406398eb6aa0b48ca1e3d5e6f897acd66176c9de0629a0e94150a25c726090f2"
+  },
+  {
+    "path": "02-recovery-records/preserved/bundle-v001-d451bc80ccb8/turbogoost-research/12-budgets-and-stopping.md",
+    "bytes": 37234,
+    "sha256": "97c92f821ab962cbe00544d833858f092dfd5d903d93aa8b4cb819fd6a088d20"
+  },
+  {
+    "path": "02-recovery-records/preserved/bundle-v001-d451bc80ccb8/turbogoost-research/13-observability-and-evaluation.html",
+    "bytes": 37038,
+    "sha256": "30bb35b0f653ebf67a4bcf9275ca2c24a6c54838441280390c8257cacd2b3008"
+  },
+  {
+    "path": "02-recovery-records/preserved/bundle-v001-d451bc80ccb8/turbogoost-research/13-observability-and-evaluation.md",
+    "bytes": 48208,
+    "sha256": "39299fa3be2206c25cfc3521f41babe467d7700733df4b2175919a216388f9dd"
+  },
+  {
+    "path": "02-recovery-records/preserved/bundle-v001-d451bc80ccb8/turbogoost-research/14-security-and-trust-boundaries.md",
+    "bytes": 37580,
+    "sha256": "9421d84304c7f108a7506f647b48a5a2ced80e15ee0dc094f0546f3e1f8686fd"
+  },
+  {
+    "path": "02-recovery-records/preserved/bundle-v001-d451bc80ccb8/turbogoost-research/14-security-and-trust-boundaries.pdf",
+    "bytes": 505532,
+    "sha256": "84a24326cc60f7dfef874c49d7de4927f9d42b1a2f6aa3ad6aa0a6fb2f9a72b4"
+  },
+  {
+    "path": "02-recovery-records/SHA256SUMS.txt",
+    "bytes": 7564,
+    "sha256": "5d40f6a8086f03bc26bc4d17486de806d8119e508042ab12648735e958b3f8c7"
+  },
+  {
+    "path": "02-recovery-records/UNAVAILABLE.csv",
+    "bytes": 1949,
+    "sha256": "89f6077a8ff9686fbde4d01147ee5bced59db474ba0760bfa9dadd7eecf5d7f2"
+  },
+  {
+    "path": "README.md",
+    "bytes": 1701,
+    "sha256": "2a85dd3acee1f5a692c1b20ca625398d6a4bd9a245422172fb912cbbd158d5b0"
+  },
+  {
+    "path": "TurboGoost-research-notebook.md",
+    "bytes": 788064,
+    "sha256": "e0ded321d9f2dd9c217cf0bc9760732cff28b5836e94ec85d8f6641cff5e0a9d"
+  }
+]
