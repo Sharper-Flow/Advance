@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "date": "2026-12-10",
+  "archive_path": "C:\\Users\\jrede\\Documents\\ChatGPT\\TurboGoost\\04-upload-ready\\TurboGoost-reconciled-2026-12-10.zip",
+  "archive_bytes": 7388315,
+  "archive_sha256": "5552478cfbd77838cef3c2a9fc6028b689844baef9ea3e3ad9bc3d6954064142",
+  "archive_members": 212,
+  "manifest_files": 209,
+  "unique_payload_sha256": 141,
+  "baseline_files_preserved": 103,
+  "original_research_members_verified_per_archive": 29,
+  "note_attachment_entries_verified": 18,
+  "distinct_note_versions": 13,
+  "dec10_zip_copies_preserved": 6,
+  "exposed_attachments_preserved": 12,
+  "conversation_turns": 336,
+  "conversation_reader_pages": 38,
+  "dec10_integration_sections": 17,
+  "current_local_links_checked": 90,
+  "active_sources": [
+    {
+      "path": "active-project-sources/TurboGoost-current-project-knowledge.md",
+      "bytes": 30561,
+      "sha256": "949fb871dcb4cf8df6e25de4acd92fe844967c0c7861f2fd5124ac7871deca84"
+    },
+    {
+      "path": "active-project-sources/TurboGoost-evidence-ledger.csv",
+      "bytes": 6140,
+      "sha256": "c9c3e9cfbd7fdc8217ed3846c4721fd8bd70a97c94aa3e16df61563be21d756d"
+    },
+    {
+      "path": "active-project-sources/TurboGoost-external-research.md",
+      "bytes": 752705,
+      "sha256": "16b908e33dccdb13454588e0a9ae61ab443ef0588e1d89daf88780be69a511e0"
+    }
+  ],
+  "unresolved_gap_entries": 18,
+  "shared_project_sources": "not_modified_not_live_verified",
+  "completeness": "Verified for inventoried accessible material, not all unavailable originals or live shared sources"
+}

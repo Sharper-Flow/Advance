@@ -1,0 +1,17 @@
+name,status_after_share_recovery,where,note
+TurboGoost-foundational-discussion-addendum-2026-12-09.md,text_recovered_from_code_cell,reconstructed/TurboGoost-foundational-discussion-addendum-2026-12-09.md,"Verbatim string literal passed to write_text in cell 1149; file bytes not recovered, content should equal original."
+TurboGoost-conversation-resume-checklist-2026-12-09.md,text_recovered_from_code_cell,reconstructed/TurboGoost-conversation-resume-checklist-2026-12-09.md,Verbatim write_text literal in cell 1212.
+turbogoost-fourteen-criterion-research-expansion.md,text_recovered_from_code_cell,reconstructed/turbogoost-fourteen-criterion-research-expansion.md,"Heredoc in cell 1005, later copied unchanged to the target by write_text(round_src). Later cell in same step only counts words."
+TurboGoost-project-instructions.md,earlier_version_recovered,reconstructed/TurboGoost-project-instructions.md,"Heredoc in cell 1249 (74 lines). Differs from the fuller 107-line text already in recovered-text/; treat as the first-written version, not the later one."
+agentic-engineering-living-notes.md,first_version_plus_fragments,reconstructed/agentic-engineering-living-notes.FIRST-VERSION-2026-12-08.md; patch-fragments/,First write plus appended sections. Final notes need patch replay against a base; not replayed.
+agentic-engineering-research-notes-2026-12-08.md,first_write_plus_fragments,"reconstructed/agentic-engineering-research-notes-2026-12-08.FIRST-WRITE.md; patch-fragments/; code-cells/0502,0547,0558,0659",Appended sections and patch scripts recovered; final bytes are not.
+agentic-engineering-living-notes-updated.md,not_recoverable_as_file,patch-fragments/,"Final state existed only after patch scripts ran in the sandbox; fragments are source material, not the file."
+agentic-engineering-research-notes-2026-12-08-updated.md,not_recoverable_as_file,patch-fragments/,Same as above.
+turbogoost-open-questions-2026-12-08.md,never_existed_in_sandbox_per_packaging_script,code-cells/0921-d82b3bf5-container.exec.txt line 73,ChatGPT's own packaging script listed it as missing in /mnt/data. Only its link in a message exists. No content shown inline.
+turbogoost-evidence-ledger-2026-12-08.csv,never_existed_in_sandbox_per_packaging_script,same,Same.
+turbogoost-deep-research-round-2026-12-08.md,never_existed_in_sandbox_per_packaging_script,same,Same. Imported text already in archive from the deep research attachment.
+TurboGoost-canonical-knowledge-2026-12-09.zip,contents_partly_recovered,patch-fragments/canonical-2026-12-09__*; build-scripts/,Build script (cell 1165) writes five canonical files inline; they are saved. Zip bytes not recovered.
+TurboGoost-complete-conversation-files-2026-12-08.zip,bytes_unavailable,build-scripts/0921-d82b__tmp__package_turbogoost.py,Build script saved. Contents are already in the archive's recovered bundles.
+TurboGoost-organized-project-package-2026-12-09.zip,bytes_unavailable,code-cells/1179,Build script saved.
+TurboGoost-organized-project-with-handoff-2026-12-09.zip,bytes_unavailable,"code-cells/1212,1247",Build script saved.
+TurboGoost-project-sources-ready.zip,bytes_unavailable,code-cells/1249,No build script visible beyond instructions heredoc.

@@ -1,0 +1,74 @@
+# omp 19.5.1 SDK load probe, 2026-12-12. Chars, not tokens (about 4 chars per token). No model call. Baseline first.
+=== baseline
+EXT_LOADED 1
+TOOLS 11 SCHEMA_CHARS 18265
+EXT_TOOLS <inline-0> init_experiment,run_experiment,log_experiment,update_notes 1145
+BASE_SP_CHARS 15239
+BAS_SP_CHARS 15239 DELTA 0 TYPE none
+=== pi-mcp-adapter/package
+LOAD_ERROR /tmp/aud/npm/pi-mcp-adapter/package/index.ts Failed to load extension: /tmp/aud/npm/pi-mcp-adapter/package/commands.ts imports "@earendil-works/pi-tui", which omp no longer provides: its component API was replaced by the reactive @oh-my-pi/pi-tui. Return pi-tui nodes (JSX from "@oh-my-pi/pi-tui") or a { render(width): string[] } rows object fr
+EXT_LOADED 1
+TOOLS 11 SCHEMA_CHARS 18265
+BASE_SP_CHARS 15239
+BAS_SP_CHARS 15239 DELTA 0 TYPE none
+=== _dietrichgebert_ponytail/package
+EXT_LOADED 2
+TOOLS 11 SCHEMA_CHARS 18265
+BASE_SP_CHARS 17103
+BAS_SP_CHARS 19962 DELTA 2859 TYPE array
+BAS_TAIL ": validation at trust boundaries, error handling that prevents data loss, security, accessibility, the calibration real hardware needs, anything the user asked for.\n\n## Levels\n\n| Level | Behavior |\n|-------|----------|\n| **full** | The rules above. Default. |\n"
+=== pi-rtk-optimizer/package
+LOAD_ERROR /tmp/aud/npm/pi-rtk-optimizer/package/index.ts Failed to load extension: /tmp/aud/npm/pi-rtk-optimizer/package/src/command-completions.ts imports "@earendil-works/pi-tui", which omp no longer provides: its component API was replaced by the reactive @oh-my-pi/pi-tui. Return pi-tui nodes (JSX from "@oh-my-pi/pi-tui") or a { render(width): string[]
+EXT_LOADED 1
+TOOLS 11 SCHEMA_CHARS 18265
+BASE_SP_CHARS 15239
+BAS_SP_CHARS 15239 DELTA 0 TYPE none
+=== _quintinshaw_pi-dynamic-workflows/package
+LOAD_ERROR /tmp/aud/npm/_quintinshaw_pi-dynamic-workflows/package/extensions/workflow.ts Failed to load extension: /tmp/aud/npm/_quintinshaw_pi-dynamic-workflows/package/dist/task-panel.js imports "@earendil-works/pi-tui", which omp no longer provides: its component API was replaced by the reactive @oh-my-pi/pi-tui. Return pi-tui nodes (JSX from "@oh-my-pi/pi-tui") or a { render(width):
+EXT_LOADED 1
+TOOLS 11 SCHEMA_CHARS 18265
+BASE_SP_CHARS 16109
+BAS_SP_CHARS 16109 DELTA 0 TYPE none
+=== _bopstack_pi-codegraph/package
+EXT_LOADED 2
+TOOLS 11 SCHEMA_CHARS 18276
+EXT_TOOLS /tmp/aud/npm/_bopstack_pi-codegraph/package/src/index.ts codegraph 240
+BASE_SP_CHARS 15454
+BAS_SP_CHARS 17666 DELTA 2212 TYPE array
+BAS_TAIL " help lists supported actions, unsupported boundaries, and examples.\nDo not use `codegraph` for setup/admin work such as installing MCP config for other agents, toggling telemetry, checking upgrades, package upgrades, daemon management, or destructive removal."
+=== _vndv_pi-codegraph/package
+EXT_LOADED 1
+TOOLS 11 SCHEMA_CHARS 18265
+BASE_SP_CHARS 15239
+BAS_SP_CHARS 15239 DELTA 0 TYPE none
+=== _vndv_pi-codegraph/package/extensions/codegraph.ts
+EXT_LOADED 2
+TOOLS 11 SCHEMA_CHARS 18409
+EXT_TOOLS /tmp/aud/npm/_vndv_pi-codegraph/package/extensions/codegraph.ts codegraph_search,codegraph_callers,codegraph_callees,codegraph_impact,codegraph_explore,codegraph_node,codegraph_status,codegraph_files 657
+BASE_SP_CHARS 15840
+BAS_SP_CHARS 16581 DELTA 741 TYPE array
+BAS_TAIL "ph_files/codegraph_node before falling back to grep/read; CodeGraph symbol search may miss literal constants or generated names that still exist in source text.\nOnly use grep/read after CodeGraph is insufficient or when the user asks for literal text matching."
+=== _gaodes_pi-graphify/package
+LOAD_ERROR /tmp/aud/npm/_gaodes_pi-graphify/package/src/tools/index.ts Failed to load extension: /tmp/aud/npm/_gaodes_pi-graphify/package/src/tools/graphify-tools.ts imports "@earendil-works/pi-tui", which omp no longer provides: its component API was replaced by the reactive @oh-my-pi/pi-tui. Return pi-tui nodes (JSX from "@oh-my-pi/pi-tui") or a { render(width): stri
+LOAD_ERROR /tmp/aud/npm/_gaodes_pi-graphify/package/src/commands/index.ts Failed to load extension: /tmp/aud/npm/_gaodes_pi-graphify/package/src/commands/index.ts imports "@earendil-works/pi-tui", which omp no longer provides: its component API was replaced by the reactive @oh-my-pi/pi-tui. Return pi-tui nodes (JSX from "@oh-my-pi/pi-tui") or a { render(width): string[] }
+EXT_LOADED 1
+TOOLS 11 SCHEMA_CHARS 18265
+BASE_SP_CHARS 15239
+BAS_SP_CHARS 15239 DELTA 0 TYPE none
+=== graphify-pi/package
+EXT_LOADED 1
+TOOLS 11 SCHEMA_CHARS 18265
+BASE_SP_CHARS 15734
+BAS_SP_CHARS 15734 DELTA 0 TYPE none
+=== graphify-pi/package/extensions/graphify.ts
+EXT_LOADED 2
+TOOLS 11 SCHEMA_CHARS 18265
+BASE_SP_CHARS 15239
+BAS_SP_CHARS 15239 DELTA 0 TYPE none
+=== _patimweb_pi-mindplace/package
+EXT_LOADED 2
+TOOLS 11 SCHEMA_CHARS 18318
+EXT_TOOLS /tmp/aud/npm/_patimweb_pi-mindplace/package/index.ts mindplace_build,mindplace_query,mindplace_explain 679
+BASE_SP_CHARS 15857
+BAS_SP_CHARS 16548 DELTA 691 TYPE array
+BAS_TAIL "tokens on every subsequent question.\n3. Do NOT read source files before the graph is built. The graph answers\n   structural questions at a fraction of the token cost.\n\nOnce the graph is built, use `mindplace_query` / `mindplace_explain` before\nraw file reads.\n"

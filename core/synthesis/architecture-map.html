@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>TurboGoost architecture map v1.1</title>
+  
+<meta name="viewport" content="width=device-width,initial-scale=1"><style>body{font:15px/1.5 system-ui,sans-serif;max-width:900px;margin:auto;padding:14px;background:#fafafa;color:#1a1a1a}table{border-collapse:collapse;width:100%;margin:8px 0;display:block;overflow-x:auto}td,th{border:1px solid #ccc;padding:4px 8px;vertical-align:top;font-size:13px}th{background:#eee}pre{background:#fff;border:1px solid #ccc;padding:8px;overflow-x:auto;font-size:12px}blockquote{border-left:4px solid #b3261e;background:#fff4f3;margin:10px 0;padding:4px 12px}code{background:#eee;padding:0 3px}h1{font-size:24px}h2{border-bottom:2px solid #ccc}</style></head>
+<body>
+<header id="title-block-header">
+<h1 class="title">TurboGoost architecture map v1.1</h1>
+</header>
+<h1 id="turbogoost-architecture-map-theoretical-living">TurboGoost
+architecture map (theoretical, living)</h1>
+<p><strong>Version:</strong> v1.1, 2026-12-13 (body rewritten; the
+previous body is archived at
+<code>backstock/history/superseded-drafts-2026-12-11/architecture-map-v0.10-body-2026-12-12.md</code>).
+<strong>Phone version:</strong> <a
+href="architecture-map-at-a-glance.md">architecture-map-at-a-glance.md</a>
+/ <a href="architecture-map-at-a-glance.html">html</a>.
+<strong>Visual:</strong> <a
+href="architecture-map.html">architecture-map.html</a>. <strong>What
+this is:</strong> a map of where concepts sit and how they relate. It is
+not a design, selects no technology and decides nothing. Nothing here
+promotes a hypothesis or a proposal.</p>
+<blockquote>
+<p><strong>Under revision [R]:</strong> orchestration (layer L5). Jon,
+2026-12-12: "code as orchestration, and it needs to be dynamic af"
+(principles §1). The proposed frame is a fixed fence and a dynamic route
+(<code>../proposals/dynamic-code-orchestration-2026-12-12.md</code>);
+questions D-110 to D-113 are unanswered.</p>
+</blockquote>
+<h2 id="labels">Labels</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Tag</th>
+<th>Meaning</th>
+<th>Source of truth</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>[A]</strong> Agreed</td>
+<td>Confirmed by Jon</td>
+<td><code>../agreements/principles-and-decisions.md</code> (section
+given); index: <code>../agreements/agreements-at-a-glance.md</code></td>
+</tr>
+<tr class="even">
+<td><strong>[P]</strong> Proposal</td>
+<td>Recommended, not approved</td>
+<td><code>../proposals/</code> and
+<code>../open-questions/decisions-for-jon.md</code> (D-id)</td>
+</tr>
+<tr class="odd">
+<td><strong>[H]</strong> Hypothesis</td>
+<td>Unvalidated mechanism</td>
+<td><code>../hypotheses/architectural-hypotheses.md</code> (H01 to
+H16)</td>
+</tr>
+<tr class="even">
+<td><strong>[O]</strong> Open</td>
+<td>No answer yet</td>
+<td><code>../open-questions/open-questions.md</code>,
+<code>gap-list-2026-12-11.md</code></td>
+</tr>
+<tr class="odd">
+<td><strong>[R]</strong> Under revision</td>
+<td>Being reviewed</td>
+<td>named in the notice above</td>
+</tr>
+<tr class="even">
+<td><strong>[E]</strong> External evidence</td>
+<td>Research</td>
+<td><code>../../backstock/research/</code></td>
+</tr>
+<tr class="odd">
+<td><strong>[I]</strong> Inference</td>
+<td>Reasoning, not a finding</td>
+<td>marked where used</td>
+</tr>
+</tbody>
+</table>
+<p>Hard rule: a proposal stays a proposal until Jon approves it
+<strong>[A §9 and later]</strong>. Jon's words are quoted only in the
+principles file.</p>
+<h2 id="1-north-star-and-drivers">1. North star and drivers</h2>
+<ul>
+<li>North star <strong>[A §7]</strong>: the agent works on the problem;
+the harness manages what the agent needs to know.</li>
+<li>Leading measure <strong>[A §11]</strong>: the smallest context any
+model sees at once (M1 floor, M2 peak, M3 mean; M4 total is
+secondary).</li>
+<li>Who decides depends on who owns the domain <strong>[A §11]</strong>;
+the Intent Contract is Jon's, the Engineering Plan is the agents'
+<strong>[A §5]</strong>.</li>
+<li>Second principle <strong>[A §13 D-01]</strong>: semantic
+organization. Jon, 2026-12-11/12: naming, grouping and hierarchy are
+"EVERYTHING"; only what most agents should not see is kept apart from
+the codebase <strong>[A §13]</strong>.</li>
+<li>"Simple and fast is best" <strong>[A §13 D-99]</strong>: where two
+designs meet the same agreed guarantee, prefer the simpler and
+faster.</li>
+<li>omp.sh is a working assumption, not a commitment <strong>[A
+§11]</strong>. Jon: "omp.sh is based on pi so we can use pi
+extensions/plugins and make our own" <strong>[A §11]</strong>; route
+work goes on omp’s eval first, a Pi package only if eval cannot carry it
+<strong>[A §13 D-131]</strong>. What omp has and lacks:
+<code>../../backstock/research/omp-capability-inventory/</code>
+<strong>[E]</strong>. Outside providers are allowed, telemetry off where
+possible <strong>[A §13 D-117]</strong>. The "smallest complete change"
+rule is advisory <strong>[A §13 D-132]</strong>. Concord is not the base
+("not a good enough base", principles §1); its elements remain sources
+<strong>[A §12]</strong>.</li>
+</ul>
+<h2 id="2-layers">2. Layers</h2>
+<pre><code> L1 GOVERNANCE        three decision domains; five independent dimensions            [A]
+ L2 CONTRACT / PLAN   Intent Contract (Jon) | Engineering Plan (agents)              [A]
+ L3 INFORMATION       records with authority, durability, enforcement, scope;
+                      home in or beside the code, hidden set apart                   [A + P]
+ L4 JIT CONTEXT       small fresh brief per task; code map asked first               [A + P]
+ L5 ORCHESTRATION     fence (fixed code) + route (dynamic code)                      [A + P, R]
+ L6 VERIFICATION      independent acceptance, local gate, promotion, measurement     [A + H]
+ X1 ENFORCEMENT       hooks-only level; local gate; file ownership; host backstop    [A + P]
+ X2 BUDGETS, OBSERVABILITY  limits, stopping, event log, reports                     [A + O]</code></pre>
+<p>Layers are responsibility groups, not services or a count anyone
+agreed <strong>[A §2]</strong>. The assembled components (C1 to C10) and
+records are in <code>architecture-components-and-flows.md</code>
+(v1.0).</p>
+<table>
+<thead>
+<tr class="header">
+<th>Layer</th>
+<th>What is agreed</th>
+<th>What is proposed or open</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>L1</td>
+<td>Three domains; authority, durability, enforcement, scope and change
+control independent <strong>[A §2]</strong>; approvals P1 to P10
+<strong>[A §9]</strong>; only Jon starts work <strong>[A
+D-72]</strong></td>
+<td>Ownership resolution details (D-02); decision ladder and model slots
+<strong>[P]</strong></td>
+</tr>
+<tr class="even">
+<td>L2</td>
+<td>Contract/plan split <strong>[A §5]</strong>; extensive up-front
+elicitation, grill-me format, no question limit <strong>[A §11,
+§12]</strong>; builders see clause and confirmed examples, never tests
+<strong>[A D-86]</strong></td>
+<td>Elicitation catalogue, sufficiency, gap finder (vector analysis is
+an inclination, not a decision) <strong>[P]</strong>; whether the
+Contract lives in the repository (D-102)</td>
+</tr>
+<tr class="odd">
+<td>L3</td>
+<td>Separate logical stores before physical <strong>[A §6]</strong>;
+semantic plus durability-tier organization <strong>[A]</strong></td>
+<td>Default home beside the code; naming conventions N1 to N12; minimum
+record schema; area = folder <strong>[P, D-101 to D-105]</strong>; graph
+retrieval <strong>[H12, H14]</strong></td>
+</tr>
+<tr class="even">
+<td>L4</td>
+<td>Mandatory-by-scope delivery by deterministic lookup, retrieval on
+demand, fresh contexts <strong>[A]</strong></td>
+<td>Code map (derived, rebuilt after each merge, pointers under a size
+cap, queried by the harness first); lean: a thin core of our own,
+graphify as a pluggable resolver; on omp the language server already
+supplies exact answers (lean P2,
+<code>../proposals/code-map-on-omp-2026-12-12.md</code>); no technology
+selected <strong>[P, D-106 to D-109]</strong></td>
+</tr>
+<tr class="odd">
+<td>L5</td>
+<td>Direction: code as orchestration, self-evolving within limits
+<strong>[A §1]</strong>; dynamic <strong>[A §1]</strong>; no universal
+sequence <strong>[A §1, §3]</strong>; serialized test-gated merge queue
+run by plain code <strong>[A §10]</strong></td>
+<td>Fence and route; options O1 to O6, default a single agent loop; five
+fixed step sequences to loosen; two Concord elements to cut or reshape
+<strong>[P, R, D-110 to D-113]</strong></td>
+</tr>
+<tr class="even">
+<td>L6</td>
+<td>Independent verification <strong>[A §9]</strong>; promotion stages
+<strong>[A §9 P8]</strong>; gate and hidden tests as a scripted CI step
+on Jon's machine before a local merge <strong>[A D-97]</strong></td>
+<td>Gate account mechanism <strong>[P]</strong>; measurement and pilot
+parked <strong>[A D-18: no pilot yet]</strong>; verifier independence
+<strong>[H]</strong></td>
+</tr>
+<tr class="odd">
+<td>X1</td>
+<td>Hooks-only on Jon's machine <strong>[A D-14]</strong>; host branch
+protection enforced <strong>[A D-75]</strong>; enforcement outside the
+model <strong>[A §9 P10]</strong></td>
+<td>One <code>gate</code> OS account owning gate, hidden tests, clean
+clone, log, canonical main <strong>[P]</strong>; what cannot be
+protected on his own account is his risk acceptance (D-100)</td>
+</tr>
+<tr class="even">
+<td>X2</td>
+<td>Instrumentation over narration <strong>[A §3]</strong></td>
+<td>Budget tiers, stopping, report format <strong>[O]</strong>; recovery
+and ninth outcome <code>interrupted</code> <strong>[P]</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 id="3-primary-flow-intent-to-promotion-acts-not-a-sequence-r">3.
+Primary flow: intent to promotion (acts, not a sequence)
+<strong>[R]</strong></h2>
+<p>Acts a work item may involve: Intent (ownership pass, up-front
+elicitation) → investigate → architect an increment → admit (working
+set, decision classification, ownership lookup) → build context (brief
+plus mandatory set) → execute → verify → local gate and merge → promote
+→ report. Loops: verifier to architect; gate rejection to a fresh
+context; next increment. Any act: a reserved decision parks (independent
+work continues); an amendment proposal goes to Jon. <strong>Proposed
+[P]:</strong> this is the <em>fence</em>: preconditions on each act. The
+<em>route</em> (which acts, in what order, with which agents) is chosen
+per task as dynamic code; the default is one agent loop. Promotion
+boundary (current focus): task-local proposal → validated candidate →
+owner-accepted durable, with supersede for rollback and
+findings-not-code <strong>[A §9 P5, P8]</strong>.</p>
+<h2 id="4-where-the-fourteen-concerns-land">4. Where the fourteen
+concerns land</h2>
+<p>Concerns are design questions, not fourteen services <strong>[A
+§8]</strong>. | # | Concern | Layer | Status | |---|---|---|---| | 01 |
+Recursive decomposition | L5 | <strong>[R]</strong>; bounded depth and
+stopping <strong>[O]</strong>; H03 | | 02 | Context isolation | L4 |
+<strong>[A]</strong> principle; H06, H07 | | 03 | Adaptive orchestration
+| L5 | <strong>[A]</strong> direction; <strong>[R]</strong> dynamic
+route <strong>[P]</strong> | | 04 | Dynamic delegation | L5 |
+<strong>[H]</strong> H03; within authority <strong>[O]</strong> | | 05 |
+Evidence-driven replanning | L2, L5 | <strong>[A]</strong> shape;
+invalidation by stamp <strong>[P]</strong> | | 06 | Harness-model
+interaction | L4, L5 | <strong>[H]</strong> H07; omp.sh working
+assumption <strong>[A]</strong> | | 07 | Verification and escalation |
+L6 | <strong>[A]</strong> independent verification; <strong>[H]</strong>
+H09 | | 08 | Intent preservation | L2 | <strong>[A]</strong> split;
+enforcement by gate and protected paths <strong>[P]</strong> | | 09 |
+Result synthesis | L6 | <strong>[P]</strong> one return record; thin | |
+10 | Durable state and memory | L3 | <strong>[A]</strong> lifecycle;
+home beside the code <strong>[P]</strong> | | 11 | Concurrency | L5 |
+<strong>[A]</strong> serialized queue and isolation;
+<strong>[H]</strong> H11 | | 12 | Budgets and stopping | X2 |
+<strong>[O]</strong> | | 13 | Observability | X2 | <strong>[A]</strong>
+instrumentation; measures parked (no pilot) | | 14 | Security and trust
+| X1 | <strong>[A]</strong> hooks-only level; threat model
+<strong>[P]</strong> |</p>
+<h2 id="5-dependencies-what-must-be-settled-before-what">5. Dependencies
+(what must be settled before what)</h2>
+<ul>
+<li>Mandatory-set computation needs the minimum schema and scope
+semantics; with area = folder <strong>[P]</strong> the schema
+shrinks.</li>
+<li>Promotion depends on authority (who accepts) and status fields.</li>
+<li>Orchestration may evolve only inside the fence; it must not
+authorize its own protected edits <strong>[H02]</strong>. Under the
+proposed frame the fence is fixed code the agent cannot edit.</li>
+<li>Graph and code-map retrieval depend on the naming conventions and
+records that exist; conventions first.</li>
+<li>Sufficient agreement before production (Q09) is a property of the L2
+to L5 handoff; elicitation comes first.</li>
+<li>The local gate's guarantees depend on file ownership on Jon's
+machine (D-99 closed as agent-owned engineering) and his risk acceptance
+(D-100).</li>
+</ul>
+<h2 id="6-missing-unvalidated-and-decided-not-to-run">6. Missing,
+unvalidated and decided-not-to-run</h2>
+<ul>
+<li><strong>Not run, by Jon's choice [A D-18 "No pilot yet"]:</strong>
+all experiments E1 to E15, the semantic-organization pilot, model-free
+code-map measurements (needs D-109), and any measurement of naming
+conventions.</li>
+<li><strong>Evidence limits [E]:</strong> verifier independence by fresh
+context versus different model is a hypothesis; rule-count decay is
+model-dependent; no independent controlled study shows a code-graph tool
+lowers cost of correct context; dynamic-orchestration evidence is
+indirect and not professional software work.</li>
+<li><strong>Still open:</strong> authority-aware conflict resolution
+(recency must not beat authority); invalidation mechanism details;
+poisoning defence; measurable "semantic nearness" (H12, H14); format of
+the end-of-work report; retention windows.</li>
+<li><strong>Decisions waiting on Jon:</strong>
+<code>../open-questions/decisions-for-jon.md</code> (99 open: 60 his, 39
+engineering the agents decide; 10 parked; 9 moot or replaced). Sorting
+in <code>completion-tracker.md</code> section 12.</li>
+</ul>
+<h2 id="6a-base-harness-ompsh-kept-apart-from-the-design-e-p">6a. Base
+harness (omp.sh), kept apart from the design <strong>[E,
+P]</strong></h2>
+<p>The needs inventory (<code>needs-inventory.md</code>, 192 needs,
+checklist B1 to B16) is the yardstick <strong>[P, D-128]</strong>.
+Against it omp states eleven of sixteen, three partly (a brief-only
+child, an operator lock, memory routing) and one not at all (a stable
+API); its hooks see arguments, not shell effects; defaults lean open;
+Windows is supported; the Pi package audit found stacking packages adds
+about 60% to omp’s starting load. Answered 2026-12-14: D-115 (&ldquo;Assume linux and no&rdquo;). Open: D-129 (who writes
+the system prompt; Jon: "keep the size small as possible"), D-130 (where
+TurboGoost’s configuration lives).</p>
+<h2 id="7-proposals-folded-in-none-approved">7. Proposals folded in
+(none approved)</h2>
+<p>Minimum record schema; piece contracts; model slots and decision
+ladder; semantic organization and pilot; grill-me flow; brownfield
+bring-up; threat model; crash recovery; second-pass walkthrough merges
+and cuts; hooks-only analysis and gate account; simplicity lens (plan
+Part 4a); structure as information; naming, placement and code map; code
+map build, wrap or adopt; dynamic code orchestration; needs inventory;
+omp capability inventory; code map on omp; Pi package audit. Index:
+<code>../proposals/README.md</code>.</p>
+<h2 id="8-relationship-to-other-material">8. Relationship to other
+material</h2>
+<p><code>principles-and-decisions.md</code> (agreed) →
+<code>agreements-at-a-glance.md</code> (derived index) →
+<code>decisions-for-jon.md</code> →
+<code>turbogoost-architecture-plan.md</code> (the converging plan) →
+<code>completion-tracker.md</code> →
+<code>architecture-components-and-flows.md</code> (components, records,
+lifecycle) → <code>full-picture.md</code> → this map. External research
+is in <code>backstock/research/</code>, kept apart from our notes.</p>
+<h2 id="9-update-protocol">9. Update protocol</h2>
+<ul>
+<li>Add a finding under its layer with its tag and file; change a tag
+only when Jon approves <strong>[H]/[P] to [A]</strong> in the principles
+file.</li>
+<li>Keep tags in step with <code>open-questions.md</code>; mark, never
+delete, a disappeared id.</li>
+<li>Bump the version and add one line below. Regenerate the glance
+version.</li>
+</ul>
+<p><strong>Change log</strong></p>
+<ul>
+<li>v1.1 2026-12-13: omp facts and Jon’s answers on egress, advisory
+lean rule, eval first and prompt size added (sections 1, 6a, 7); counts
+updated.</li>
+<li>v1.0 2026-12-12: body rewritten for everything agreed through
+2026-12-12 (card answers D-01, D-14, D-18, D-32/D-86, D-72, D-75; typed
+D-97 and D-99; "Simple and fast is best"; naming, grouping and
+hierarchy; Concord "not a good enough base"; dynamic orchestration) and
+proposals through R-P. L5 under revision. Older change-log lines (v0.1
+to v0.10) are in the archived body.</li>
+</ul>
+</body>
+</html>

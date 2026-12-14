@@ -1,0 +1,2089 @@
+[
+  {
+    "matched_text": "citeturn695975search0turn695975search6turn695975search3turn695975search5",
+    "prefix": null,
+    "start_idx": 979,
+    "end_idx": 1057,
+    "safe_urls": [
+      "https://github.com/microsoft/agent-framework?WT.mc_id=M365-MVP-5003693",
+      "https://github.com/microsoft/agent-framework?WT.mc_id=M365-MVP-5003693&utm_source=chatgpt.com",
+      "https://github.com/microsoft/autogen",
+      "https://github.com/microsoft/autogen?utm_source=chatgpt.com",
+      "https://github.com/orgs/anthropics/repositories",
+      "https://github.com/orgs/anthropics/repositories?utm_source=chatgpt.com",
+      "https://github.com/orgs/openai/repositories",
+      "https://github.com/orgs/openai/repositories?utm_source=chatgpt.com"
+    ],
+    "refs": [],
+    "alt": "([GitHub](https://github.com/orgs/openai/repositories?utm_source=chatgpt.com))",
+    "prompt_text": null,
+    "type": "grouped_webpages",
+    "items": [
+      {
+        "title": "openai repositories · GitHub",
+        "url": "https://github.com/orgs/openai/repositories?utm_source=chatgpt.com",
+        "attribution": "GitHub",
+        "pub_date": null,
+        "snippet": "openai/codex’s past year of commit activity ... •22k 22k forks in openai/codex•138k 138k stars in openai/codex•30k 30k issues in openai/codex•158 158 pull requests in openai/codex•Updated Dec 8, 2026 Dec 8, 2026 ... security cicd github-actions supply-chain-security",
+        "attribution_segments": null,
+        "supporting_websites": [
+          {
+            "title": "anthropics repositories · GitHub",
+            "url": "https://github.com/orgs/anthropics/repositories?utm_source=chatgpt.com",
+            "pub_date": null,
+            "snippet": "anthropics/claude-code’s past year of commit activity ... This repo is a mirror of the contents of base-action in https://github.com/anthropics/claude-code-action.",
+            "result_type": "web",
+            "source_name": "GitHub",
+            "attribution": "GitHub"
+          },
+          {
+            "title": "GitHub - microsoft/autogen: A programming framework for agentic AI · GitHub",
+            "url": "https://github.com/microsoft/autogen?utm_source=chatgpt.com",
+            "pub_date": null,
+            "snippet": "  * Star 62k (62k)You must be signed in to star a repository ... microsoft.github.io/autogen/",
+            "result_type": "web",
+            "source_name": "GitHub",
+            "attribution": "GitHub"
+          },
+          {
+            "title": "GitHub - microsoft/agent-framework: A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Python and .NET. · GitHub",
+            "url": "https://github.com/microsoft/agent-framework?WT.mc_id=M365-MVP-5003693&utm_source=chatgpt.com",
+            "pub_date": null,
+            "snippet": "  2. agent-framework\n\n\nImage: microsoft ...   * Star 201 (201)You must be signed in to star a repository ... ### Stars ... Name  | Name  | Last commit message  | Last commit date ... .github  | .github  |    |",
+            "result_type": "web",
+            "source_name": "GitHub",
+            "attribution": "GitHub"
+          }
+        ],
+        "result_type": "web",
+        "source_name": "GitHub",
+        "refs": [
+          {
+            "turn_index": 9,
+            "ref_type": "search",
+            "ref_index": 0
+          },
+          {
+            "turn_index": 9,
+            "ref_type": "search",
+            "ref_index": 6
+          },
+          {
+            "turn_index": 9,
+            "ref_type": "search",
+            "ref_index": 3
+          },
+          {
+            "turn_index": 9,
+            "ref_type": "search",
+            "ref_index": 5
+          }
+        ],
+        "hue": null,
+        "attributions": null
+      }
+    ],
+    "fallback_items": null,
+    "status": "done",
+    "error": null,
+    "style": null
+  },
+  {
+    "matched_text": "citeturn315324search0",
+    "prefix": null,
+    "start_idx": 1763,
+    "end_idx": 1787,
+    "safe_urls": [
+      "https://openai.com/index/harness-engineering/?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text",
+      "https://openai.com/index/harness-engineering/?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text&utm_source=chatgpt.com"
+    ],
+    "refs": [],
+    "alt": "([OpenAI](https://openai.com/index/harness-engineering/?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text&utm_source=chatgpt.com))",
+    "prompt_text": null,
+    "type": "grouped_webpages",
+    "items": [
+      {
+        "title": "Harness engineering: leveraging Codex in an agent-first world | OpenAI",
+        "url": "https://openai.com/index/harness-engineering/?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text&utm_source=chatgpt.com",
+        "attribution": "OpenAI",
+        "pub_date": 1770768000.0,
+        "snippet": "February 11, 2026 ... # Harness engineering: leveraging Codex in an agent-first world ... There was no pre-existing human-written code to anchor the system. ... The lack of hands-on human coding introduced a different kind of engineering work, focused on systems, scaffolding, and leverage. ... In practice, this meant working depth-first: breaking down larger goals into smaller building blocks (design, code, review, test, etc), prompting the agent to construct those blocks, and using them to unlock more complex tasks. ... These principles are opinionated, mechanical rules that keep the codebase legible and consistent for future agent runs.",
+        "attribution_segments": null,
+        "supporting_websites": [],
+        "result_type": "web",
+        "source_name": "OpenAI",
+        "refs": [
+          {
+            "turn_index": 5,
+            "ref_type": "search",
+            "ref_index": 0
+          }
+        ],
+        "hue": null,
+        "attributions": null
+      }
+    ],
+    "fallback_items": null,
+    "status": "done",
+    "error": null,
+    "style": null
+  },
+  {
+    "matched_text": "citeturn315324search1turn315324search2",
+    "prefix": null,
+    "start_idx": 2115,
+    "end_idx": 2157,
+    "safe_urls": [
+      "https://developers.openai.com/blog/codex-as-a-platform",
+      "https://developers.openai.com/blog/codex-as-a-platform?utm_source=chatgpt.com",
+      "https://openai.com/index/open-source-codex-orchestration-symphony/?video=1186371009",
+      "https://openai.com/index/open-source-codex-orchestration-symphony/?video=1186371009&utm_source=chatgpt.com"
+    ],
+    "refs": [],
+    "alt": "([OpenAI](https://openai.com/index/open-source-codex-orchestration-symphony/?video=1186371009&utm_source=chatgpt.com))",
+    "prompt_text": null,
+    "type": "grouped_webpages",
+    "items": [
+      {
+        "title": "An open-source spec for Codex orchestration: Symphony. | OpenAI",
+        "url": "https://openai.com/index/open-source-codex-orchestration-symphony/?video=1186371009&utm_source=chatgpt.com",
+        "attribution": "OpenAI",
+        "pub_date": 1777248000.0,
+        "snippet": "April 27, 2026 ... Six months ago, while working on an internal productivity tool, our team made a controversial (at the time) decision: we’d build our repo with no human-written code. ... We built an agent-friendly repository, invested heavily in automated tests and guardrails, and treated Codex as a full-fledged teammate. We documented that journey in our previous blog post on harness engineering⁠. ... Symphony⁠(opens in a new window) is an agent orchestrator that turns a project-management board like Linear into a control plane for coding agents.",
+        "attribution_segments": null,
+        "supporting_websites": [
+          {
+            "title": "Codex as a platform: build on the open agent harness | OpenAI Developers",
+            "url": "https://developers.openai.com/blog/codex-as-a-platform?utm_source=chatgpt.com",
+            "pub_date": 1787097600.0,
+            "snippet": "Aug 19, 2026 Codex ... Instead of asking every team to move its work into a general-purpose coding assistant, you can bring the agent into software designed around the actual job: an engineering workflow, an operations dashboard, a security investigation, a customer-support console, or an internal application built for one specialized team. ... Harness design can materially change results: on ARC-AGI-3, retained reasoning and context compaction raised GPT-5.6 Sol’s score from 13.3% to 38.3% while reducing output tokens sixfold. ...   * For application code that needs to start, resume, or stream Codex tasks, the official Codex SDK provides a direct programmatic interface. ... It places an agent beside a fictional shipment dashboard, connects it to application-owned MCP tools, and requires human approval before a shipment is rebooked. ... The user does not start by writing a prompt from scratch.",
+            "result_type": "web",
+            "source_name": "OpenAI Developers",
+            "attribution": "OpenAI Developers"
+          }
+        ],
+        "result_type": "web",
+        "source_name": "OpenAI",
+        "refs": [
+          {
+            "turn_index": 5,
+            "ref_type": "search",
+            "ref_index": 1
+          },
+          {
+            "turn_index": 5,
+            "ref_type": "search",
+            "ref_index": 2
+          }
+        ],
+        "hue": null,
+        "attributions": null
+      }
+    ],
+    "fallback_items": null,
+    "status": "done",
+    "error": null,
+    "style": null
+  },
+  {
+    "matched_text": "citeturn315324search4turn315324search5turn490997search2",
+    "prefix": null,
+    "start_idx": 2482,
+    "end_idx": 2542,
+    "safe_urls": [
+      "https://www.anthropic.com/news/enabling-claude-code-to-work-more-autonomously",
+      "https://www.anthropic.com/news/enabling-claude-code-to-work-more-autonomously?utm_source=chatgpt.com",
+      "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+      "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents?utm_source=chatgpt.com",
+      "https://www.anthropic.com/research/multi-agent-research-system?trk=article-ssr-frontend-pulse_little-text-block",
+      "https://www.anthropic.com/research/multi-agent-research-system?trk=article-ssr-frontend-pulse_little-text-block&utm_source=chatgpt.com"
+    ],
+    "refs": [],
+    "alt": "([Anthropic](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents?utm_source=chatgpt.com))",
+    "prompt_text": null,
+    "type": "grouped_webpages",
+    "items": [
+      {
+        "title": "Effective context engineering for AI agents \\ Anthropic",
+        "url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents?utm_source=chatgpt.com",
+        "attribution": "Anthropic",
+        "pub_date": 1759104000.0,
+        "snippet": "Anthropic’s agentic coding solution Claude Code uses this approach to perform complex data analysis over large databases. ... ### Context engineering for long-horizon tasks ... But it's likely that for the foreseeable future, context windows of all sizes will be subject to context pollution and information relevance concerns—at least for situations where the strongest agent performance is desired. ... Rather than one agent attempting to maintain state across an entire project, specialized sub-agents can handle focused tasks with clean context windows. ...   * Multi-agent architectures handle complex research and analysis where parallel exploration pays dividends.",
+        "attribution_segments": null,
+        "supporting_websites": [
+          {
+            "title": "How we built our multi-agent research system \\ Anthropic",
+            "url": "https://www.anthropic.com/research/multi-agent-research-system?trk=article-ssr-frontend-pulse_little-text-block&utm_source=chatgpt.com",
+            "pub_date": 1749772800.0,
+            "snippet": "This unpredictability makes AI agents particularly well-suited for research tasks. ... Subagents facilitate compression by operating in parallel with their own context windows, exploring different aspects of the question simultaneously before condensing the most important tokens for the lead research agent. ... Multi-agent research systems can operate reliably at scale with careful engineering, comprehensive testing, detail-oriented prompt and tool design, robust operational practices, and tight collaboration between research, product, and engineering teams who have a strong understanding of current agent capabilities. ... The top use case categories are developing software systems across specialized domains (10%), develop and optimize professional and technical content (8%), develop business growth and revenue generation strategies (8%), assist with academic research and educational material development (7%), and research and verify information about people, places, or organizations (5%).",
+            "result_type": "web",
+            "attribution": "Anthropic"
+          },
+          {
+            "title": "Enabling Claude Code to work more autonomously \\ Anthropic",
+            "url": "https://www.anthropic.com/news/enabling-claude-code-to-work-more-autonomously?utm_source=chatgpt.com",
+            "pub_date": 1759104000.0,
+            "snippet": "For teams who want to create custom agentic experiences, the Claude Agent SDK (formerly the Claude Code SDK) gives access to the same core tools, context management systems, and permissions frameworks that power Claude Code. We’ve also released SDK support for subagents and hooks, making it more customizable for building agents for your specific workflows. ...   * Subagents delegate specialized tasks—like spinning up a backend API while the main agent builds the frontend—allowing parallel development workflows",
+            "result_type": "web",
+            "attribution": "Anthropic"
+          }
+        ],
+        "result_type": "web",
+        "refs": [
+          {
+            "turn_index": 5,
+            "ref_type": "search",
+            "ref_index": 4
+          },
+          {
+            "turn_index": 5,
+            "ref_type": "search",
+            "ref_index": 5
+          },
+          {
+            "turn_index": 1,
+            "ref_type": "search",
+            "ref_index": 2
+          }
+        ],
+        "hue": null,
+        "attributions": null
+      }
+    ],
+    "fallback_items": null,
+    "status": "done",
+    "error": null,
+    "style": null
+  },
+  {
+    "matched_text": "citeturn506422academia1",
+    "prefix": null,
+    "start_idx": 3227,
+    "end_idx": 3253,
+    "safe_urls": [
+      "https://arxiv.org/abs/2402.16823",
+      "https://arxiv.org/abs/2402.16823?utm_source=chatgpt.com"
+    ],
+    "refs": [],
+    "alt": "([arXiv](https://arxiv.org/abs/2402.16823?utm_source=chatgpt.com))",
+    "prompt_text": null,
+    "type": "grouped_webpages",
+    "items": [
+      {
+        "title": "Language Agents as Optimizable Graphs",
+        "url": "https://arxiv.org/abs/2402.16823?utm_source=chatgpt.com",
+        "attribution": "arXiv",
+        "pub_date": 1708973307.0,
+        "snippet": "Graphs can be recursively combined into larger composite graphs representing hierarchies of inter-agent collaboration (where edges connect operations of different agents). Our novel automatic graph optimizers (1) refine node-level LLM prompts (node optimization) and (2) improve agent orchestration by changing graph connectivity (edge optimization). ... The code can be found at https://github.com/metauto-ai/gptswarm.",
+        "attribution_segments": null,
+        "supporting_websites": [],
+        "result_type": "arxiv",
+        "refs": [
+          {
+            "turn_index": 12,
+            "ref_type": "academia",
+            "ref_index": 1
+          }
+        ],
+        "hue": null,
+        "attributions": null
+      }
+    ],
+    "fallback_items": null,
+    "status": "done",
+    "error": null,
+    "style": null
+  },
+  {
+    "matched_text": "citeturn506422academia0",
+    "prefix": null,
+    "start_idx": 3587,
+    "end_idx": 3613,
+    "safe_urls": [
+      "https://arxiv.org/abs/2505.19591",
+      "https://arxiv.org/abs/2505.19591?utm_source=chatgpt.com"
+    ],
+    "refs": [],
+    "alt": "([arXiv](https://arxiv.org/abs/2505.19591?utm_source=chatgpt.com))",
+    "prompt_text": null,
+    "type": "grouped_webpages",
+    "items": [
+      {
+        "title": "Multi-Agent Collaboration via Evolving Orchestration",
+        "url": "https://arxiv.org/abs/2505.19591?utm_source=chatgpt.com",
+        "attribution": "arXiv",
+        "pub_date": 1748242937.0,
+        "snippet": "Title: Multi-Agent Collaboration via Evolving Orchestration ... Date: Mon May 26 07:02:17 2025 ... While recent research explores multi-agent collaboration among LLMs, most approaches rely on static organizational structures that struggle to adapt as task complexity and agent numbers grow, resulting in coordination overhead and inefficiencies.",
+        "attribution_segments": null,
+        "supporting_websites": [],
+        "result_type": "arxiv",
+        "refs": [
+          {
+            "turn_index": 12,
+            "ref_type": "academia",
+            "ref_index": 0
+          }
+        ],
+        "hue": null,
+        "attributions": null
+      }
+    ],
+    "fallback_items": null,
+    "status": "done",
+    "error": null,
+    "style": null
+  },
+  {
+    "matched_text": "citeturn315324search6turn315324search7",
+    "prefix": null,
+    "start_idx": 4052,
+    "end_idx": 4094,
+    "safe_urls": [
+      "https://learn.microsoft.com/en-us/agent-framework/workflows/orchestrations/magentic",
+      "https://learn.microsoft.com/en-us/agent-framework/workflows/orchestrations/magentic?utm_source=chatgpt.com",
+      "https://www.microsoft.com/en-us/research/articles/magentic-one-a-generalist-multi-agent-system-for-solving-complex-tasks/",
+      "https://www.microsoft.com/en-us/research/articles/magentic-one-a-generalist-multi-agent-system-for-solving-complex-tasks/?utm_source=chatgpt.com"
+    ],
+    "refs": [],
+    "alt": "([Microsoft](https://www.microsoft.com/en-us/research/articles/magentic-one-a-generalist-multi-agent-system-for-solving-complex-tasks/?utm_source=chatgpt.com))",
+    "prompt_text": null,
+    "type": "grouped_webpages",
+    "items": [
+      {
+        "title": "Magentic-One: A Generalist Multi-Agent System for Solving Complex Tasks - Microsoft Research",
+        "url": "https://www.microsoft.com/en-us/research/articles/magentic-one-a-generalist-multi-agent-system-for-solving-complex-tasks/?utm_source=chatgpt.com",
+        "attribution": "Microsoft",
+        "pub_date": 1730678400.0,
+        "snippet": "We are also releasing an open-source implementation of Magentic-One on Microsoft AutoGen, our popular open-source framework for developing multi-agent applications. ... Modern AI agents, capable of perceiving, reasoning, and acting on our behalf, are demonstrating remarkable performance in areas such as software engineering, data analysis, scientific research, and web navigation. ... Built on AutoGen (opens in new tab), our popular open-source multi-agent framework, Magentic-One’s modular, multi-agent design offers numerous advantages over monolithic single-agent systems.",
+        "attribution_segments": null,
+        "supporting_websites": [
+          {
+            "title": "Microsoft Agent Framework Workflows Orchestrations - Magentic | Microsoft Learn",
+            "url": "https://learn.microsoft.com/en-us/agent-framework/workflows/orchestrations/magentic?utm_source=chatgpt.com",
+            "pub_date": 1789948800.0,
+            "snippet": "# Microsoft Agent Framework Workflows Orchestrations - Magentic\n\nMagentic orchestration is designed based on the Magentic-One system invented by AutoGen. It is a flexible, general-purpose multi-agent pattern designed for complex, open-ended tasks that require dynamic collaboration. ... The orchestration is especially well-suited for scenarios where the solution path is not known in advance and might require multiple rounds of reasoning, research, and computation.",
+            "result_type": "web",
+            "source_name": "Docs",
+            "attribution": "Microsoft Learn"
+          }
+        ],
+        "result_type": "web",
+        "source_name": "Microsoft Research",
+        "refs": [
+          {
+            "turn_index": 5,
+            "ref_type": "search",
+            "ref_index": 6
+          },
+          {
+            "turn_index": 5,
+            "ref_type": "search",
+            "ref_index": 7
+          }
+        ],
+        "hue": null,
+        "attributions": null
+      }
+    ],
+    "fallback_items": null,
+    "status": "done",
+    "error": null,
+    "style": null
+  },
+  {
+    "matched_text": "citeturn189994academia6turn455413academia12turn189994academia7turn238591academia2",
+    "prefix": null,
+    "start_idx": 4710,
+    "end_idx": 4797,
+    "safe_urls": [
+      "https://arxiv.org/abs/2603.28052",
+      "https://arxiv.org/abs/2603.28052?utm_source=chatgpt.com",
+      "https://arxiv.org/abs/2606.09498",
+      "https://arxiv.org/abs/2606.09498?utm_source=chatgpt.com",
+      "https://arxiv.org/abs/2611.06254",
+      "https://arxiv.org/abs/2611.06254?utm_source=chatgpt.com",
+      "https://arxiv.org/abs/2611.38998",
+      "https://arxiv.org/abs/2611.38998?utm_source=chatgpt.com"
+    ],
+    "refs": [],
+    "alt": "([arXiv](https://arxiv.org/abs/2603.28052?utm_source=chatgpt.com))",
+    "prompt_text": null,
+    "type": "grouped_webpages",
+    "items": [
+      {
+        "title": "Meta-Harness: End-to-End Optimization of Model Harnesses",
+        "url": "https://arxiv.org/abs/2603.28052?utm_source=chatgpt.com",
+        "attribution": "arXiv",
+        "pub_date": 1774848830.0,
+        "snippet": "Title: Meta-Harness: End-to-End Optimization of Model Harnesses ... Date: Mon Mar 30 05:33:50 2026",
+        "attribution_segments": null,
+        "supporting_websites": [
+          {
+            "title": "Self-Harness: Harnesses That Improve Themselves",
+            "url": "https://arxiv.org/abs/2606.09498?utm_source=chatgpt.com",
+            "pub_date": 1780926623.0,
+            "snippet": "Title: Self-Harness: Harnesses That Improve Themselves",
+            "result_type": "arxiv",
+            "attribution": "arXiv"
+          },
+          {
+            "title": "HarnessFlow: MCTS-Guided Harness Optimization for LLM Agents",
+            "url": "https://arxiv.org/abs/2611.06254?utm_source=chatgpt.com",
+            "pub_date": 1793786715.0,
+            "snippet": "Title: HarnessFlow: MCTS-Guided Harness Optimization for LLM Agents ... Date: Wed Nov  4 10:05:15 2026 ... A coding agent refines selected harnesses using archived code, execution feedback, and a library of reusable harness mechanisms. ... The optimized harnesses achieve an average score of 69.48%, outperforming the initial harnesses and Meta-Harness by 10.89 and 3.95 percentage points, respectively, while incurring lower average per-task execution costs than hand-engineered baselines.",
+            "result_type": "arxiv",
+            "attribution": "arXiv"
+          },
+          {
+            "title": "Multi-Agent Harness Optimization Across Node, Edge, and Graph",
+            "url": "https://arxiv.org/abs/2611.38998?utm_source=chatgpt.com",
+            "pub_date": 1795887346.0,
+            "snippet": "Date: Sat Nov 28 17:35:46 2026 ... Experiments across four benchmarks and four MAS topologies demonstrate that MASH consistently outperforms the evaluated baselines, supporting the effectiveness of harness optimization tailored to multi-agent execution.",
+            "result_type": "arxiv",
+            "attribution": "arXiv"
+          }
+        ],
+        "result_type": "arxiv",
+        "refs": [
+          {
+            "turn_index": 10,
+            "ref_type": "academia",
+            "ref_index": 6
+          },
+          {
+            "turn_index": 11,
+            "ref_type": "academia",
+            "ref_index": 12
+          },
+          {
+            "turn_index": 10,
+            "ref_type": "academia",
+            "ref_index": 7
+          },
+          {
+            "turn_index": 3,
+            "ref_type": "academia",
+            "ref_index": 2
+          }
+        ],
+        "hue": null,
+        "attributions": null
+      }
+    ],
+    "fallback_items": null,
+    "status": "done",
+    "error": null,
+    "style": null
+  },
+  {
+    "matched_text": "citeturn302592academia7turn455413search5",
+    "prefix": null,
+    "start_idx": 5291,
+    "end_idx": 5335,
+    "safe_urls": [
+      "https://arxiv.org/abs/2608.25593",
+      "https://arxiv.org/abs/2608.25593?utm_source=chatgpt.com",
+      "https://github.com/bingreeky/JIT",
+      "https://github.com/bingreeky/JIT?utm_source=chatgpt.com"
+    ],
+    "refs": [],
+    "alt": "([arXiv](https://arxiv.org/abs/2608.25593?utm_source=chatgpt.com))",
+    "prompt_text": null,
+    "type": "grouped_webpages",
+    "items": [
+      {
+        "title": "JIT-Agent: Scaling Harness Intelligence via Just-in-Time Harness Evolution",
+        "url": "https://arxiv.org/abs/2608.25593?utm_source=chatgpt.com",
+        "attribution": "arXiv",
+        "pub_date": 1787738733.0,
+        "snippet": "Equipped with JIT-Agent as a harness helper, DeepSeek-V4-Flash surpasses GPT-5.6 on DeepSearchQA (+9.1) and OdysseyBench (+4.3), while the already strong GLM-5.2 gains up to +20.2 points. ... To our knowledge, JIT-Agent is the first model purpose-built for just-in-time harness generation, establishing harness intelligence as a trainable, transferable, and compounding dimension of agent capability orthogonal to model scaling.",
+        "attribution_segments": null,
+        "supporting_websites": [
+          {
+            "title": "GitHub - bingreeky/JIT: JIT-Agent · GitHub",
+            "url": "https://github.com/bingreeky/JIT?utm_source=chatgpt.com",
+            "pub_date": null,
+            "snippet": "The resulting JIT-Agent-27B lifts a wide range of backbone agents across deep research, daily work, planning, and workspace tasks. ...           title={JIT-Agent: Scaling Harness Intelligence via Just-in-Time Harness Evolution},",
+            "result_type": "web",
+            "source_name": "GitHub",
+            "attribution": "GitHub"
+          }
+        ],
+        "result_type": "arxiv",
+        "refs": [
+          {
+            "turn_index": 2,
+            "ref_type": "academia",
+            "ref_index": 7
+          },
+          {
+            "turn_index": 11,
+            "ref_type": "search",
+            "ref_index": 5
+          }
+        ],
+        "hue": null,
+        "attributions": null
+      }
+    ],
+    "fallback_items": null,
+    "status": "done",
+    "error": null,
+    "style": null
+  },
+  {
+    "matched_text": "citeturn758072academia43",
+    "prefix": null,
+    "start_idx": 5596,
+    "end_idx": 5623,
+    "safe_urls": [
+      "https://arxiv.org/abs/2609.38661",
+      "https://arxiv.org/abs/2609.38661?utm_source=chatgpt.com"
+    ],
+    "refs": [],
+    "alt": "([arXiv](https://arxiv.org/abs/2609.38661?utm_source=chatgpt.com))",
+    "prompt_text": null,
+    "type": "grouped_webpages",
+    "items": [
+      {
+        "title": "EvoSteer: Online Self-Evolving Graph Orchestration via Reference-Anchored Credit Assignment",
+        "url": "https://arxiv.org/abs/2609.38661?utm_source=chatgpt.com",
+        "attribution": "arXiv",
+        "pub_date": 1790725073.0,
+        "snippet": "In recent years, LLM-based multi-agent systems have been widely applied to orchestrate tool-using agents into executable communication graphs. ... To address these challenges, we propose EvoSteer, a new paradigm of Online Self-Evolving Graph Orchestration -- the orchestrator builds a running team and repairs its plausible but failing steps from execution features and a learned value estimate.",
+        "attribution_segments": null,
+        "supporting_websites": [],
+        "result_type": "arxiv",
+        "refs": [
+          {
+            "turn_index": 4,
+            "ref_type": "academia",
+            "ref_index": 43
+          }
+        ],
+        "hue": null,
+        "attributions": null
+      }
+    ],
+    "fallback_items": null,
+    "status": "done",
+    "error": null,
+    "style": null
+  },
+  {
+    "matched_text": "citeturn758072academia44",
+    "prefix": null,
+    "start_idx": 5817,
+    "end_idx": 5844,
+    "safe_urls": [
+      "https://arxiv.org/abs/2610.39193",
+      "https://arxiv.org/abs/2610.39193?utm_source=chatgpt.com"
+    ],
+    "refs": [],
+    "alt": "([arXiv](https://arxiv.org/abs/2610.39193?utm_source=chatgpt.com))",
+    "prompt_text": null,
+    "type": "grouped_webpages",
+    "items": [
+      {
+        "title": "Goal-Aware Dynamic Multi-Agent Collaboration for Long-Horizon Tasks",
+        "url": "https://arxiv.org/abs/2610.39193?utm_source=chatgpt.com",
+        "attribution": "arXiv",
+        "pub_date": 1793240135.0,
+        "snippet": "Date: Thu Oct 29 02:15:35 2026\n\nLLM-based agents are increasingly used to complete complex, long-horizon tasks without human intervention. ... To maintain goal awareness and coordinate collaboration as task needs change, we propose Goal-Aware Dynamic Multi-Agent Collaboration (GAD). It uses a growing execution graph to organize subtasks and their dependencies.",
+        "attribution_segments": null,
+        "supporting_websites": [],
+        "result_type": "arxiv",
+        "refs": [
+          {
+            "turn_index": 4,
+            "ref_type": "academia",
+            "ref_index": 44
+          }
+        ],
+        "hue": null,
+        "attributions": null
+      }
+    ],
+    "fallback_items": null,
+    "status": "done",
+    "error": null,
+    "style": null
+  },
+  {
+    "matched_text": "citeturn302592academia5",
+    "prefix": null,
+    "start_idx": 6187,
+    "end_idx": 6213,
+    "safe_urls": [
+      "https://arxiv.org/abs/2612.03504",
+      "https://arxiv.org/abs/2612.03504?utm_source=chatgpt.com"
+    ],
+    "refs": [],
+    "alt": "([arXiv](https://arxiv.org/abs/2612.03504?utm_source=chatgpt.com))",
+    "prompt_text": null,
+    "type": "grouped_webpages",
+    "items": [
+      {
+        "title": "Code as Orchestration: Self-Evolving Multi-Agent Collaboration through Executable Scripts",
+        "url": "https://arxiv.org/abs/2612.03504?utm_source=chatgpt.com",
+        "attribution": "arXiv",
+        "pub_date": 1796204670.0,
+        "snippet": "Therefore, we introduce COS (Code as Orchestration System), which expresses the coordination of each task as a script that specifies agent invocation, control flow, and information exchange and is executed directly by a runtime, making the orchestration interpretable and easier to revise.",
+        "attribution_segments": null,
+        "supporting_websites": [],
+        "result_type": "arxiv",
+        "refs": [
+          {
+            "turn_index": 2,
+            "ref_type": "academia",
+            "ref_index": 5
+          }
+        ],
+        "hue": null,
+        "attributions": null
+      }
+    ],
+    "fallback_items": null,
+    "status": "done",
+    "error": null,
+    "style": null
+  },
+  {
+    "matched_text": "citeturn302592academia5turn390468search6",
+    "prefix": null,
+    "start_idx": 6525,
+    "end_idx": 6569,
+    "safe_urls": [
+      "https://arxiv.org/abs/2612.03504",
+      "https://arxiv.org/abs/2612.03504?utm_source=chatgpt.com",
+      "https://borowiecki.dev/pdf/2612.03504#page=29",
+      "https://borowiecki.dev/pdf/2612.03504?utm_source=chatgpt.com#page=29"
+    ],
+    "refs": [],
+    "alt": "([arXiv](https://arxiv.org/abs/2612.03504?utm_source=chatgpt.com))",
+    "prompt_text": null,
+    "type": "grouped_webpages",
+    "items": [
+      {
+        "title": "Code as Orchestration: Self-Evolving Multi-Agent Collaboration through Executable Scripts",
+        "url": "https://arxiv.org/abs/2612.03504?utm_source=chatgpt.com",
+        "attribution": "arXiv",
+        "pub_date": 1796204670.0,
+        "snippet": "Therefore, we introduce COS (Code as Orchestration System), which expresses the coordination of each task as a script that specifies agent invocation, control flow, and information exchange and is executed directly by a runtime, making the orchestration interpretable and easier to revise.",
+        "attribution_segments": null,
+        "supporting_websites": [
+          {
+            "title": "Code as Orchestration: Self-Evolving Multi-Agent Collaboration through Executable Scripts",
+            "url": "https://borowiecki.dev/pdf/2612.03504?utm_source=chatgpt.com#page=29",
+            "pub_date": null,
+            "snippet": "| Source code | https://github.com/yiranz624/COS (Apache-2.0) | ... ## B  Agent Prompts and Interfaces\n\nThis section presents the system prompts as defined in the COS source code and explains how the runner assembles role inputs, tool definitions, JSON schemas, and task-level context into the prompts that are actually sent to the model.",
+            "result_type": "web-pdf",
+            "attribution": "Borowiecki"
+          }
+        ],
+        "result_type": "arxiv",
+        "refs": [
+          {
+            "turn_index": 2,
+            "ref_type": "academia",
+            "ref_index": 5
+          },
+          {
+            "turn_index": 8,
+            "ref_type": "search",
+            "ref_index": 6
+          }
+        ],
+        "hue": null,
+        "attributions": null
+      }
+    ],
+    "fallback_items": null,
+    "status": "done",
+    "error": null,
+    "style": null
+  },
+  {
+    "matched_text": "citeturn238591academia1turn877759academia0",
+    "prefix": null,
+    "start_idx": 7511,
+    "end_idx": 7557,
+    "safe_urls": [
+      "https://arxiv.org/abs/2512.23631",
+      "https://arxiv.org/abs/2512.23631?utm_source=chatgpt.com",
+      "https://arxiv.org/abs/2610.17471",
+      "https://arxiv.org/abs/2610.17471?utm_source=chatgpt.com"
+    ],
+    "refs": [],
+    "alt": "([arXiv](https://arxiv.org/abs/2512.23631?utm_source=chatgpt.com))",
+    "prompt_text": null,
+    "type": "grouped_webpages",
+    "items": [
+      {
+        "title": "BOAD: Discovering Hierarchical Software Engineering Agents via Bandit Optimization",
+        "url": "https://arxiv.org/abs/2512.23631?utm_source=chatgpt.com",
+        "attribution": "arXiv",
+        "pub_date": 1767030071.0,
+        "snippet": "Title: BOAD: Discovering Hierarchical Software Engineering Agents via Bandit Optimization ... This framework, termed Bandit Optimization for Agent Design (BOAD), enables efficient exploration of sub-agent designs under limited evaluation budgets.",
+        "attribution_segments": null,
+        "supporting_websites": [
+          {
+            "title": "Scaling Inference-Time Compute with Teams of Coding Agents",
+            "url": "https://arxiv.org/abs/2610.17471?utm_source=chatgpt.com",
+            "pub_date": 1791844508.0,
+            "snippet": "Title: Scaling Inference-Time Compute with Teams of Coding Agents ... Date: Mon Oct 12 22:35:08 2026\n\nMulti-agent systems promise a new axis for scaling inference: rather than having one agent think longer or sample more attempts, a task is split across many agents that work in parallel and coordinate.",
+            "result_type": "arxiv",
+            "attribution": "arXiv"
+          }
+        ],
+        "result_type": "arxiv",
+        "refs": [
+          {
+            "turn_index": 3,
+            "ref_type": "academia",
+            "ref_index": 1
+          },
+          {
+            "turn_index": 6,
+            "ref_type": "academia",
+            "ref_index": 0
+          }
+        ],
+        "hue": null,
+        "attributions": null
+      }
+    ],
+    "fallback_items": null,
+    "status": "done",
+    "error": null,
+    "style": null
+  },
+  {
+    "matched_text": "citeturn315324search5",
+    "prefix": null,
+    "start_idx": 7670,
+    "end_idx": 7694,
+    "safe_urls": [
+      "https://www.anthropic.com/research/multi-agent-research-system?trk=article-ssr-frontend-pulse_little-text-block",
+      "https://www.anthropic.com/research/multi-agent-research-system?trk=article-ssr-frontend-pulse_little-text-block&utm_source=chatgpt.com"
+    ],
+    "refs": [],
+    "alt": "([Anthropic](https://www.anthropic.com/research/multi-agent-research-system?trk=article-ssr-frontend-pulse_little-text-block&utm_source=chatgpt.com))",
+    "prompt_text": null,
+    "type": "grouped_webpages",
+    "items": [
+      {
+        "title": "How we built our multi-agent research system \\ Anthropic",
+        "url": "https://www.anthropic.com/research/multi-agent-research-system?trk=article-ssr-frontend-pulse_little-text-block&utm_source=chatgpt.com",
+        "attribution": "Anthropic",
+        "pub_date": 1749772800.0,
+        "snippet": "This unpredictability makes AI agents particularly well-suited for research tasks. ... Subagents facilitate compression by operating in parallel with their own context windows, exploring different aspects of the question simultaneously before condensing the most important tokens for the lead research agent. ... Multi-agent research systems can operate reliably at scale with careful engineering, comprehensive testing, detail-oriented prompt and tool design, robust operational practices, and tight collaboration between research, product, and engineering teams who have a strong understanding of current agent capabilities. ... The top use case categories are developing software systems across specialized domains (10%), develop and optimize professional and technical content (8%), develop business growth and revenue generation strategies (8%), assist with academic research and educational material development (7%), and research and verify information about people, places, or organizations (5%).",
+        "attribution_segments": null,
+        "supporting_websites": [],
+        "result_type": "web",
+        "refs": [
+          {
+            "turn_index": 5,
+            "ref_type": "search",
+            "ref_index": 5
+          }
+        ],
+        "hue": null,
+        "attributions": null
+      }
+    ],
+    "fallback_items": null,
+    "status": "done",
+    "error": null,
+    "style": null
+  },
+  {
+    "matched_text": "citeturn315324search4turn315324search5",
+    "prefix": null,
+    "start_idx": 8213,
+    "end_idx": 8255,
+    "safe_urls": [
+      "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+      "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents?utm_source=chatgpt.com",
+      "https://www.anthropic.com/research/multi-agent-research-system?trk=article-ssr-frontend-pulse_little-text-block",
+      "https://www.anthropic.com/research/multi-agent-research-system?trk=article-ssr-frontend-pulse_little-text-block&utm_source=chatgpt.com"
+    ],
+    "refs": [],
+    "alt": "([Anthropic](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents?utm_source=chatgpt.com))",
+    "prompt_text": null,
+    "type": "grouped_webpages",
+    "items": [
+      {
+        "title": "Effective context engineering for AI agents \\ Anthropic",
+        "url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents?utm_source=chatgpt.com",
+        "attribution": "Anthropic",
+        "pub_date": 1759104000.0,
+        "snippet": "Anthropic’s agentic coding solution Claude Code uses this approach to perform complex data analysis over large databases. ... ### Context engineering for long-horizon tasks ... But it's likely that for the foreseeable future, context windows of all sizes will be subject to context pollution and information relevance concerns—at least for situations where the strongest agent performance is desired. ... Rather than one agent attempting to maintain state across an entire project, specialized sub-agents can handle focused tasks with clean context windows. ...   * Multi-agent architectures handle complex research and analysis where parallel exploration pays dividends.",
+        "attribution_segments": null,
+        "supporting_websites": [
+          {
+            "title": "How we built our multi-agent research system \\ Anthropic",
+            "url": "https://www.anthropic.com/research/multi-agent-research-system?trk=article-ssr-frontend-pulse_little-text-block&utm_source=chatgpt.com",
+            "pub_date": 1749772800.0,
+            "snippet": "This unpredictability makes AI agents particularly well-suited for research tasks. ... Subagents facilitate compression by operating in parallel with their own context windows, exploring different aspects of the question simultaneously before condensing the most important tokens for the lead research agent. ... Multi-agent research systems can operate reliably at scale with careful engineering, comprehensive testing, detail-oriented prompt and tool design, robust operational practices, and tight collaboration between research, product, and engineering teams who have a strong understanding of current agent capabilities. ... The top use case categories are developing software systems across specialized domains (10%), develop and optimize professional and technical content (8%), develop business growth and revenue generation strategies (8%), assist with academic research and educational material development (7%), and research and verify information about people, places, or organizations (5%).",
+            "result_type": "web",
+            "attribution": "Anthropic"
+          }
+        ],
+        "result_type": "web",
+        "refs": [
+          {
+            "turn_index": 5,
+            "ref_type": "search",
+            "ref_index": 4
+          },
+          {
+            "turn_index": 5,
+            "ref_type": "search",
+            "ref_index": 5
+          }
+        ],
+        "hue": null,
+        "attributions": null
+      }
+    ],
+    "fallback_items": null,
+    "status": "done",
+    "error": null,
+    "style": null
+  },
+  {
+    "matched_text": "citeturn189994academia8",
+    "prefix": null,
+    "start_idx": 8420,
+    "end_idx": 8446,
+    "safe_urls": [
+      "https://arxiv.org/abs/2608.01964",
+      "https://arxiv.org/abs/2608.01964?utm_source=chatgpt.com"
+    ],
+    "refs": [],
+    "alt": "([arXiv](https://arxiv.org/abs/2608.01964?utm_source=chatgpt.com))",
+    "prompt_text": null,
+    "type": "grouped_webpages",
+    "items": [
+      {
+        "title": "LongHorizon-Harness: Advancing Long-Horizon Agents for Real-World Tasks",
+        "url": "https://arxiv.org/abs/2608.01964?utm_source=chatgpt.com",
+        "attribution": "arXiv",
+        "pub_date": 1785749541.0,
+        "snippet": "Title: LongHorizon-Harness: Advancing Long-Horizon Agents for Real-World Tasks ... Date: Mon Aug  3 09:32:21 2026 ... A lightweight AgentAdapter supports interchangeable model and harness backends without modifying their native agent loops.",
+        "attribution_segments": null,
+        "supporting_websites": [],
+        "result_type": "arxiv",
+        "refs": [
+          {
+            "turn_index": 10,
+            "ref_type": "academia",
+            "ref_index": 8
+          }
+        ],
+        "hue": null,
+        "attributions": null
+      }
+    ],
+    "fallback_items": null,
+    "status": "done",
+    "error": null,
+    "style": null
+  },
+  {
+    "matched_text": "citeturn238591academia3turn877759search4",
+    "prefix": null,
+    "start_idx": 8836,
+    "end_idx": 8880,
+    "safe_urls": [
+      "https://arxiv.org/abs/2609.32459",
+      "https://arxiv.org/abs/2609.32459?utm_source=chatgpt.com",
+      "https://arxiv.org/pdf/2609.08318#page=6",
+      "https://arxiv.org/pdf/2609.08318?utm_source=chatgpt.com#page=6"
+    ],
+    "refs": [],
+    "alt": "([arXiv](https://arxiv.org/abs/2609.32459?utm_source=chatgpt.com))",
+    "prompt_text": null,
+    "type": "grouped_webpages",
+    "items": [
+      {
+        "title": "Beyond the Model: Demystifying Harness Effects in Software Engineering Agents",
+        "url": "https://arxiv.org/abs/2609.32459?utm_source=chatgpt.com",
+        "attribution": "arXiv",
+        "pub_date": 1790419768.0,
+        "snippet": "Title: Beyond the Model: Demystifying Harness Effects in Software Engineering Agents ... When combined, NanoHarness improves over mini-SWE-agent by 7.37 and 6.21 percentage points on Qwen3.7-Max and DeepSeek-V4-Pro, respectively, recovering most of the gains of product-level harnesses.",
+        "attribution_segments": null,
+        "supporting_websites": [
+          {
+            "title": "AttnCompress: Dynamic Attention-Guided Trajectory Compression for Software Engineering Agents",
+            "url": "https://arxiv.org/pdf/2609.08318?utm_source=chatgpt.com#page=6",
+            "pub_date": 1788922627.0,
+            "snippet": "These shortcomings underscore the necessity for a structure-aware compression strategy that respects the semantic coherence of software artifacts. ... Although chunking, relevance scoring, and rolling context maintenance are not new in isolation, AttnCompress differs by unifying PPL-based block segmentation, proxy-attention selection, and dynamic re-evaluation in one training-free middleware built for multi-turn SE agent trajectories, explicitly targeting the granularity mismatch and focus-shifting challenges discussed above. ... Publication date: October 2026.",
+            "result_type": "web-pdf",
+            "attribution": "arXiv"
+          }
+        ],
+        "result_type": "arxiv",
+        "refs": [
+          {
+            "turn_index": 3,
+            "ref_type": "academia",
+            "ref_index": 3
+          },
+          {
+            "turn_index": 6,
+            "ref_type": "search",
+            "ref_index": 4
+          }
+        ],
+        "hue": null,
+        "attributions": null
+      }
+    ],
+    "fallback_items": null,
+    "status": "done",
+    "error": null,
+    "style": null
+  },
+  {
+    "matched_text": "citeturn315324search7turn758072academia44turn758072academia43turn302592academia7turn302592academia5",
+    "prefix": null,
+    "start_idx": 9330,
+    "end_idx": 9436,
+    "safe_urls": [
+      "https://arxiv.org/abs/2608.25593",
+      "https://arxiv.org/abs/2608.25593?utm_source=chatgpt.com",
+      "https://arxiv.org/abs/2609.38661",
+      "https://arxiv.org/abs/2609.38661?utm_source=chatgpt.com",
+      "https://arxiv.org/abs/2610.39193",
+      "https://arxiv.org/abs/2610.39193?utm_source=chatgpt.com",
+      "https://arxiv.org/abs/2612.03504",
+      "https://arxiv.org/abs/2612.03504?utm_source=chatgpt.com",
+      "https://learn.microsoft.com/en-us/agent-framework/workflows/orchestrations/magentic",
+      "https://learn.microsoft.com/en-us/agent-framework/workflows/orchestrations/magentic?utm_source=chatgpt.com"
+    ],
+    "refs": [],
+    "alt": "([Microsoft Learn](https://learn.microsoft.com/en-us/agent-framework/workflows/orchestrations/magentic?utm_source=chatgpt.com))",
+    "prompt_text": null,
+    "type": "grouped_webpages",
+    "items": [
+      {
+        "title": "Microsoft Agent Framework Workflows Orchestrations - Magentic | Microsoft Learn",
+        "url": "https://learn.microsoft.com/en-us/agent-framework/workflows/orchestrations/magentic?utm_source=chatgpt.com",
+        "attribution": "Microsoft Learn",
+        "pub_date": 1789948800.0,
+        "snippet": "# Microsoft Agent Framework Workflows Orchestrations - Magentic\n\nMagentic orchestration is designed based on the Magentic-One system invented by AutoGen. It is a flexible, general-purpose multi-agent pattern designed for complex, open-ended tasks that require dynamic collaboration. ... The orchestration is especially well-suited for scenarios where the solution path is not known in advance and might require multiple rounds of reasoning, research, and computation.",
+        "attribution_segments": null,
+        "supporting_websites": [
+          {
+            "title": "Goal-Aware Dynamic Multi-Agent Collaboration for Long-Horizon Tasks",
+            "url": "https://arxiv.org/abs/2610.39193?utm_source=chatgpt.com",
+            "pub_date": 1793240135.0,
+            "snippet": "Date: Thu Oct 29 02:15:35 2026\n\nLLM-based agents are increasingly used to complete complex, long-horizon tasks without human intervention. ... To maintain goal awareness and coordinate collaboration as task needs change, we propose Goal-Aware Dynamic Multi-Agent Collaboration (GAD). It uses a growing execution graph to organize subtasks and their dependencies.",
+            "result_type": "arxiv",
+            "attribution": "arXiv"
+          },
+          {
+            "title": "EvoSteer: Online Self-Evolving Graph Orchestration via Reference-Anchored Credit Assignment",
+            "url": "https://arxiv.org/abs/2609.38661?utm_source=chatgpt.com",
+            "pub_date": 1790725073.0,
+            "snippet": "In recent years, LLM-based multi-agent systems have been widely applied to orchestrate tool-using agents into executable communication graphs. ... To address these challenges, we propose EvoSteer, a new paradigm of Online Self-Evolving Graph Orchestration -- the orchestrator builds a running team and repairs its plausible but failing steps from execution features and a learned value estimate.",
+            "result_type": "arxiv",
+            "attribution": "arXiv"
+          },
+          {
+            "title": "JIT-Agent: Scaling Harness Intelligence via Just-in-Time Harness Evolution",
+            "url": "https://arxiv.org/abs/2608.25593?utm_source=chatgpt.com",
+            "pub_date": 1787738733.0,
+            "snippet": "Equipped with JIT-Agent as a harness helper, DeepSeek-V4-Flash surpasses GPT-5.6 on DeepSearchQA (+9.1) and OdysseyBench (+4.3), while the already strong GLM-5.2 gains up to +20.2 points. ... To our knowledge, JIT-Agent is the first model purpose-built for just-in-time harness generation, establishing harness intelligence as a trainable, transferable, and compounding dimension of agent capability orthogonal to model scaling.",
+            "result_type": "arxiv",
+            "attribution": "arXiv"
+          },
+          {
+            "title": "Code as Orchestration: Self-Evolving Multi-Agent Collaboration through Executable Scripts",
+            "url": "https://arxiv.org/abs/2612.03504?utm_source=chatgpt.com",
+            "pub_date": 1796204670.0,
+            "snippet": "Therefore, we introduce COS (Code as Orchestration System), which expresses the coordination of each task as a script that specifies agent invocation, control flow, and information exchange and is executed directly by a runtime, making the orchestration interpretable and easier to revise.",
+            "result_type": "arxiv",
+            "attribution": "arXiv"
+          }
+        ],
+        "result_type": "web",
+        "source_name": "Docs",
+        "refs": [
+          {
+            "turn_index": 5,
+            "ref_type": "search",
+            "ref_index": 7
+          },
+          {
+            "turn_index": 4,
+            "ref_type": "academia",
+            "ref_index": 44
+          },
+          {
+            "turn_index": 4,
+            "ref_type": "academia",
+            "ref_index": 43
+          },
+          {
+            "turn_index": 2,
+            "ref_type": "academia",
+            "ref_index": 7
+          },
+          {
+            "turn_index": 2,
+            "ref_type": "academia",
+            "ref_index": 5
+          }
+        ],
+        "hue": null,
+        "attributions": null
+      }
+    ],
+    "fallback_items": null,
+    "status": "done",
+    "error": null,
+    "style": null
+  },
+  {
+    "matched_text": "citeturn315324search3turn302592academia5turn189994academia8",
+    "prefix": null,
+    "start_idx": 9856,
+    "end_idx": 9920,
+    "safe_urls": [
+      "https://arxiv.org/abs/2608.01964",
+      "https://arxiv.org/abs/2608.01964?utm_source=chatgpt.com",
+      "https://arxiv.org/abs/2612.03504",
+      "https://arxiv.org/abs/2612.03504?utm_source=chatgpt.com",
+      "https://developers.openai.com/api/docs/guides/agents/guardrails-approvals?site_locale=en",
+      "https://developers.openai.com/api/docs/guides/agents/guardrails-approvals?site_locale=en&utm_source=chatgpt.com"
+    ],
+    "refs": [],
+    "alt": "([OpenAI Developers](https://developers.openai.com/api/docs/guides/agents/guardrails-approvals?site_locale=en&utm_source=chatgpt.com))",
+    "prompt_text": null,
+    "type": "grouped_webpages",
+    "items": [
+      {
+        "title": "Guardrails and human review | OpenAI API",
+        "url": "https://developers.openai.com/api/docs/guides/agents/guardrails-approvals?site_locale=en&utm_source=chatgpt.com",
+        "attribution": "OpenAI Developers",
+        "pub_date": null,
+        "snippet": "# Guardrails and human review ...     39 import { Agent, InputGuardrailTripwireTriggered, run } from \"@openai/agents\";",
+        "attribution_segments": null,
+        "supporting_websites": [
+          {
+            "title": "Code as Orchestration: Self-Evolving Multi-Agent Collaboration through Executable Scripts",
+            "url": "https://arxiv.org/abs/2612.03504?utm_source=chatgpt.com",
+            "pub_date": 1796204670.0,
+            "snippet": "Therefore, we introduce COS (Code as Orchestration System), which expresses the coordination of each task as a script that specifies agent invocation, control flow, and information exchange and is executed directly by a runtime, making the orchestration interpretable and easier to revise.",
+            "result_type": "arxiv",
+            "attribution": "arXiv"
+          },
+          {
+            "title": "LongHorizon-Harness: Advancing Long-Horizon Agents for Real-World Tasks",
+            "url": "https://arxiv.org/abs/2608.01964?utm_source=chatgpt.com",
+            "pub_date": 1785749541.0,
+            "snippet": "Title: LongHorizon-Harness: Advancing Long-Horizon Agents for Real-World Tasks ... Date: Mon Aug  3 09:32:21 2026 ... A lightweight AgentAdapter supports interchangeable model and harness backends without modifying their native agent loops.",
+            "result_type": "arxiv",
+            "attribution": "arXiv"
+          }
+        ],
+        "result_type": "web",
+        "source_name": "OpenAI Developers",
+        "refs": [
+          {
+            "turn_index": 5,
+            "ref_type": "search",
+            "ref_index": 3
+          },
+          {
+            "turn_index": 2,
+            "ref_type": "academia",
+            "ref_index": 5
+          },
+          {
+            "turn_index": 10,
+            "ref_type": "academia",
+            "ref_index": 8
+          }
+        ],
+        "hue": null,
+        "attributions": null
+      }
+    ],
+    "fallback_items": null,
+    "status": "done",
+    "error": null,
+    "style": null
+  },
+  {
+    "matched_text": "citeturn238591academia0",
+    "prefix": null,
+    "start_idx": 10320,
+    "end_idx": 10346,
+    "safe_urls": [
+      "https://arxiv.org/abs/2611.33098",
+      "https://arxiv.org/abs/2611.33098?utm_source=chatgpt.com"
+    ],
+    "refs": [],
+    "alt": "([arXiv](https://arxiv.org/abs/2611.33098?utm_source=chatgpt.com))",
+    "prompt_text": null,
+    "type": "grouped_webpages",
+    "items": [
+      {
+        "title": "Delegent: A Multi-Agent Harness That Reduces Cost without Sacrificing Performance",
+        "url": "https://arxiv.org/abs/2611.33098?utm_source=chatgpt.com",
+        "attribution": "arXiv",
+        "pub_date": 1795545280.0,
+        "snippet": "This paper explores the simple thesis that much of this cost can be removed by delegating easy subtasks to a small language model, or SLM, that runs on hardware one already owns. To test it, we build Delegent, a simple and effective agent harness built on Claude Code, in which the frontier model stays in charge of every task but hands focused subtasks, such as investigating code, running tests, and searching a corpus, to SLM subagents.",
+        "attribution_segments": null,
+        "supporting_websites": [],
+        "result_type": "arxiv",
+        "refs": [
+          {
+            "turn_index": 3,
+            "ref_type": "academia",
+            "ref_index": 0
+          }
+        ],
+        "hue": null,
+        "attributions": null
+      }
+    ],
+    "fallback_items": null,
+    "status": "done",
+    "error": null,
+    "style": null
+  },
+  {
+    "matched_text": "citeturn877759academia0",
+    "prefix": null,
+    "start_idx": 10500,
+    "end_idx": 10526,
+    "safe_urls": [
+      "https://arxiv.org/abs/2610.17471",
+      "https://arxiv.org/abs/2610.17471?utm_source=chatgpt.com"
+    ],
+    "refs": [],
+    "alt": "([arXiv](https://arxiv.org/abs/2610.17471?utm_source=chatgpt.com))",
+    "prompt_text": null,
+    "type": "grouped_webpages",
+    "items": [
+      {
+        "title": "Scaling Inference-Time Compute with Teams of Coding Agents",
+        "url": "https://arxiv.org/abs/2610.17471?utm_source=chatgpt.com",
+        "attribution": "arXiv",
+        "pub_date": 1791844508.0,
+        "snippet": "Title: Scaling Inference-Time Compute with Teams of Coding Agents ... Date: Mon Oct 12 22:35:08 2026\n\nMulti-agent systems promise a new axis for scaling inference: rather than having one agent think longer or sample more attempts, a task is split across many agents that work in parallel and coordinate.",
+        "attribution_segments": null,
+        "supporting_websites": [],
+        "result_type": "arxiv",
+        "refs": [
+          {
+            "turn_index": 6,
+            "ref_type": "academia",
+            "ref_index": 0
+          }
+        ],
+        "hue": null,
+        "attributions": null
+      }
+    ],
+    "fallback_items": null,
+    "status": "done",
+    "error": null,
+    "style": null
+  },
+  {
+    "matched_text": "citeturn238591search5turn315324search6turn189994academia8turn455413academia12turn189994academia6turn238591academia2turn758072academia43turn302592academia5",
+    "prefix": null,
+    "start_idx": 11244,
+    "end_idx": 11408,
+    "safe_urls": [
+      "https://arxiv.org/abs/2603.28052",
+      "https://arxiv.org/abs/2603.28052?utm_source=chatgpt.com",
+      "https://arxiv.org/abs/2606.09498",
+      "https://arxiv.org/abs/2606.09498?utm_source=chatgpt.com",
+      "https://arxiv.org/abs/2608.01964",
+      "https://arxiv.org/abs/2608.01964?utm_source=chatgpt.com",
+      "https://arxiv.org/abs/2609.38661",
+      "https://arxiv.org/abs/2609.38661?utm_source=chatgpt.com",
+      "https://arxiv.org/abs/2611.38998",
+      "https://arxiv.org/abs/2611.38998?utm_source=chatgpt.com",
+      "https://arxiv.org/abs/2612.03504",
+      "https://arxiv.org/abs/2612.03504?utm_source=chatgpt.com",
+      "https://arxiv.org/pdf/2507.18755#page=1",
+      "https://arxiv.org/pdf/2507.18755?utm_source=chatgpt.com#page=1",
+      "https://www.microsoft.com/en-us/research/articles/magentic-one-a-generalist-multi-agent-system-for-solving-complex-tasks/",
+      "https://www.microsoft.com/en-us/research/articles/magentic-one-a-generalist-multi-agent-system-for-solving-complex-tasks/?utm_source=chatgpt.com"
+    ],
+    "refs": [],
+    "alt": "([arXiv](https://arxiv.org/pdf/2507.18755?utm_source=chatgpt.com#page=1))",
+    "prompt_text": null,
+    "type": "grouped_webpages",
+    "items": [
+      {
+        "title": "Agentic Program Repair from Test Failures at Scale: A Neuro-symbolic approach with static analysis and test execution feedback",
+        "url": "https://arxiv.org/pdf/2507.18755?utm_source=chatgpt.com#page=1",
+        "attribution": "arXiv",
+        "pub_date": null,
+        "snippet": "In this work, we develop an Engineering Agent that fixes the source code based on test failures at scale across diverse software offerings internally. ... ** Using Llama as the base, we employ the ReAct harness to develop an agent. ... **Index Terms—**AI, Agents, Program Repair, Test Failures, Patch Generation, LLMs, Benchmarking, AI in Production, Engineer Feedback ... Rigby is also with the Department of Computer Science and Software Engineering, Concordia University, Montréal, Québec, Canada.",
+        "attribution_segments": null,
+        "supporting_websites": [
+          {
+            "title": "Magentic-One: A Generalist Multi-Agent System for Solving Complex Tasks - Microsoft Research",
+            "url": "https://www.microsoft.com/en-us/research/articles/magentic-one-a-generalist-multi-agent-system-for-solving-complex-tasks/?utm_source=chatgpt.com",
+            "pub_date": 1730678400.0,
+            "snippet": "We are also releasing an open-source implementation of Magentic-One on Microsoft AutoGen, our popular open-source framework for developing multi-agent applications. ... Modern AI agents, capable of perceiving, reasoning, and acting on our behalf, are demonstrating remarkable performance in areas such as software engineering, data analysis, scientific research, and web navigation. ... Built on AutoGen (opens in new tab), our popular open-source multi-agent framework, Magentic-One’s modular, multi-agent design offers numerous advantages over monolithic single-agent systems.",
+            "result_type": "web",
+            "source_name": "Microsoft Research",
+            "attribution": "Microsoft"
+          },
+          {
+            "title": "LongHorizon-Harness: Advancing Long-Horizon Agents for Real-World Tasks",
+            "url": "https://arxiv.org/abs/2608.01964?utm_source=chatgpt.com",
+            "pub_date": 1785749541.0,
+            "snippet": "Title: LongHorizon-Harness: Advancing Long-Horizon Agents for Real-World Tasks ... Date: Mon Aug  3 09:32:21 2026 ... A lightweight AgentAdapter supports interchangeable model and harness backends without modifying their native agent loops.",
+            "result_type": "arxiv",
+            "attribution": "arXiv"
+          },
+          {
+            "title": "Self-Harness: Harnesses That Improve Themselves",
+            "url": "https://arxiv.org/abs/2606.09498?utm_source=chatgpt.com",
+            "pub_date": 1780926623.0,
+            "snippet": "Title: Self-Harness: Harnesses That Improve Themselves",
+            "result_type": "arxiv",
+            "attribution": "arXiv"
+          },
+          {
+            "title": "Meta-Harness: End-to-End Optimization of Model Harnesses",
+            "url": "https://arxiv.org/abs/2603.28052?utm_source=chatgpt.com",
+            "pub_date": 1774848830.0,
+            "snippet": "Title: Meta-Harness: End-to-End Optimization of Model Harnesses ... Date: Mon Mar 30 05:33:50 2026",
+            "result_type": "arxiv",
+            "attribution": "arXiv"
+          },
+          {
+            "title": "Multi-Agent Harness Optimization Across Node, Edge, and Graph",
+            "url": "https://arxiv.org/abs/2611.38998?utm_source=chatgpt.com",
+            "pub_date": 1795887346.0,
+            "snippet": "Date: Sat Nov 28 17:35:46 2026 ... Experiments across four benchmarks and four MAS topologies demonstrate that MASH consistently outperforms the evaluated baselines, supporting the effectiveness of harness optimization tailored to multi-agent execution.",
+            "result_type": "arxiv",
+            "attribution": "arXiv"
+          },
+          {
+            "title": "EvoSteer: Online Self-Evolving Graph Orchestration via Reference-Anchored Credit Assignment",
+            "url": "https://arxiv.org/abs/2609.38661?utm_source=chatgpt.com",
+            "pub_date": 1790725073.0,
+            "snippet": "In recent years, LLM-based multi-agent systems have been widely applied to orchestrate tool-using agents into executable communication graphs. ... To address these challenges, we propose EvoSteer, a new paradigm of Online Self-Evolving Graph Orchestration -- the orchestrator builds a running team and repairs its plausible but failing steps from execution features and a learned value estimate.",
+            "result_type": "arxiv",
+            "attribution": "arXiv"
+          },
+          {
+            "title": "Code as Orchestration: Self-Evolving Multi-Agent Collaboration through Executable Scripts",
+            "url": "https://arxiv.org/abs/2612.03504?utm_source=chatgpt.com",
+            "pub_date": 1796204670.0,
+            "snippet": "Therefore, we introduce COS (Code as Orchestration System), which expresses the coordination of each task as a script that specifies agent invocation, control flow, and information exchange and is executed directly by a runtime, making the orchestration interpretable and easier to revise.",
+            "result_type": "arxiv",
+            "attribution": "arXiv"
+          }
+        ],
+        "result_type": "web-pdf",
+        "refs": [
+          {
+            "turn_index": 3,
+            "ref_type": "search",
+            "ref_index": 5
+          },
+          {
+            "turn_index": 5,
+            "ref_type": "search",
+            "ref_index": 6
+          },
+          {
+            "turn_index": 10,
+            "ref_type": "academia",
+            "ref_index": 8
+          },
+          {
+            "turn_index": 11,
+            "ref_type": "academia",
+            "ref_index": 12
+          },
+          {
+            "turn_index": 10,
+            "ref_type": "academia",
+            "ref_index": 6
+          },
+          {
+            "turn_index": 3,
+            "ref_type": "academia",
+            "ref_index": 2
+          },
+          {
+            "turn_index": 4,
+            "ref_type": "academia",
+            "ref_index": 43
+          },
+          {
+            "turn_index": 2,
+            "ref_type": "academia",
+            "ref_index": 5
+          }
+        ],
+        "hue": null,
+        "attributions": null
+      }
+    ],
+    "fallback_items": null,
+    "status": "done",
+    "error": null,
+    "style": null
+  },
+  {
+    "matched_text": "citeturn315324search0turn238591search5turn189994academia8turn315324search3",
+    "prefix": null,
+    "start_idx": 12068,
+    "end_idx": 12148,
+    "safe_urls": [
+      "https://arxiv.org/abs/2608.01964",
+      "https://arxiv.org/abs/2608.01964?utm_source=chatgpt.com",
+      "https://arxiv.org/pdf/2507.18755#page=1",
+      "https://arxiv.org/pdf/2507.18755?utm_source=chatgpt.com#page=1",
+      "https://developers.openai.com/api/docs/guides/agents/guardrails-approvals?site_locale=en",
+      "https://developers.openai.com/api/docs/guides/agents/guardrails-approvals?site_locale=en&utm_source=chatgpt.com",
+      "https://openai.com/index/harness-engineering/?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text",
+      "https://openai.com/index/harness-engineering/?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text&utm_source=chatgpt.com"
+    ],
+    "refs": [],
+    "alt": "([OpenAI](https://openai.com/index/harness-engineering/?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text&utm_source=chatgpt.com))",
+    "prompt_text": null,
+    "type": "grouped_webpages",
+    "items": [
+      {
+        "title": "Harness engineering: leveraging Codex in an agent-first world | OpenAI",
+        "url": "https://openai.com/index/harness-engineering/?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text&utm_source=chatgpt.com",
+        "attribution": "OpenAI",
+        "pub_date": 1770768000.0,
+        "snippet": "February 11, 2026 ... # Harness engineering: leveraging Codex in an agent-first world ... There was no pre-existing human-written code to anchor the system. ... The lack of hands-on human coding introduced a different kind of engineering work, focused on systems, scaffolding, and leverage. ... In practice, this meant working depth-first: breaking down larger goals into smaller building blocks (design, code, review, test, etc), prompting the agent to construct those blocks, and using them to unlock more complex tasks. ... These principles are opinionated, mechanical rules that keep the codebase legible and consistent for future agent runs.",
+        "attribution_segments": null,
+        "supporting_websites": [
+          {
+            "title": "Agentic Program Repair from Test Failures at Scale: A Neuro-symbolic approach with static analysis and test execution feedback",
+            "url": "https://arxiv.org/pdf/2507.18755?utm_source=chatgpt.com#page=1",
+            "pub_date": null,
+            "snippet": "In this work, we develop an Engineering Agent that fixes the source code based on test failures at scale across diverse software offerings internally. ... ** Using Llama as the base, we employ the ReAct harness to develop an agent. ... **Index Terms—**AI, Agents, Program Repair, Test Failures, Patch Generation, LLMs, Benchmarking, AI in Production, Engineer Feedback ... Rigby is also with the Department of Computer Science and Software Engineering, Concordia University, Montréal, Québec, Canada.",
+            "result_type": "web-pdf",
+            "attribution": "arXiv"
+          },
+          {
+            "title": "LongHorizon-Harness: Advancing Long-Horizon Agents for Real-World Tasks",
+            "url": "https://arxiv.org/abs/2608.01964?utm_source=chatgpt.com",
+            "pub_date": 1785749541.0,
+            "snippet": "Title: LongHorizon-Harness: Advancing Long-Horizon Agents for Real-World Tasks ... Date: Mon Aug  3 09:32:21 2026 ... A lightweight AgentAdapter supports interchangeable model and harness backends without modifying their native agent loops.",
+            "result_type": "arxiv",
+            "attribution": "arXiv"
+          },
+          {
+            "title": "Guardrails and human review | OpenAI API",
+            "url": "https://developers.openai.com/api/docs/guides/agents/guardrails-approvals?site_locale=en&utm_source=chatgpt.com",
+            "pub_date": null,
+            "snippet": "# Guardrails and human review ...     39 import { Agent, InputGuardrailTripwireTriggered, run } from \"@openai/agents\";",
+            "result_type": "web",
+            "source_name": "OpenAI Developers",
+            "attribution": "OpenAI Developers"
+          }
+        ],
+        "result_type": "web",
+        "source_name": "OpenAI",
+        "refs": [
+          {
+            "turn_index": 5,
+            "ref_type": "search",
+            "ref_index": 0
+          },
+          {
+            "turn_index": 3,
+            "ref_type": "search",
+            "ref_index": 5
+          },
+          {
+            "turn_index": 10,
+            "ref_type": "academia",
+            "ref_index": 8
+          },
+          {
+            "turn_index": 5,
+            "ref_type": "search",
+            "ref_index": 3
+          }
+        ],
+        "hue": null,
+        "attributions": null
+      }
+    ],
+    "fallback_items": null,
+    "status": "done",
+    "error": null,
+    "style": null
+  },
+  {
+    "matched_text": "citeturn189994search0",
+    "prefix": null,
+    "start_idx": 13059,
+    "end_idx": 13083,
+    "safe_urls": [
+      "https://arcxiv.org/abs/2610.32131",
+      "https://arcxiv.org/abs/2610.32131?utm_source=chatgpt.com"
+    ],
+    "refs": [],
+    "alt": "([ArcXiv](https://arcxiv.org/abs/2610.32131?utm_source=chatgpt.com))",
+    "prompt_text": null,
+    "type": "grouped_webpages",
+    "items": [
+      {
+        "title": "Pairing Matters: Performance, Failures, and Efficiency in Lightweight Coding Agents",
+        "url": "https://arcxiv.org/abs/2610.32131?utm_source=chatgpt.com",
+        "attribution": "ArcXiv",
+        "pub_date": 1792713600.0,
+        "snippet": "Self-hosting coding agents is often necessary for software-engineering teams that must keep proprietary code and development traces within controlled infrastructure. ... Deploying these models as coding agents requires pairing them with an agent harness, making their joint performance a key deployment consideration. ... We translate these findings into practitioner guidance for pairing selection, token-efficiency assessment, and trajectory-informed harness engineering, and release the complete experimental records and analysis artifacts.",
+        "attribution_segments": null,
+        "supporting_websites": [],
+        "result_type": "web",
+        "source_name": "ArcXiv",
+        "authors": [
+          "Lu Zhao",
+          "Christopher M. Poskitt",
+          "David Lo"
+        ],
+        "refs": [
+          {
+            "turn_index": 10,
+            "ref_type": "search",
+            "ref_index": 0
+          }
+        ],
+        "hue": null,
+        "attributions": null
+      }
+    ],
+    "fallback_items": null,
+    "status": "done",
+    "error": null,
+    "style": null
+  },
+  {
+    "matched_text": "citeturn238591academia3",
+    "prefix": null,
+    "start_idx": 13394,
+    "end_idx": 13420,
+    "safe_urls": [
+      "https://arxiv.org/abs/2609.32459",
+      "https://arxiv.org/abs/2609.32459?utm_source=chatgpt.com"
+    ],
+    "refs": [],
+    "alt": "([arXiv](https://arxiv.org/abs/2609.32459?utm_source=chatgpt.com))",
+    "prompt_text": null,
+    "type": "grouped_webpages",
+    "items": [
+      {
+        "title": "Beyond the Model: Demystifying Harness Effects in Software Engineering Agents",
+        "url": "https://arxiv.org/abs/2609.32459?utm_source=chatgpt.com",
+        "attribution": "arXiv",
+        "pub_date": 1790419768.0,
+        "snippet": "Title: Beyond the Model: Demystifying Harness Effects in Software Engineering Agents ... When combined, NanoHarness improves over mini-SWE-agent by 7.37 and 6.21 percentage points on Qwen3.7-Max and DeepSeek-V4-Pro, respectively, recovering most of the gains of product-level harnesses.",
+        "attribution_segments": null,
+        "supporting_websites": [],
+        "result_type": "arxiv",
+        "refs": [
+          {
+            "turn_index": 3,
+            "ref_type": "academia",
+            "ref_index": 3
+          }
+        ],
+        "hue": null,
+        "attributions": null
+      }
+    ],
+    "fallback_items": null,
+    "status": "done",
+    "error": null,
+    "style": null
+  },
+  {
+    "matched_text": "citeturn758072academia44",
+    "prefix": null,
+    "start_idx": 13735,
+    "end_idx": 13762,
+    "safe_urls": [
+      "https://arxiv.org/abs/2610.39193",
+      "https://arxiv.org/abs/2610.39193?utm_source=chatgpt.com"
+    ],
+    "refs": [],
+    "alt": "([arXiv](https://arxiv.org/abs/2610.39193?utm_source=chatgpt.com))",
+    "prompt_text": null,
+    "type": "grouped_webpages",
+    "items": [
+      {
+        "title": "Goal-Aware Dynamic Multi-Agent Collaboration for Long-Horizon Tasks",
+        "url": "https://arxiv.org/abs/2610.39193?utm_source=chatgpt.com",
+        "attribution": "arXiv",
+        "pub_date": 1793240135.0,
+        "snippet": "Date: Thu Oct 29 02:15:35 2026\n\nLLM-based agents are increasingly used to complete complex, long-horizon tasks without human intervention. ... To maintain goal awareness and coordinate collaboration as task needs change, we propose Goal-Aware Dynamic Multi-Agent Collaboration (GAD). It uses a growing execution graph to organize subtasks and their dependencies.",
+        "attribution_segments": null,
+        "supporting_websites": [],
+        "result_type": "arxiv",
+        "refs": [
+          {
+            "turn_index": 4,
+            "ref_type": "academia",
+            "ref_index": 44
+          }
+        ],
+        "hue": null,
+        "attributions": null
+      }
+    ],
+    "fallback_items": null,
+    "status": "done",
+    "error": null,
+    "style": null
+  },
+  {
+    "matched_text": "citeturn906240academia8",
+    "prefix": null,
+    "start_idx": 13871,
+    "end_idx": 13897,
+    "safe_urls": [
+      "https://arxiv.org/abs/2607.18886",
+      "https://arxiv.org/abs/2607.18886?utm_source=chatgpt.com"
+    ],
+    "refs": [],
+    "alt": "([arXiv](https://arxiv.org/abs/2607.18886?utm_source=chatgpt.com))",
+    "prompt_text": null,
+    "type": "grouped_webpages",
+    "items": [
+      {
+        "title": "TraceDev: A Traceability-Driven Multi-agent Framework for Requirement-to-Code Development",
+        "url": "https://arxiv.org/abs/2607.18886?utm_source=chatgpt.com",
+        "attribution": "arXiv",
+        "pub_date": 1784625299.0,
+        "snippet": "Title: TraceDev: A Traceability-Driven Multi-agent Framework for Requirement-to-Code Development ... Date: Tue Jul 21 09:14:59 2026\n\nIn modern software development, the rapid advancement of Large Language Models (LLMs) has made the end-to-end transformation of Natural Language Requirements (NLRs) into executable repository-level code increasingly feasible.",
+        "attribution_segments": null,
+        "supporting_websites": [],
+        "result_type": "arxiv",
+        "refs": [
+          {
+            "turn_index": 7,
+            "ref_type": "academia",
+            "ref_index": 8
+          }
+        ],
+        "hue": null,
+        "attributions": null
+      }
+    ],
+    "fallback_items": null,
+    "status": "done",
+    "error": null,
+    "style": null
+  },
+  {
+    "matched_text": "citeturn906240academia13",
+    "prefix": null,
+    "start_idx": 14153,
+    "end_idx": 14180,
+    "safe_urls": [
+      "https://arxiv.org/abs/2609.29208",
+      "https://arxiv.org/abs/2609.29208?utm_source=chatgpt.com"
+    ],
+    "refs": [],
+    "alt": "([arXiv](https://arxiv.org/abs/2609.29208?utm_source=chatgpt.com))",
+    "prompt_text": null,
+    "type": "grouped_webpages",
+    "items": [
+      {
+        "title": "On the Impact of Requirement Smells in LLM-Based Code Generation",
+        "url": "https://arxiv.org/abs/2609.29208?utm_source=chatgpt.com",
+        "attribution": "arXiv",
+        "pub_date": 1790237820.0,
+        "snippet": "Date: Thu Sep 24 08:17:00 2026\n\nSoftware requirements are typically incorporated into prompts used in LLM-assisted software development. ... Compared with previous work, our results suggest that the impact of requirement smells depends on the software engineering task: whereas their effects on traceability were modest, code generation appears more sensitive.",
+        "attribution_segments": null,
+        "supporting_websites": [],
+        "result_type": "arxiv",
+        "refs": [
+          {
+            "turn_index": 7,
+            "ref_type": "academia",
+            "ref_index": 13
+          }
+        ],
+        "hue": null,
+        "attributions": null
+      }
+    ],
+    "fallback_items": null,
+    "status": "done",
+    "error": null,
+    "style": null
+  },
+  {
+    "matched_text": "citeturn906240search10",
+    "prefix": null,
+    "start_idx": 14370,
+    "end_idx": 14395,
+    "safe_urls": [
+      "https://aclanthology.org/2026.inlg-long.15.pdf#page=1",
+      "https://aclanthology.org/2026.inlg-long.15.pdf?utm_source=chatgpt.com#page=1"
+    ],
+    "refs": [],
+    "alt": "([ACL Anthology](https://aclanthology.org/2026.inlg-long.15.pdf?utm_source=chatgpt.com#page=1))",
+    "prompt_text": null,
+    "type": "grouped_webpages",
+    "items": [
+      {
+        "title": "# ADR-Control: Do LLM Coding Agents Follow Architectural Decisions?",
+        "url": "https://aclanthology.org/2026.inlg-long.15.pdf?utm_source=chatgpt.com#page=1",
+        "attribution": "ACL Anthology",
+        "pub_date": 1794224465.0,
+        "snippet": "# ADR-Control: Do LLM Coding Agents Follow Architectural Decisions? ... We propose *ADR-Control*, a framework that elevates Architecture Decision Records (ADRs) from passive documentation to active control artifacts through retrieval, constraint normalization, verification, and typed trace emission. ... Generated code may satisfy local functional requirements while violating architectural decisions about layering, dependencies, integration style, persistence, messaging, or process boundaries (Su et al., 2026). ... In software engineering, retrieval has improved code understanding and repository-level generation by supplying models with localized files, APIs, documentation, and tests (Tao et al., 2026; Zhang et al., 2023; Lu et al., 2022).",
+        "attribution_segments": null,
+        "supporting_websites": [],
+        "result_type": "web-pdf",
+        "refs": [
+          {
+            "turn_index": 7,
+            "ref_type": "search",
+            "ref_index": 10
+          }
+        ],
+        "hue": null,
+        "attributions": null
+      }
+    ],
+    "fallback_items": null,
+    "status": "done",
+    "error": null,
+    "style": null
+  },
+  {
+    "matched_text": "citeturn315324search0",
+    "prefix": null,
+    "start_idx": 15104,
+    "end_idx": 15128,
+    "safe_urls": [
+      "https://openai.com/index/harness-engineering/?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text",
+      "https://openai.com/index/harness-engineering/?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text&utm_source=chatgpt.com"
+    ],
+    "refs": [],
+    "alt": "([OpenAI](https://openai.com/index/harness-engineering/?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text&utm_source=chatgpt.com))",
+    "prompt_text": null,
+    "type": "grouped_webpages",
+    "items": [
+      {
+        "title": "Harness engineering: leveraging Codex in an agent-first world | OpenAI",
+        "url": "https://openai.com/index/harness-engineering/?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text&utm_source=chatgpt.com",
+        "attribution": "OpenAI",
+        "pub_date": 1770768000.0,
+        "snippet": "February 11, 2026 ... # Harness engineering: leveraging Codex in an agent-first world ... There was no pre-existing human-written code to anchor the system. ... The lack of hands-on human coding introduced a different kind of engineering work, focused on systems, scaffolding, and leverage. ... In practice, this meant working depth-first: breaking down larger goals into smaller building blocks (design, code, review, test, etc), prompting the agent to construct those blocks, and using them to unlock more complex tasks. ... These principles are opinionated, mechanical rules that keep the codebase legible and consistent for future agent runs.",
+        "attribution_segments": null,
+        "supporting_websites": [],
+        "result_type": "web",
+        "source_name": "OpenAI",
+        "refs": [
+          {
+            "turn_index": 5,
+            "ref_type": "search",
+            "ref_index": 0
+          }
+        ],
+        "hue": null,
+        "attributions": null
+      }
+    ],
+    "fallback_items": null,
+    "status": "done",
+    "error": null,
+    "style": null
+  },
+  {
+    "matched_text": "citeturn906240academia9",
+    "prefix": null,
+    "start_idx": 15362,
+    "end_idx": 15388,
+    "safe_urls": [
+      "https://arxiv.org/abs/2604.04990",
+      "https://arxiv.org/abs/2604.04990?utm_source=chatgpt.com"
+    ],
+    "refs": [],
+    "alt": "([arXiv](https://arxiv.org/abs/2604.04990?utm_source=chatgpt.com))",
+    "prompt_text": null,
+    "type": "grouped_webpages",
+    "items": [
+      {
+        "title": "Architecture Without Architects: How AI Coding Agents Shape Software Architecture",
+        "url": "https://arxiv.org/abs/2604.04990?utm_source=chatgpt.com",
+        "attribution": "arXiv",
+        "pub_date": 1775374357.0,
+        "snippet": "Title: Architecture Without Architects: How AI Coding Agents Shape Software Architecture ... Date: Sun Apr  5 07:32:37 2026 ... We term the phenomenon vibe architecting, architecture shaped by prompts rather than deliberate design, and outline review practices, decision records, and tooling to bring these hidden decisions under governance.",
+        "attribution_segments": null,
+        "supporting_websites": [],
+        "result_type": "arxiv",
+        "refs": [
+          {
+            "turn_index": 7,
+            "ref_type": "academia",
+            "ref_index": 9
+          }
+        ],
+        "hue": null,
+        "attributions": null
+      }
+    ],
+    "fallback_items": null,
+    "status": "done",
+    "error": null,
+    "style": null
+  },
+  {
+    "matched_text": "citeturn906240search10",
+    "prefix": null,
+    "start_idx": 15991,
+    "end_idx": 16016,
+    "safe_urls": [
+      "https://aclanthology.org/2026.inlg-long.15.pdf#page=1",
+      "https://aclanthology.org/2026.inlg-long.15.pdf?utm_source=chatgpt.com#page=1"
+    ],
+    "refs": [],
+    "alt": "([ACL Anthology](https://aclanthology.org/2026.inlg-long.15.pdf?utm_source=chatgpt.com#page=1))",
+    "prompt_text": null,
+    "type": "grouped_webpages",
+    "items": [
+      {
+        "title": "# ADR-Control: Do LLM Coding Agents Follow Architectural Decisions?",
+        "url": "https://aclanthology.org/2026.inlg-long.15.pdf?utm_source=chatgpt.com#page=1",
+        "attribution": "ACL Anthology",
+        "pub_date": 1794224465.0,
+        "snippet": "# ADR-Control: Do LLM Coding Agents Follow Architectural Decisions? ... We propose *ADR-Control*, a framework that elevates Architecture Decision Records (ADRs) from passive documentation to active control artifacts through retrieval, constraint normalization, verification, and typed trace emission. ... Generated code may satisfy local functional requirements while violating architectural decisions about layering, dependencies, integration style, persistence, messaging, or process boundaries (Su et al., 2026). ... In software engineering, retrieval has improved code understanding and repository-level generation by supplying models with localized files, APIs, documentation, and tests (Tao et al., 2026; Zhang et al., 2023; Lu et al., 2022).",
+        "attribution_segments": null,
+        "supporting_websites": [],
+        "result_type": "web-pdf",
+        "refs": [
+          {
+            "turn_index": 7,
+            "ref_type": "search",
+            "ref_index": 10
+          }
+        ],
+        "hue": null,
+        "attributions": null
+      }
+    ],
+    "fallback_items": null,
+    "status": "done",
+    "error": null,
+    "style": null
+  },
+  {
+    "matched_text": "citeturn238591search5",
+    "prefix": null,
+    "start_idx": 16374,
+    "end_idx": 16398,
+    "safe_urls": [
+      "https://arxiv.org/pdf/2507.18755#page=1",
+      "https://arxiv.org/pdf/2507.18755?utm_source=chatgpt.com#page=1"
+    ],
+    "refs": [],
+    "alt": "([arXiv](https://arxiv.org/pdf/2507.18755?utm_source=chatgpt.com#page=1))",
+    "prompt_text": null,
+    "type": "grouped_webpages",
+    "items": [
+      {
+        "title": "Agentic Program Repair from Test Failures at Scale: A Neuro-symbolic approach with static analysis and test execution feedback",
+        "url": "https://arxiv.org/pdf/2507.18755?utm_source=chatgpt.com#page=1",
+        "attribution": "arXiv",
+        "pub_date": null,
+        "snippet": "In this work, we develop an Engineering Agent that fixes the source code based on test failures at scale across diverse software offerings internally. ... ** Using Llama as the base, we employ the ReAct harness to develop an agent. ... **Index Terms—**AI, Agents, Program Repair, Test Failures, Patch Generation, LLMs, Benchmarking, AI in Production, Engineer Feedback ... Rigby is also with the Department of Computer Science and Software Engineering, Concordia University, Montréal, Québec, Canada.",
+        "attribution_segments": null,
+        "supporting_websites": [],
+        "result_type": "web-pdf",
+        "refs": [
+          {
+            "turn_index": 3,
+            "ref_type": "search",
+            "ref_index": 5
+          }
+        ],
+        "hue": null,
+        "attributions": null
+      }
+    ],
+    "fallback_items": null,
+    "status": "done",
+    "error": null,
+    "style": null
+  },
+  {
+    "matched_text": "citeturn315324search0turn189994academia8turn758072academia44turn455413academia12",
+    "prefix": null,
+    "start_idx": 17662,
+    "end_idx": 17748,
+    "safe_urls": [
+      "https://arxiv.org/abs/2606.09498",
+      "https://arxiv.org/abs/2606.09498?utm_source=chatgpt.com",
+      "https://arxiv.org/abs/2608.01964",
+      "https://arxiv.org/abs/2608.01964?utm_source=chatgpt.com",
+      "https://arxiv.org/abs/2610.39193",
+      "https://arxiv.org/abs/2610.39193?utm_source=chatgpt.com",
+      "https://openai.com/index/harness-engineering/?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text",
+      "https://openai.com/index/harness-engineering/?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text&utm_source=chatgpt.com"
+    ],
+    "refs": [],
+    "alt": "([OpenAI](https://openai.com/index/harness-engineering/?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text&utm_source=chatgpt.com))",
+    "prompt_text": null,
+    "type": "grouped_webpages",
+    "items": [
+      {
+        "title": "Harness engineering: leveraging Codex in an agent-first world | OpenAI",
+        "url": "https://openai.com/index/harness-engineering/?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text&utm_source=chatgpt.com",
+        "attribution": "OpenAI",
+        "pub_date": 1770768000.0,
+        "snippet": "February 11, 2026 ... # Harness engineering: leveraging Codex in an agent-first world ... There was no pre-existing human-written code to anchor the system. ... The lack of hands-on human coding introduced a different kind of engineering work, focused on systems, scaffolding, and leverage. ... In practice, this meant working depth-first: breaking down larger goals into smaller building blocks (design, code, review, test, etc), prompting the agent to construct those blocks, and using them to unlock more complex tasks. ... These principles are opinionated, mechanical rules that keep the codebase legible and consistent for future agent runs.",
+        "attribution_segments": null,
+        "supporting_websites": [
+          {
+            "title": "LongHorizon-Harness: Advancing Long-Horizon Agents for Real-World Tasks",
+            "url": "https://arxiv.org/abs/2608.01964?utm_source=chatgpt.com",
+            "pub_date": 1785749541.0,
+            "snippet": "Title: LongHorizon-Harness: Advancing Long-Horizon Agents for Real-World Tasks ... Date: Mon Aug  3 09:32:21 2026 ... A lightweight AgentAdapter supports interchangeable model and harness backends without modifying their native agent loops.",
+            "result_type": "arxiv",
+            "attribution": "arXiv"
+          },
+          {
+            "title": "Goal-Aware Dynamic Multi-Agent Collaboration for Long-Horizon Tasks",
+            "url": "https://arxiv.org/abs/2610.39193?utm_source=chatgpt.com",
+            "pub_date": 1793240135.0,
+            "snippet": "Date: Thu Oct 29 02:15:35 2026\n\nLLM-based agents are increasingly used to complete complex, long-horizon tasks without human intervention. ... To maintain goal awareness and coordinate collaboration as task needs change, we propose Goal-Aware Dynamic Multi-Agent Collaboration (GAD). It uses a growing execution graph to organize subtasks and their dependencies.",
+            "result_type": "arxiv",
+            "attribution": "arXiv"
+          },
+          {
+            "title": "Self-Harness: Harnesses That Improve Themselves",
+            "url": "https://arxiv.org/abs/2606.09498?utm_source=chatgpt.com",
+            "pub_date": 1780926623.0,
+            "snippet": "Title: Self-Harness: Harnesses That Improve Themselves",
+            "result_type": "arxiv",
+            "attribution": "arXiv"
+          }
+        ],
+        "result_type": "web",
+        "source_name": "OpenAI",
+        "refs": [
+          {
+            "turn_index": 5,
+            "ref_type": "search",
+            "ref_index": 0
+          },
+          {
+            "turn_index": 10,
+            "ref_type": "academia",
+            "ref_index": 8
+          },
+          {
+            "turn_index": 4,
+            "ref_type": "academia",
+            "ref_index": 44
+          },
+          {
+            "turn_index": 11,
+            "ref_type": "academia",
+            "ref_index": 12
+          }
+        ],
+        "hue": null,
+        "attributions": null
+      }
+    ],
+    "fallback_items": null,
+    "status": "done",
+    "error": null,
+    "style": null
+  },
+  {
+    "matched_text": "citeturn302592academia5",
+    "prefix": null,
+    "start_idx": 18407,
+    "end_idx": 18433,
+    "safe_urls": [
+      "https://arxiv.org/abs/2612.03504",
+      "https://arxiv.org/abs/2612.03504?utm_source=chatgpt.com"
+    ],
+    "refs": [],
+    "alt": "([arXiv](https://arxiv.org/abs/2612.03504?utm_source=chatgpt.com))",
+    "prompt_text": null,
+    "type": "grouped_webpages",
+    "items": [
+      {
+        "title": "Code as Orchestration: Self-Evolving Multi-Agent Collaboration through Executable Scripts",
+        "url": "https://arxiv.org/abs/2612.03504?utm_source=chatgpt.com",
+        "attribution": "arXiv",
+        "pub_date": 1796204670.0,
+        "snippet": "Therefore, we introduce COS (Code as Orchestration System), which expresses the coordination of each task as a script that specifies agent invocation, control flow, and information exchange and is executed directly by a runtime, making the orchestration interpretable and easier to revise.",
+        "attribution_segments": null,
+        "supporting_websites": [],
+        "result_type": "arxiv",
+        "refs": [
+          {
+            "turn_index": 2,
+            "ref_type": "academia",
+            "ref_index": 5
+          }
+        ],
+        "hue": null,
+        "attributions": null
+      }
+    ],
+    "fallback_items": null,
+    "status": "done",
+    "error": null,
+    "style": null
+  },
+  {
+    "matched_text": "citeturn189994search0turn877759academia0turn238591academia3",
+    "prefix": null,
+    "start_idx": 19071,
+    "end_idx": 19135,
+    "safe_urls": [
+      "https://arcxiv.org/abs/2610.32131",
+      "https://arcxiv.org/abs/2610.32131?utm_source=chatgpt.com",
+      "https://arxiv.org/abs/2609.32459",
+      "https://arxiv.org/abs/2609.32459?utm_source=chatgpt.com",
+      "https://arxiv.org/abs/2610.17471",
+      "https://arxiv.org/abs/2610.17471?utm_source=chatgpt.com"
+    ],
+    "refs": [],
+    "alt": "([ArcXiv](https://arcxiv.org/abs/2610.32131?utm_source=chatgpt.com))",
+    "prompt_text": null,
+    "type": "grouped_webpages",
+    "items": [
+      {
+        "title": "Pairing Matters: Performance, Failures, and Efficiency in Lightweight Coding Agents",
+        "url": "https://arcxiv.org/abs/2610.32131?utm_source=chatgpt.com",
+        "attribution": "ArcXiv",
+        "pub_date": 1792713600.0,
+        "snippet": "Self-hosting coding agents is often necessary for software-engineering teams that must keep proprietary code and development traces within controlled infrastructure. ... Deploying these models as coding agents requires pairing them with an agent harness, making their joint performance a key deployment consideration. ... We translate these findings into practitioner guidance for pairing selection, token-efficiency assessment, and trajectory-informed harness engineering, and release the complete experimental records and analysis artifacts.",
+        "attribution_segments": null,
+        "supporting_websites": [
+          {
+            "title": "Scaling Inference-Time Compute with Teams of Coding Agents",
+            "url": "https://arxiv.org/abs/2610.17471?utm_source=chatgpt.com",
+            "pub_date": 1791844508.0,
+            "snippet": "Title: Scaling Inference-Time Compute with Teams of Coding Agents ... Date: Mon Oct 12 22:35:08 2026\n\nMulti-agent systems promise a new axis for scaling inference: rather than having one agent think longer or sample more attempts, a task is split across many agents that work in parallel and coordinate.",
+            "result_type": "arxiv",
+            "attribution": "arXiv"
+          },
+          {
+            "title": "Beyond the Model: Demystifying Harness Effects in Software Engineering Agents",
+            "url": "https://arxiv.org/abs/2609.32459?utm_source=chatgpt.com",
+            "pub_date": 1790419768.0,
+            "snippet": "Title: Beyond the Model: Demystifying Harness Effects in Software Engineering Agents ... When combined, NanoHarness improves over mini-SWE-agent by 7.37 and 6.21 percentage points on Qwen3.7-Max and DeepSeek-V4-Pro, respectively, recovering most of the gains of product-level harnesses.",
+            "result_type": "arxiv",
+            "attribution": "arXiv"
+          }
+        ],
+        "result_type": "web",
+        "source_name": "ArcXiv",
+        "authors": [
+          "Lu Zhao",
+          "Christopher M. Poskitt",
+          "David Lo"
+        ],
+        "refs": [
+          {
+            "turn_index": 10,
+            "ref_type": "search",
+            "ref_index": 0
+          },
+          {
+            "turn_index": 6,
+            "ref_type": "academia",
+            "ref_index": 0
+          },
+          {
+            "turn_index": 3,
+            "ref_type": "academia",
+            "ref_index": 3
+          }
+        ],
+        "hue": null,
+        "attributions": null
+      }
+    ],
+    "fallback_items": null,
+    "status": "done",
+    "error": null,
+    "style": null
+  },
+  {
+    "matched_text": " ",
+    "prefix": null,
+    "start_idx": 20001,
+    "end_idx": 20002,
+    "safe_urls": [],
+    "refs": [],
+    "alt": "",
+    "prompt_text": null,
+    "type": "sources_footnote",
+    "sources": [
+      {
+        "title": "openai repositories · GitHub",
+        "url": "https://github.com/orgs/openai/repositories?utm_source=chatgpt.com",
+        "attribution": "GitHub"
+      },
+      {
+        "title": "Harness engineering: leveraging Codex in an agent-first world | OpenAI",
+        "url": "https://openai.com/index/harness-engineering/?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text&utm_source=chatgpt.com",
+        "attribution": "OpenAI"
+      },
+      {
+        "title": "Effective context engineering for AI agents \\ Anthropic",
+        "url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents?utm_source=chatgpt.com",
+        "attribution": "Anthropic"
+      },
+      {
+        "title": "Language Agents as Optimizable Graphs",
+        "url": "https://arxiv.org/abs/2402.16823?utm_source=chatgpt.com",
+        "attribution": "arXiv"
+      },
+      {
+        "title": "Magentic-One: A Generalist Multi-Agent System for Solving Complex Tasks - Microsoft Research",
+        "url": "https://www.microsoft.com/en-us/research/articles/magentic-one-a-generalist-multi-agent-system-for-solving-complex-tasks/?utm_source=chatgpt.com",
+        "attribution": "Microsoft"
+      },
+      {
+        "title": "Microsoft Agent Framework Workflows Orchestrations - Magentic | Microsoft Learn",
+        "url": "https://learn.microsoft.com/en-us/agent-framework/workflows/orchestrations/magentic?utm_source=chatgpt.com",
+        "attribution": "Microsoft Learn"
+      },
+      {
+        "title": "Guardrails and human review | OpenAI API",
+        "url": "https://developers.openai.com/api/docs/guides/agents/guardrails-approvals?site_locale=en&utm_source=chatgpt.com",
+        "attribution": "OpenAI Developers"
+      },
+      {
+        "title": "Pairing Matters: Performance, Failures, and Efficiency in Lightweight Coding Agents",
+        "url": "https://arcxiv.org/abs/2610.32131?utm_source=chatgpt.com",
+        "attribution": "ArcXiv"
+      },
+      {
+        "title": "# ADR-Control: Do LLM Coding Agents Follow Architectural Decisions?",
+        "url": "https://aclanthology.org/2026.inlg-long.15.pdf?utm_source=chatgpt.com#page=1",
+        "attribution": "ACL Anthology"
+      }
+    ],
+    "has_images": false
+  }
+]

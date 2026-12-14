@@ -1,0 +1,87 @@
+{
+ "all": {
+  "units": 137,
+  "reachable": 127,
+  "orphan_rate": 0.073,
+  "tokens_to_locate_p50": 2663,
+  "tokens_to_locate_p90": 4015,
+  "tokens_to_locate_max": 7541,
+  "hops_p50": 3,
+  "hops_max": 5,
+  "unit_tokens_p50": 2904,
+  "unit_tokens_p90": 9308,
+  "unit_tokens_max": 18294,
+  "units_over_8k_tokens": 20
+ },
+ "core": {
+  "units": 30,
+  "reachable": 30,
+  "orphan_rate": 0.0,
+  "tokens_to_locate_p50": 1751,
+  "tokens_to_locate_p90": 2663,
+  "tokens_to_locate_max": 2663,
+  "hops_p50": 2,
+  "hops_max": 3,
+  "unit_tokens_p50": 2594,
+  "unit_tokens_p90": 11196,
+  "unit_tokens_max": 18294,
+  "units_over_8k_tokens": 6
+ },
+ "backstock": {
+  "units": 105,
+  "reachable": 96,
+  "orphan_rate": 0.086,
+  "tokens_to_locate_p50": 2934,
+  "tokens_to_locate_p90": 4015,
+  "tokens_to_locate_max": 7541,
+  "hops_p50": 3,
+  "hops_max": 5,
+  "unit_tokens_p50": 2955,
+  "unit_tokens_p90": 9308,
+  "unit_tokens_max": 14909,
+  "units_over_8k_tokens": 14
+ },
+ "dir_index_coverage": 0.757,
+ "dirs": 37,
+ "broken_links": 1,
+ "broken_examples": [
+  [
+   "backstock/research/grill-me-flow-and-reports/01-external-evidence.md",
+   "README.md"
+  ]
+ ],
+ "orphans_examples": [
+  "CHANGELOG.md",
+  "backstock/research/base-harness-field-comparison/measurement/README.md",
+  "backstock/research/briefs/archive/source-index.md",
+  "backstock/research/briefs/research-synthesis.md",
+  "backstock/research/briefs/source-index.md",
+  "backstock/research/gap-closure-round8/R8-C-termination-synthesis-return-path.md",
+  "backstock/research/gap-closure-round8/R8-D-isolation-tier-line-awareness.md",
+  "backstock/research/gap-closure-round8/R8-E-full-text-reads-and-transfer-screen.md",
+  "backstock/research/grill-me-flow-and-reports/01-external-evidence.md",
+  "backstock/research/orchestration-and-model-slots/01-code-as-orchestration-evidence.md"
+ ],
+ "largest_indexes_tokens": [
+  [
+   2046,
+   "backstock/research/governance-mechanics/README.md"
+  ],
+  [
+   1703,
+   "backstock/research/elicitation-gap-analysis/README.md"
+  ],
+  [
+   1576,
+   "backstock/research/briefs/README.md"
+  ],
+  [
+   1318,
+   "backstock/research/charcoal-intent-elicitation/README.md"
+  ],
+  [
+   1205,
+   "backstock/research/README.md"
+  ]
+ ]
+}

@@ -1,0 +1,40 @@
+# 16. Simplicity audit: has the combined design accumulated mechanism that could be cut?
+
+**Why:** Jon's stated focus is "a next-gen harness with reliable, minimal just-in-time context and clear information promotion boundaries, without overengineering" (project instructions). Each round added mechanism to close its own joins; no round asked what the whole now costs to build, explain and trust. This file does. Everything here is a proposal [N]; nothing is cut until Jon agrees.
+
+## 1. Verdict in four lines [I]
+1. **For the leading measure, the design is still simple.** Across fourteen walks no model context exceeded about 12k, every peak was set by tool input and output rather than by anything the harness delivers, and no proposal added standing context except about 0.3k of agent-facing surface. Nothing below needs cutting for context's sake.
+2. **For the harness itself, it is no longer simple.** About twenty closed vocabularies (kinds, statuses, strengths, load classes, taint levels, act points, mismatch classes, outcomes, rejection classes, causes, finding classes, tiers, coverage conditions, statement classes, stages, partial-work labels, question sources, responses, priority classes, ladder layers), about twenty-five record types, nine or more counters, and thirteen pieces. Several vocabularies overlap (the return taxonomies, two tables for proportion, two predicates for "critical") and several mechanisms serve cases a single-owner pilot does not have yet.
+3. **The trusted code is no longer small.** R-J's own residual risk says the trusted pieces must stay small because they are the anchor. The combined design puts most policy logic there: ownership lookup, declared-effect classification, tiering, frontier computation, priority and grouping, rejection classes and causes, right of way, revert chains, slot conflicts, taint, configuration derivation and read-back. That is a large trusted base, and its bugs fail every guarantee at once (R-J T35, common mode).
+4. **So the right move is merging and deferring, not redesign.** The spine (records with stamps, one scope resolver, act-point checks, a model-free Human Channel, independent verification, a plain-code queue, enforcement outside the model) carries every walk. Most excess is in overlapping vocabularies and in machinery built ahead of need.
+
+## 2. Candidate cuts, merges and deferrals
+"Cost" is what is lost; "trigger" is what would bring a deferred item back, in line with the tracker's "deferred with a named trigger" closing state.
+| # | Mechanism | Action | What it saves | Cost | Trigger to restore |
+|---|---|---|---|---|---|
+| K1 | Rejection classes, verifier finding classes, mismatch classes in returns, causes | **Merge** into one return record (J50) | One vocabulary and one router instead of four | None found | n/a |
+| K2 | K, N, R, invalidation, flag and denial counters | **Merge** into one attempt ledger with one rule (J51) | Several counters and their reset rules | Less per-counter tuning | Pilot shows one cause needs a different bound |
+| K3 | Proportionality table and four readiness tiers | **Merge** into one table with a "may skip" column (S2-1-3) | One table | None | n/a |
+| K4 | Separate wording, example and reading cards for critical clauses | **Merge** into one confirm card (S2-2-5); one `critical` predicate (J58) | Up to two cards per critical answer; one predicate | None | n/a |
+| K5 | `feature` level in the scope chain | **Cut**; features become labels (J56) | One hierarchy and the rule for which wins | Feature-wide clauses list their areas | A feature regularly spans many areas |
+| K6 | Degradation to a cheaper tier on budget exhaustion | **Cut** (S2-8-1) | A path that contradicts D-46 | Some runs stop earlier | n/a |
+| K7 | Capture-recapture residual estimate (V3) | **Cut** until E9 calibrates it | Code and a misleading number | None now | E9 shows calibration |
+| K8 | Report layout C | **Cut** (R-F already recommends A with B behind) | One renderer | None | Jon asks for it |
+| K9 | Per-run agent push tokens and their revocation | **Cut**, replaced by trusted-side snapshots (J48) | Token minting, scoping and revocation per epoch | Snapshot copy per model request (machine time) | n/a |
+| K10 | Base-harness pre-call hook spikes for the manifest (J12, J23) | **Replace** with the model-call gateway if adopted | A base-coupled spike; three separate observers (counting, M2, manifest) | One more trusted component | n/a |
+| K11 | Three deployable zones | **Merge** to two (trusted side with the Human Channel; agent side) | One cross-zone boundary | The Jon-facing channel sits in the trusted unit | Outside users of the Channel |
+| K12 | External-effect intents, receipts, unknown-outcome cards, receiver-side keys | **Defer**: v1 performs no external effects (S2-10-4) | A whole effect subsystem | Jon or his release pipeline deploys and publishes | First automated external effect Jon approves |
+| K13 | Crystallization machinery (consistency reports, shadow sampling, slot-assignment records, demotion monitors) | **Defer** (S2-11-4); keep as research with E7's arm | A self-change path through the editable layer | Total tokens not saved early; peak unaffected either way | A slot with high call volume in the pilot |
+| K14 | Gap finder beyond catalogue plus implication map | **Defer** (already "test before build", G6); keep out of the first slice | An index service and its ops | Possibly fewer gaps found | E9 passes its bar (D-24) |
+| K15 | Right-of-way tuning and revert chains of up to three | **Defer**: v1 reverts one increment, otherwise hands to the architect | Queue-priority logic and chain logic | Longer stalls under contention | E6 or X2 shows contention |
+| K16 | Pairwise model verifier for unkeyed conflicts (D-12 layer 3) | **Defer**: require slots on mandatory records (S2-7-2); unkeyed records only add | A model slot at the gate | Unkeyed advisory contradictions surface later | E4 shows misses |
+| K17 | Interface-signature detection for declared effects in every language | **Defer**: v1 checks dependency manifests, schema and migration files, route files and protected paths; elsewhere a raise-only model flag (S2-5-3) | Per-language parsers | Undeclared signature changes caught by the queue, not by A6 | Consumer breaks frequent in E6 |
+| K18 | Must-understand fields and backward-transitive readers (R-C R9) | **Keep as a rule, build later** | Schema-evolution code before any evolution | None until the first schema change | First schema change |
+
+**Not cut, because each carries a guarantee the walks needed:** the envelope and stamps; the shared scope resolver with areas; act-point checks with result equality; the Human Channel; separate acceptance store and held-out cases; base tests against the candidate; the trusted domain, protected set and base profile; the clean runner; resume from records; the one return record and ledger; the ownership lookup and declared effects; the coverage conditions H1 to H8.
+
+## 3. What the cuts do to the trusted code
+After K1 to K18, the trusted side's v1 logic is: Records (writer table, stamps, conditional writes, scope index), the scope resolver, act-point checks A1 to A9, Delivery, Authority's ownership lookup and tier table, the Human Channel's queue, Integration (gates in the clean runner, base tests, CAS merge, one-increment revert), Promotion (slot and taint rules), Enforcement (profile self-test, protected set, read-back, counting at the gateway) and the snapshotter. That is still not tiny, but every remaining item is plain code over records with a paper test, and the deferred items each come back with a named trigger.
+
+## 4. Context and token effect of the cuts
+None of the cuts raises any model's context. Two lower it slightly: dropping the check path from the clause projection (about 15 tokens per clause line, a side effect of J49) and fewer cards (Jon's time, not context). Deferring crystallization and the gap finder raises total tokens a little, which the agreed measure accepts [A §11].
